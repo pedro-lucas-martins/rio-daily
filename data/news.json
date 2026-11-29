@@ -1,6 +1,114 @@
 {
- "updated": "2026-11-28T18:40:17.715180+00:00",
+ "updated": "2026-11-29T00:44:41.566723+00:00",
  "items": [
+  {
+   "id": "nbf0b7b54d",
+   "title": "Alok, Ivete Sangalo and Pabllo Vittar run the Rio Summer Festival at the turn of the year; check out the line-up",
+   "summary": "",
+   "original": "Alok, Ivete Sangalo e Pabllo Vittar comandam o Festival de Verão do Rio na virada do ano; confira o line-up",
+   "source": "Flixlândia",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWS0xOXF4TDlzREQ0clNELTczR1FTdkJOV2Qtc09XY3ZKQkZMallDT0Uyb2dFVDU4bzU5OWM4YWdTSF9RamhaQ0RldEZGMEZyTk1DRGxZRkxmWng5UllZc0hrUjFoUks0NmlCc19Ddk9BSXVZbTB1azlTTi1IbkdDVUpn?oc=5",
+   "when": "2026-11-28T21:47:11+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n6a27b123f",
+   "title": "Architect debate crafts and sustainability in festival in Rio",
+   "summary": "",
+   "original": "Arquiteto debate artesanato e sustentabilidade em festival no Rio",
+   "source": "bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1RaM2xQd1Y4UndYZ25oT0I5MkRtQmZnTWtISkoteG5lNU4wNGs5SFhKTTRzRDF3V0VTOEVzX2gteGJYYzBLNWRuVG1QUll2OEVyWjlfNmtRWDFhMEw4QVZNQmoxREd6QlI1YmZmUm80NjJqOWdGREdMZ1FraEktMDdqNFg4TjRCNGlrbFQ2aGpPUUtRSVFCdVhJWEFLaWZwU3ZCZTgyMnFUdw?oc=5",
+   "when": "2026-11-28T21:06:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n24675b8c6",
+   "title": "Climate for tomorrow in Rio de Janeiro (29/11): see rain forecast",
+   "summary": "",
+   "original": "Clima para amanhã no Rio de Janeiro (29/11): veja previsão de chuva",
+   "source": "GCMais",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOThRcE5yRXMyNUx5NnJsSjZFLWRVTzUyX2FJV0o1MUxDNkhGeVlXX1VLRVVpT0V1TUpFUzZDMEtVLW96M2VnbVBHZ1o0bHNyZzhKSHF2TVFUdGFLWFFGWXhERXc2bTlKMFpHRlFpT2hNZm1ydm5PQmZNcVktZ3lFWW5yLVBvZnFjaFNsWnMxMlRSNDJaeDVyQlN6SGc3ZDRoTW80QlZHRjRyUQ?oc=5",
+   "when": "2026-11-28T21:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n240abe793",
+   "title": "It is her!: Lapa overcomes Christ Redeemer and Sugarloaf in visits of foreign tourists in Rio",
+   "summary": "",
+   "original": "É ela!: Lapa supera Cristo Redentor e Pão de Açúcar em visitas de turistas estrangeiros no Rio",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObFU4NlQ5RnR4MmVqMFV0alZKOWoyTUtOVzN4UEpCdTdGcnNzaXZWZ0liUno2T1gyRmpQcDlKcXBzYzZCOWJCUmRNMjVVdVR2Wjk3MkxoTDBGbUJtQmFXV1V0eVg4ZXpaSGhSTnZuNUtuLWZEQkRIdF93aEVYVHZZa044eHNQMDdXNVlqUkJLRnpFdFFsSDdwZEo3dGNlUHJaaUpGMzFjYlZ2TmdoRUU1ejF2cGt4SkJMWFNPMzlmMzhidVlWTVdYUTBlQW5JRWFHcDVBS1F2M2dWc1JpUGdSSA?oc=5",
+   "when": "2026-11-28T20:55:36+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "botafogo-urca",
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "naf1fc092b",
+   "title": "Inmet issues intense rain alert for the cities of the South of Rio and Costa Verde",
+   "summary": "",
+   "original": "Inmet emite alerta de chuva intensas para as cidades do Sul do Rio e Costa Verde",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTjNMUmM2VDZNdUpNbjNWdzFZMWw1UlhVdGFoRUxpX0dmb2VFSVhZZHZWOFgyR3AzZ1hvSjkzODNrMndHNnJTenU0S2QwLUpwSl9qbU5BTGhpb1R1bTZUWmJOM25PTHV3cHEtN0RpTFdEcW5xTzdNVXRGbHdqNURxZDUzWHZqbEVHVm1PVFVpaGNXVXlWckFUWHV6b3FVODVSN2oyS2ZwU3B4VW1aYnBpa0dpZGs2aXFIZUR0cnhzNXpLY0U1ckhEYWR3U0JiMmE4b1E0S0ZGUHd0Tl9kUlFyY0I1bmRvZUnSAfYBQVVfeXFMTklwNDNPeEh5bnpWdC1JeHlUR0FlVlV5ZnRZNmlCQkh5WHRpbWRsNXAyUE9BZUVLOGRha2xkSjk5S0hXWTJMMVRTcklqVlBMc3I1MHNHMGdTT28tTVlBeXI0YkhnZlNwTmRyOEp3VVc2bl9heGpqVjdQdG5RMkl0cWxHbDBEN01iTkVHa2doRUpBWFpKVk1zbjlwSXdPYmNaeTZPcF9tdURXUFgwSGVyNzl0NjJxZTJGd25DdXRNTGlkVjNWMGNZbzlxeXd3UVhlaE9LbUNTdEx6SjFtTW5oV1RNSEp6LTNDQkpBSXpLVi1CR3hZRWxn?oc=5",
+   "when": "2026-11-28T20:01:46+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "ne4ae11a39",
+   "title": "Carnival of Rio 2027 will have greater renewal of jurors after new selection process",
+   "summary": "",
+   "original": "Carnaval do Rio 2027 terá maior renovação de jurados após novo processo seletivo",
+   "source": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVS02T3dnbDhJZHZ5VnpEYk9TVl9nM1BRbXlYcDJ3Y2VYWkZVV0VsTzloeDBlQnVwRWFrTjRPeV9tMUpRZDItbV9VNWM2XzdfZkpvQlF5OTVnTGtZZjZDZHBiSGJIaFFZOVBHRS1oNDFNQ0lHUDZfNFkxQXpWdlhiMUhkZHlHS1RqY1U5OUlia2NQMmFyWHdHMDlHUmVabFdDOVh3Z0dn?oc=5",
+   "when": "2026-11-28T19:09:37+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "nbf3ab93a2",
+   "title": "Inmet emits heavy rain alert and winds of up to 60 km/h this Sunday in the Serrana, Lagos and North regions of RJ",
+   "summary": "",
+   "original": "Inmet emite alerta de chuva intensa e ventos de até 60 km/h neste domingo nas regiões Serrana, dos Lagos e Norte do RJ",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTkF1OFlPcnhzWmlhamo5RXp2bDlJVHNiaUpiNFFOcURNYTAyQWJ0SndDRlVlUDlJX0ZoOTJIT3M4UWROdmJhaTJLeGE0T3gxaGo1M3FYeGhZZ2xJOXJMTWd4OWY5S1VvUU9FR19IWTRTbktIaXBXOUhpandlYXVkUEJiQTFQd3NFdVdYSzRqckhVX0U5U0tIX09lMnJCMTMtNkhNNUlPRm8yeG9QdU9GcVZpRVlHTDlZeEtISFVYdi1FbVJIMWlidWxmT3NBeFF2TlU5Q1FOaGdva25acmJTQ0phWm5yTVVSNkJ5eWg2T0lIYUpOMWNHMXhnU3Q1MnZmQk8yS1pnZ1JqVWMzd1JLSnpB0gGgAkFVX3lxTFBUc2JnTmRKZUpfT1BVOFBaX2ZPbU5wcUJrMDE1WGNrSXBxd1M5Z1FrQWI5NXRnenBEOTc1NXUwWjhWb21Uc3VHRjhjelN3VzgxMU9fc0FiWWhKalM2UnlSWkZRbDkzV0V1N1N2RGdGRWZ1Ull4SW9peFFrTzYxUlJGcHExOG9qTGZBUGhDVW8zcDdYVUp4NlpUNHo0ZjZYSTVzalNGNDFCS0dUU3JvWjgyVkxMYmdhQkdwSkl1UDlNbm1SWnJrN2xsZy1IRzF5Z1VoX1k2bG1pU0JEUnI1Z3VFR3RmSy1Wa2VnNGJOQjIwYzdEVXVZNFdMS3VHMVBfOUEtSF95RmZ1WWl6OGdRRDJ6RDNfVHBKTXA1eTRpYUxNbg?oc=5",
+   "when": "2026-11-28T19:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "n3b0795a44",
    "title": "127 years ago, Rio de Janeiro gave rise to the first Carnival March of Brazil",
@@ -15,21 +123,6 @@
    "areas": [],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "n27e5f7772",
-   "title": "Craftsmen earn national showcase and make millions at the free festival in Rio",
-   "summary": "",
-   "original": "Artesãos ganham vitrine nacional e faturam milhões no festival gratuito no Rio",
-   "source": "MT HOJE",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmlJaXl4SzZHY1phZDVSZnExaVZDVExQWkozbjcyTUxUU0s0RVZmUEQ3YTNMaTI0NDBuWlU4OXZzcS1DZjdMZzdqMXl3OFdLUWJQS2JMLS1adk9mSTlhZmpWamNMdFZ6QjVIaUgyMVE5UU9pU1lvUks3WnIyVmptWnE4RHJFcDE4ZHdBWTZSWmdZeVpPcmtPdmd0cDhBdldRNGZsNkx2ejF6UjZqMWx2dWhrX2FyeklhR29BUklBSQ?oc=5",
-   "when": "2026-11-28T18:15:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n47e76a304",
@@ -47,27 +140,12 @@
    "also": 3
   },
   {
-   "id": "nee7407c4e",
-   "title": "Rio Carnival will have jurors renewal and new selection process for 2027",
-   "summary": "",
-   "original": "Carnaval do Rio terá renovação de jurados e novo processo de seleção para 2027",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHRoQ1FfVlZTcGZyb2MyVHVOQTNXT1kwVE9hY0NadERvNHUyZ3JuLW9NN0VjdTNGclJkbHJXXzF6WU5aMHdrZkxaNHNUaXhpTGUxZ2hHMUhHUUlURTZNVUlCOHR3NWI5V1ZsYUttMnBYcG1GdVlTbmxReVN3R2JDZFN4bGpnUGRRUW1ENE9qNmdLRkxyQlhGeDQxMjdFX2d0cFU5azNfODBaNnRIcWVRcm4xaW5oVjV5cm9WYU5GMDZBU3RGckFydlU4LU3SAdsBQVVfeXFMTlQwRGhVWmYzYkNBUjBHclp2eFpUNGVxV0ZVSm5zME43UTY2QW1nMWdnalB4QnBUM3E5M3lIY0ZvMVpOQTdNT2NNOVdWaTd2WFF1blN3VDNzOEkwV1NhYTFTb1U1SXZiWnFfejZOaXFaQlVDS0hGdERFa1pscFd2THRWMmdoVXFpVXRMNnRFUERkTGd6cFNubHQ4dWJQZUpSZ3dUcnZUc0FpY3NYTklmTVNZLXdBZmR5TGE0aHR0MUU5RGVHcm1nNEZpN1FlN08wUXRtb3hxcjY3YUtj?oc=5",
-   "when": "2026-11-28T17:18:53+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "nee4c2a6eb",
    "title": "“Open” exhibition arrives in Rio de Janeiro for the first time",
    "summary": "",
    "original": "Exposição “Aberto” chega ao Rio de Janeiro pela primeira vez",
    "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGtvUFFSbkZxdnFqaHhDRm9SbHJhblR4M2cwSWJrZWVTZWQ1UXNNSF9BeU1GWmdna2ZWaHVVTXNoVnJLM1I3cnMtd3M5ZjlEWjJaNzU1VVowOWJYUHZ1bFlJc2NJSkQtcGRHRVV2Sjllcmp5ZDZadWxoUm5hcW9tQWo1NlE5ck53VVQxTGFmV3VybV9KN1BIZ3VPWVFZYnVrb3hKd3E0X1NUOHVHSHMtem530gHAAUFVX3lxTE9Ec0d0Wm5LelJXQW9oeHlvZzNqUHdITE1fMlA0amk1UlMzcTl0Ym9SdXJDbnJTcEhDdlZoUjRRVDczWWplWjU0MDliZEF6NWRGMlJtQnNSUWNBQmFhbFl3aU5UeGhQZEVLVjVNVHJoMDJiTWZjMVFvYXQyUkNDR0F5UFBwTmFhSjYzd1BvemtPaU00bVZ3Z1NYVElfbkQ5UldWSjBNYVVGU0drd0U4dVRVUFREaHN1UlJzZWFldzYtTA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHNHdFpuS3pSV0FvaHh5b2czalB3SExNXzJQNGppNVJTM3E5dGJvUnVyQ25yU3BIQ3ZWaFI0UVQ3M1lqZVo1NDA5YmRBejVkRjJSbUJzUlFjQUJhYWxZd2lOVHhoUGRFS1Y1TVRyaDAyYk1mYzFRb2F0MlJDQ0dBeVBQcE5hYUo2M3dQb3prT2lNNG1Wd2dTWFRJX25EOVJXVkowTWFVRlNHa3dFOHVUVVBURGhzdVJSc2VhZXc2LUzSAcABQVVfeXFMT0RzR3Rabkt6UldBb2h4eW9nM2pQd0hMTV8yUDRqaTVSUzNxOXRib1J1ckNuclNwSEN2VmhSNFFUNzNZamVaNTQwOWJkQXo1ZEYyUm1Cc1JRY0FCYWFsWXdpTlR4aFBkRUtWNU1UcmgwMmJNZmMxUW9hdDJSQ0NHQXlQUHBOYWFKNjN3UG96a09pTTRtVndnU1hUSV9uRDlSV1ZKME1hVUZTR2t3RTh1VFVQVERoc3VSUnNlYWV3Ni1M?oc=5",
    "when": "2026-11-28T17:15:30+00:00",
    "tone": "good",
    "grave": false,
@@ -94,13 +172,13 @@
    "also": 0
   },
   {
-   "id": "nb0046c410",
-   "title": "Free exhibition of Picasso arrives to Centro of Rio with 120 original works",
+   "id": "n65dfc7ef2",
+   "title": "Free exhibition of Picasso with 120 works opens on 22/12 in Sesc RJ, in Centro of Rio",
    "summary": "",
-   "original": "Exposição gratuita de Picasso chega ao Centro do Rio com 120 obras originais",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGVMUVF4Y2pUN1FWb0ZycDhKbnQ0cjVYTkVuakJKbXJmekIxR1dSVEV4a0d6N3VKQ1FYN3h5bHp4YTVlTGp6aDJxc0VGYzcwQUVkSF9SSkdIUTZjcmF6SlNJNENTYkYyWm1iODNOaXJDOTlYUDVBS0dzY2kxZVdiV200YTVMS0cxbDc4SEszQmZpQktUdkFnTDdCYzFVdmJqYjVnY2FtZnhqYTZ3NjRGWE1HR3YtYS16Zzg4WmJSOFA?oc=5",
-   "when": "2026-11-28T16:22:19+00:00",
+   "original": "Exposição gratuita de Picasso com 120 obras abre em 22/12 no Sesc RJ, no Centro do Rio",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzlYU1I3VlFuY1ZXVTNaNE53UVhKTUt0NEItOUFiV0ZJSnJVdVBqeTkxamRPdHEyb0VXUlQzTGgtVTBpN1l2SURSeTVGUmFrdnU5c3RFc3p5TG5JODdiNV9XazI5NThYcTlNelFRSVB6aWh5NlREc0lsc0hfV3M2SXNvWDQzSVpvQk5hcWJ1bWtpSExUZ0l6cEJDSnp5Wmx1a3hTVzJjbGpzTFNST0pFSWlR?oc=5",
+   "when": "2026-11-28T16:42:18+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -108,22 +186,7 @@
     "centro-lapa"
    ],
    "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n0536d4efb",
-   "title": "Architect discusses value of crafts and sustainability in festival in Rio de Janeiro",
-   "summary": "",
-   "original": "Arquiteto discute valor do artesanato e sustentabilidade em festival no Rio de Janeiro",
-   "source": "bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQVIzU2FjbnJhZ2dKYlVSQV96S2JIZnZ2Z2JmaFpCNVo4S01FSGtMcnlSY0dCQkwxa2ZJSm9ZVnEwRzdqMFd0MFVza1d5NU9HMV9nOXJ3T1o1bGlKVGkxa01UY0x6WlJrcW95eWJTRzNjWlFZQVlWTFEzRExpTEhHaWNNMmgwV3hKcVR6QVJFb1RkZVBrMlctRHMwNHltejRxb0NoQ3hVblJRSkg5TVdYTHl1QkVrMXByTTVmdVdMY1VPbjg4?oc=5",
-   "when": "2026-11-28T16:04:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
+   "also": 3
   },
   {
    "id": "nc897ff8bf",
@@ -143,21 +206,6 @@
    "also": 1
   },
   {
-   "id": "nffa68f771",
-   "title": "Weather in Rio de Janeiro: 28.1°C, partially cloudy and 77% rain",
-   "summary": "",
-   "original": "Previsão do tempo em Rio de Janeiro: 28.1°C, parcialmente nublado e 77% de chuva",
-   "source": "www.bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2FwR3ljUl95b2dPQ3BMLXpKMEE2RmpQWTdkSVZUbDBMZ2J5YllVTHg4cXhBbEV3QTFhaUI1cW9XUFFGeWdnTVROZjBnbXZTNHMtbURldWkwV2FTN1R3S0MtMEFBQXJOR0ZMWk9zdXZ1OTZ1cmNBMWZaOTl3S2tLaExXQjhoZTA1MzdadHdsOVRxXzg5bGdDRkY4bzhpT1ZZN01YSXgyOS01Wlc0aXhFUTEyMGRGd3YxdFlQbA?oc=5",
-   "when": "2026-11-28T15:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 4
-  },
-  {
    "id": "n093ec7b48",
    "title": "Arpoarte Festival brings together artisans in Rio de Janeiro",
    "summary": "",
@@ -171,21 +219,6 @@
    "areas": [],
    "translated": true,
    "also": 5
-  },
-  {
-   "id": "nc248bb0f1",
-   "title": "Liesa announces greater renewal in 5 years of jurors of Rio carnival after ‘international’ selection process",
-   "summary": "",
-   "original": "Liesa anuncia maior renovação em 5 anos de jurados do carnaval do Rio após processo seletivo ‘internacional’",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXhKamFhT09CYWRXTFNRNjYxMDJGZERpVHBJbWRuNVA1d0tvamYtTTMzMXRMUVN4WFFWNkZIN3VTU2lGX0I5UFNhcjlBWmRKWTBjRkRCRll0dGU2bGs3Y3dOTExHMDNmSHdRb1BDa0pBekYwUG83bjBiaUgteDRuRjJDTWxlbHpKczUxclZRSmhad0g4Rm1uOUU0V3dpZU1fQ21MRVhvZTFNZ05qZWhTVm0zZEY1VWsyWExzS9IBywFBVV95cUxPT2o3dDBaX1ZYUUNicG5vT3ZrbFdPbVlCenlTNWFmUzdldTg5R2pqRnBKazNLanFxZGJhREpjcmt1b1BoTG1pWExRd0hyODR0NnlRb19fWHJVclBuRkZDbm13NlBOMHd4akdsa01xU0NPNk80UkZpT3NkcjVWT0p3ZjRWeFd1MmczSmdpY2tCOThhN0gzeW1xMDdKOXhTVUhPYkdvVjlzSTFQRzZYRTFKb3RTaHlvYTU0RGtyM1RoVEtDNmJrSEhYWUUwTQ?oc=5",
-   "when": "2026-11-28T13:53:29+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n722f962ef",
@@ -208,7 +241,7 @@
    "summary": "",
    "original": "Ressaca termina no Rio, mas Ciclovia Tim Maia segue fechada",
    "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3BIaXAxY3doY01jeVBSOERBN1ItMThrb0NNZ2xLWjdGa0VGWFFzbW5sN1NtdnpnbDNNaVlLUUNxYlZHZWhkNnFIajFMSXlqQTB1bG1sWk1CSll1YWNsNm1XV3BkUXJnVmVuUTFXQ3A2TGVBa3I2aEtrRjMzd1BTRGQ2VXVnNjgwU3RVMklFQWh5d0dsbGxZU3BhNnltUXZTTUdmb1ItZ2pLX2xaS1ZOU0tqWHJwcHRY0gG-AUFVX3lxTFBPbkR3b3Y2MnZETnVkUWtrbzY5RThHOExhcTBLTi1FYVU3NzNfY2F6ZzNaSHN2ZEZXUTQ5emxFWEY0Z0hFdDdDMTVSWkVORXhUNXdFMzJBTjBCQnhBR1NnZ3FvcWl1SldYNzZYZmxIYmtuRXhoQkEyN0tKTWdfMUVZbkxKcFpCVnY4aFktTXNaU0l3WUQxQWk3bWc5NUk4aUk2d3Byb0JDd0o2VTFqcVljREhMZnNJN3JvemZ1LXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3BIaXAxY3doY01jeVBSOERBN1ItMThrb0NNZ2xLWjdGa0VGWFFzbW5sN1NtdnpnbDNNaVlLUUNxYlZHZWhkNnFIajFMSXlqQTB1bG1sWk1CSll1YWNsNm1XV3BkUXJnVmVuUTFXQ3A2TGVBa3I2aEtrRjMzd1BTRGQ2VXVnNjgwU3RVMklFQWh5d0dsbGxZU3BhNnltUXZTTUdmb1ItZ2pLX2xaS1ZOU0tqWHJwcHRY?oc=5",
    "when": "2026-11-28T13:14:49+00:00",
    "tone": "caution",
    "grave": false,
@@ -247,7 +280,24 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
+  },
+  {
+   "id": "n73cb15854",
+   "title": "Sofitel Ipanema reopens after 7 years in Rio",
+   "summary": "",
+   "original": "Sofitel Ipanema reabre após 7 anos no Rio",
+   "source": "Portal IN - Pompeu Vasconcelos",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDJXVUhoSE5LaHQweHJvYm1aMVVOdXFZaWFDV1ZlbWNrMzY4Ym1WZlhMLU5tVFdSLXJOOE5QMEJpOHJPVzNCNnQ0OEN2VkNaeklMSnpZWVBPSUFkTmV0RWZGalZpSi1IUUcwdWFaYzJUd3loOWFzbnk0Mk9lWDZNdGRBUkxHY2w4Mm1OaTVGOHY2UmtiM3ZlajF3dEQ0Yi1wLXFLUmtUSno3M09PaTllakhsRTR2dw?oc=5",
+   "when": "2026-11-28T11:19:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "ipanema-leblon"
+   ],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n7c7bd86ab",
@@ -267,19 +317,34 @@
    "also": 0
   },
   {
-   "id": "n488928960",
-   "title": "Rio will have unstable weather on the weekend; rain can squeeze this Sunday",
+   "id": "na115c7eab",
+   "title": "Rio de Janeiro receives 2 million international tourists in ten months",
    "summary": "",
-   "original": "Rio terá tempo instável no fim de semana; chuva pode apertar neste domingo",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEpLQ3dSd0M0SVd5N3BtUkt4SEVzTDlNaTlyd2h5YTFaRl9WRDZUcGxBMTNpdEU4d3dsWU1OclN2amZFQndJWUQ1NE82WXlGc1NxdUJHc3YyUjNFbEZtcHZ1b3B1YmplN0NRdlNvRmFEZVNOcnIwMnNMcmhlVWNZSWtGWFZjMzR1R1ZCRVRjOUZzR0xMUWo1MDZURDBrRnVqbGVObGVVTTd6RlB5WGpoVHdQM2tDTXE0Tk1hcHNiWlhwSXRUSUHSAdQBQVVfeXFMTkM1Q1BnRGVTRmlNYWpWWVQ4SVpuSGN6MnN0VGpibkNfaHg1Q1VDaFY5WHBVQnZGS3JRNkJBUjVsOGRkODdjSDZKaGthcG83M2Q5eWpFbmRpczNMTkkwUGw4VkZPSk9zV2hjZF9XM2M4NnQydm5mXzhmc29BWHljZ180QlVUYUlPWDBybVlwUXVCWEo3bXlYUjJmQUhtYmdCNDB4NWowSk9ScXlaMEUxeDNCTnVlMDFxX0N4RFVmdVQ3LWs0MEhEcEZFSXpSMWJmNHBZWDk?oc=5",
-   "when": "2026-11-28T07:30:00+00:00",
+   "original": "Rio de Janeiro recebe 2 milhões de turistas internacionais em dez meses",
+   "source": "Folha do ABC",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGtlZXVyZ0RJWF9PN2psbGlUandadVlmTi1aN1FodDQyeDN4YW5fN3k4UzRKeVVkV3F5S3lXQ3NSdTNsTnYzRmtmaVM5R0V6VXFXQ2ZWcVZQbDByLVM1NVF0dXV3bmJGdG00UVE5TDI2SWZHdklmX005RGQyU2hxdklaR0VpdG9TalJnR1hPY0VDR3UxOFRNdUtMUXVNN3M?oc=5",
+   "when": "2026-11-28T07:10:20+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
    "also": 0
+  },
+  {
+   "id": "ne36d58362",
+   "title": "Weather forecast in Rio de Janeiro today: rain throughout the day",
+   "summary": "",
+   "original": "Previsão do tempo no Rio de Janeiro hoje: chuva ao longo do dia",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VSzJ6c2pMUWJhUGpMeEpOOEh3OTBKbVZwS2tVOUNYLVJnNmVuVFJITEVzM1YyT0hpUEZyMlJsTnNxRXlIRDRVV1ZhRnQ5TU5MTVp6a1RtTkhMLTJXdk5HWVhIZFB0bnczeURtRUdCaWQxTWx6LTJUMHBB?oc=5",
+   "when": "2026-11-28T07:09:29+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
   },
   {
    "id": "ne1df35602",
@@ -302,72 +367,8 @@
    "summary": "",
    "original": "Rio de Janeiro e mais 9 cidades em alerta amarelo de chuvas até 50 mm/dia e ventos de 60 km/h, diz Inmet",
    "source": "O Tempo",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY2NDNjI2ZU9faXU3WXVydzNha0dhX29lU20xZnRXTUk4V0x4WjFwR3FOWlQyR20wMUl2MnFuem9QQXoxVTNfOWJfc0NRSHVGWHhrZ2Q5S2syNXFPWVhpTlNJeGNFVFg4QkxIOEhoS3lrUFBCTmlFYS1zZlBPbG9PT3RHZXNWdFpTbms2Vmp3QTJxX0FpU0NkYTNvZ3E5a09rbkJPNm9UQ2tuNHlabDNfb0M1UE0yeHJ0REx4cG1VN05mMjc3ZmtoeWlkcDNSSkY0NGc3cnF5UUJMcjJlQTRZcVh3ejA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcTZCV25iYTg0YUotT2YzWG54aHZ3LWMwT3RlOTlLVER4a3VXZXREODJrY3dmS3FLcU01UUc2WDAyaS1CZnB1a25feFNoSFVadEdqYTZMcnVJanZKMHo4UENsNUJXTlNOQUd5SFdkdGNMQWhmeGx6c3BjeUZBblVCb29KanRJWHJ5WmVCQ0xVdG03NmFrZXI3cU1QYk1fRVRHdkZDamxfUjJ2Y1lhQk1CQktheHJpNm1pUmZfdlRSZkRjRHVyTkdEZkY4UUxPZU9yNFJQajBaT1NiV2x3b3Rv?oc=5",
    "when": "2026-11-27T21:36:24+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n6c6042142",
-   "title": "Gol will have A330neo on domestic flights selected from Galeão (Rio's international airport) (RJ); see plans and routes",
-   "summary": "",
-   "original": "Gol terá A330neo em voos domésticos selecionados a partir do Galeão (RJ); veja planos e rotas",
-   "source": "Panrotas",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONEFobHlQS2x1TUhyYU5sdmhZMXJNWTkyaHZEdWQwUGhQZmJxMWNfTjkwS3BaRFNwRGgxbzQycDF3WWhtSS1uZDJtbUtCdVlzT3did3o3c3Vma0dGQzZuaDdsMFo3azRTeVJicnpyR2ZkWHRUSmxEUHpnU21DekllalUtZ2t5YmptRHl1S1JNMEQzLVRhX0NNNVE1VHY2TWJ2dGp2Y0ZNYU9Tek1XeHM0Z2tzV216WXFmWUNZU2NJSEdQNHI0bXNuMHdXOEhLb0pYOUMzbzktZlMyMldlUFJfOVcta1I0NzRsRFlz?oc=5",
-   "when": "2026-11-27T20:56:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n95a545f68",
-   "title": "South of Minas and RJ have risk of excessive rain on the weekend (28 to 30/11)",
-   "summary": "",
-   "original": "Sul de Minas e RJ têm risco de chuva excessiva no fim de semana (28 a 30/11)",
-   "source": "Agrolink",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN0VESUJfb1ltS1RqY2FiV19Zck5RTktnWW1RMGR5cmpiQU45TjBMQU9PY2drc1h0Qkl5YlAxNUJNWjhGeXk3bGxIMms4U0FIQktJWTA5aWN2TUJfS0Y3U0R0Qm9LUGtzdWI1WUZQRDVlUkhKYTNpaVhVT2h5bFpfMnBaelVGbGwyRWdVNHloQUZPWmx6RG9qcHFRNWUzd3hWYXY4NUNHSTFDSFpMalNXX2Q2S1EtenprR0pad01HUldwRVIzU2RMSmo0ZV9kVFk?oc=5",
-   "when": "2026-11-27T20:05:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n19c291ae4",
-   "title": "Chief of TCP in Minas is arrested during police operation in Maré",
-   "summary": "",
-   "original": "Chefe do TCP em Minas é preso durante operação policial na Maré",
-   "source": "VEJA",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanN4VHkyLVY0ZlQ4TGt1RElGdjZXY0ZsWEgtMjBhNHd0YWZoVW01NUxxdEJwVkxDTWFYOHdYemRwN29CRFA1Vno5Z3FEcVlpbXlNNktiZndZM3IzemYxenJqZDF5QUtYQmJqc0JORzM0WFR1UGRNVXl5bHJWdHFxUWdfZmVVcE90b0JOb1ZGUFdxWnpUdkJMeVlfY25hdw?oc=5",
-   "when": "2026-11-27T19:24:07+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "airport-road"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nea218da18",
-   "title": "Did you know that Rio has warm water beach? See where the “secret paradise” is",
-   "summary": "",
-   "original": "Você sabia que o Rio tem praia de águas mornas? Veja onde fica o “paraíso secreto”",
-   "source": "EcoSerrano",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGppcVdncU1tLVNnR1NrNFRGNXFPZFR6OFdudEkydVdtTENDTFA4cm9aU1ROd0o4ZlBsMjRtVTZsU2p5WGg0VzJLX1NRaUhHcGYteHRZcjN5NW1DaVNiUE8wRWxlejZPYjJDYlFrTDktTDk0eDJEajktSFBrU1ZjOTFrcnhQeGRfSFFBS2RaQVJsSU1oSTlXVXpYWDk2VURRcGVoVEc1QVJTZw?oc=5",
-   "when": "2026-11-27T17:53:21+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -410,13 +411,13 @@
    "also": 0
   },
   {
-   "id": "n565c81b4a",
-   "title": "Operation in Maré against theft of vehicles has barricades on fire",
+   "id": "n4effe44b5",
+   "title": "Bope performs operation against robberies in Complexo da Maré; there is fire record in barricades",
    "summary": "",
-   "original": "Operação na Maré contra roubos de veículos tem barricadas em chamas",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1c4dVdXQUJVWi12UndWaEpNWmxScURLU2txZWQ1YTU3ZEFwQnE3b2NkMWgtMHVXdlF3UXFVN3c5T210djBTZ3RlcGpiNnpZV19ETzc4QXdsb1dINS1NY2xVQmlSbXdvQTQzd2JENFRrMk1nZ3ZKSEZRUjZQVGpEVDctRjJzeXU5V1JyYzRYeHhHb0Rrbm56MWFVTUp5X29qbEVxLWhfOFFqV0lTdXFhcVFpNjREZUdvZmx1X1c2NFNaT3FG0gHKAUFVX3lxTFBTbVpFVWtZOEJWTXp5S0MwZlN6VExleUF5ZXJ0UVdxajJxU1AtMGFPMk1MTm54bEpkUkxTZDl2NURYcDBGenh2YmQ5S1MxR3NFYUxEbXA2Nm9GYkVRa2N3NG9ock9IX3pMR3FIN1ZnQ0VlS0Q4NnpHbDFDUWNEaU94WVAxZDlHcHpyS01ldGdtYlN5NENuRm1keVAtZ29vM2w5TXl2N2JGTnhMU3NGQ1h0Umg5RXFvemJ1WXZvOVhHeTBCdWhTaG1PNEE?oc=5",
-   "when": "2026-11-27T09:51:00+00:00",
+   "original": "Bope faz operação contra roubos no Complexo da Maré; há registro de fogo em barricadas",
+   "source": "Extra online",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcHR1alhyVkpJWUg2eXlDd3J6VlJEMzdmenBxbTlmNk45d2haNVAwaG5ybnItLWpicGJQUzJZZ1kwZ3hGMG9SdUx1WmFRRWNDQTd0b1RFai0yNkp0UWU4N2IxS3pEZXZnM01uMTVsTktuWnI3Y096RXNlaS1kYWpFYzJRNzBJNFlBNEF6RzJNYzlsQno1UjZ3bDlnb1g5V04wcThBcXp5Yl9sZ1ItODllUWJOWkF6OUFOOXV2eVJ4WVh5MVVzNzNJYVdFVTZqMlFzX1hSdFc3RVZYanYxbWVwc1c1SV9CbnJhVXhmZkpVS2ZwcG1xRFHSAfYBQVVfeXFMTnB0dWpYclZKSVlINnl5Q3dyelZSRDM3ZnpwcW05ZjZOOXdoWjVQMGhucm5yLS1qYnBiUFMyWWdZMGd4RjBvUnVMdVphUUVjQ0E3dG9URWotMjZKdFFlODdiMUt6RGV2ZzNNbjE1bE5LblpyN2NPekVzZWktZGFqRWMyUTcwSTRZQTRBekcyTWM5bEJ6NVI2d2w5Z29YOVdOMHE4QXF6eWJfbGdSLTg5ZVFiTlpBejlBTjl1dnlSeFlYeTFVczczSWFXRVU2ajJRc19YUnRXN0VWWGp2MW1lcHNXNUlfQm5yYVV4ZmZKVUtmcHBtcURR?oc=5",
+   "when": "2026-11-27T11:25:37+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
@@ -424,7 +425,7 @@
     "airport-road"
    ],
    "translated": true,
-   "also": 1
+   "also": 2
   },
   {
    "id": "nc06b2c129",
@@ -471,7 +472,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   }
  ],
  "untranslatable": 0,
