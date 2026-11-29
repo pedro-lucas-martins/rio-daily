@@ -368,5 +368,105 @@
   "direct": false,
   "found": "2026-11-28T18:41:13.433343+00:00",
   "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 5186,
+  "out": [
+   "WAW",
+   "LIS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "LIS",
+   "ZRH",
+   "WAW"
+  ],
+  "airlines": [
+   "LOT",
+   "Tap Air Portugal"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-11-29T18:59:51.944711+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4781,
+  "out": [
+   "KRK",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FOR",
+   "CDG",
+   "KRK"
+  ],
+  "airlines": [
+   "Air France",
+   "Gol",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-11-29T19:00:01.211115+00:00",
+  "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-01-29",
+  "return": "2027-02-19",
+  "price": 5502,
+  "out": [
+   "WAW",
+   "LIS",
+   "CWB",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "LIS",
+   "WAW"
+  ],
+  "airlines": [
+   "Tap Air Portugal"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-11-29T19:00:15.725114+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-01-29",
+  "return": "2027-02-19",
+  "price": 7160,
+  "out": [
+   "KRK",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "CDG",
+   "AMS",
+   "KRK"
+  ],
+  "airlines": [
+   "Air France",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-11-29T19:00:24.164630+00:00",
+  "drop": false
  }
 ]

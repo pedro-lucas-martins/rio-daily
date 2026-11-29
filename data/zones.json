@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:03:05.470430+00:00",
+ "updated": "2026-11-29T18:59:39.592198+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-11-29T18:03:05.468570+00:00",
@@ -13,14 +13,14 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 60,
+   "score": 65,
    "computed": "red",
    "trend": "flat",
    "why": [
     "1,358 street robberies and 1,441 phone or pocket thefts reported in 12 months",
     "9% fewer (weighted) in the last 3 months than a year earlier",
     "19 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 1358,
    "theft": 1441,
