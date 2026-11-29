@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T08:58:29.009123+00:00",
+ "updated": "2026-11-29T18:03:05.470430+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-11-29T08:58:29.007362+00:00",
+ "shootings_at": "2026-11-29T18:03:05.468570+00:00",
  "areas": [
   {
    "id": "airport-road",
@@ -13,7 +13,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 61,
+   "score": 60,
    "computed": "red",
    "trend": "flat",
    "why": [
@@ -25,29 +25,6 @@
    "robbery": 1358,
    "theft": 1441,
    "previous": "red"
-  },
-  {
-   "id": "centro-lapa",
-   "name": "Centro, Lapa & Port",
-   "bairros": [
-    "Centro",
-    "Lapa",
-    "Saúde",
-    "Gamboa",
-    "Santo Cristo"
-   ],
-   "score": 60,
-   "computed": "orange",
-   "trend": "flat",
-   "why": [
-    "3,756 street robberies and 9,294 phone or pocket thefts reported in 12 months",
-    "2% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "1 crime report in the news in 14 days"
-   ],
-   "robbery": 3756,
-   "theft": 9294,
-   "previous": "orange"
   },
   {
    "id": "barra",
@@ -72,26 +49,27 @@
    "previous": "orange"
   },
   {
-   "id": "recreio",
-   "name": "Recreio",
+   "id": "centro-lapa",
+   "name": "Centro, Lapa & Port",
    "bairros": [
-    "Recreio dos Bandeirantes",
-    "Vargem Grande",
-    "Vargem Pequena",
-    "Grumari"
+    "Centro",
+    "Lapa",
+    "Saúde",
+    "Gamboa",
+    "Santo Cristo"
    ],
-   "score": 47,
-   "computed": "yellow",
-   "trend": "down",
+   "score": 59,
+   "computed": "orange",
+   "trend": "flat",
    "why": [
-    "681 street robberies and 957 phone or pocket thefts reported in 12 months",
-    "19% fewer (weighted) in the last 3 months than a year earlier",
-    "4 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "3,756 street robberies and 9,294 phone or pocket thefts reported in 12 months",
+    "2% fewer (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "1 crime report in the news in 14 days"
    ],
-   "robbery": 681,
-   "theft": 957,
-   "previous": "yellow"
+   "robbery": 3756,
+   "theft": 9294,
+   "previous": "orange"
   },
   {
    "id": "flamengo-catete",
@@ -117,13 +95,35 @@
    "previous": "yellow"
   },
   {
+   "id": "recreio",
+   "name": "Recreio",
+   "bairros": [
+    "Recreio dos Bandeirantes",
+    "Vargem Grande",
+    "Vargem Pequena",
+    "Grumari"
+   ],
+   "score": 46,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "681 street robberies and 957 phone or pocket thefts reported in 12 months",
+    "19% fewer (weighted) in the last 3 months than a year earlier",
+    "4 shootings recorded in 30 days",
+    "2 crime reports in the news in 14 days"
+   ],
+   "robbery": 681,
+   "theft": 957,
+   "previous": "yellow"
+  },
+  {
    "id": "copacabana",
    "name": "Copacabana & Leme",
    "bairros": [
     "Copacabana",
     "Leme"
    ],
-   "score": 45,
+   "score": 44,
    "computed": "yellow",
    "trend": "up",
    "why": [
@@ -269,7 +269,7 @@
    "bairros": [
     "Santa Teresa"
    ],
-   "score": 17,
+   "score": 16,
    "computed": "green",
    "trend": "down",
    "why": [

@@ -1,21 +1,222 @@
 {
- "updated": "2026-11-29T08:58:20.480295+00:00",
+ "updated": "2026-11-29T18:02:58.380010+00:00",
  "items": [
   {
-   "id": "n9a11fbdeb",
-   "title": "Rio de Janeiro Nightlife Tonight: Free Lapa Samba Before 8 p.m. — November 29, 2026",
-   "summary": "Five Rio nightlife picks for Sunday 29 November 2026, from free samba entry in Lapa to a three-show Botafogo night, with a 94 per cent rain forecast at 8 p.m. The post Rio de Janeiro Nightlife Tonight: Free Lapa Samba Before 8 p.m.",
-   "original": "Rio de Janeiro Nightlife Tonight: Free Lapa Samba Before 8 p.m. — November 29, 2026",
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/rio-de-janeiro-nightlife-tonight-november-29-2026/",
-   "when": "2026-11-29T08:03:07+00:00",
-   "tone": "good",
+   "id": "n11155896e",
+   "title": "Copacabana New Year's party will have 77 facial recognition cameras and alert in up to two seconds",
+   "summary": "",
+   "original": "Réveillon de Copacabana terá 77 câmeras de reconhecimento facial e alerta em até dois segundos",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYXVqNktnQkUwU1FITXozNmsxNmZBNmFCMDkyUFd0QmVxU0RRajhndlFFdllIVk5FOTc1VnBKTnVBdllQY1ZGTHBrcU5RQXNIcG5Td2wxa1JyTHFoejBxaW90X0tnNEQ2TGoyT25qbkFBVzR3SFVyMHEzeWJwUklwOXV2MjRBMC05UHhfMGFDOVZDOHlYN3R4bmtOcGJaZXFBMy03X2l6SVd0SjE0UFpHS3kyaEdwSTZKRjg2aFY5RHd0Y05oOHhqcHN1YXl1eWpSdTNJWUlUNFpod0RpVnh4UnRXTQ?oc=5",
+   "when": "2026-11-29T16:54:44+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nd4f64ec9f",
+   "title": "Cases of violence around Lapa, Rio, expose the climate of insecurity and the presence of faction",
+   "summary": "",
+   "original": "Casos de violência no entorno da Lapa, no Rio, expõem clima de insegurança e presença de facção",
+   "source": "Jornal de Brasília",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdXNkX3U5dUxMS3dKRmc3M1ZMTFRmVFlKeUliZzJqMnhOeUJEdDNTbHN2eHhERndWeUxoMkNXX09QZDdlTzNUYzNIdnNCbm80UTZoMkh5eF94bzVxbnM3LTdqUlFzazc1QWZjNzFCOFBkUlpXRkdQcW9pM1JEMTZ4cVc5SERyOE1JaEUtXy1YbHU2Nld4YW5hQk1xellNalVVMko5VF9uSFBPQk5ZZlI5R3BLbHRnN09EWmo3TTM1TVVtNXY1V3ZMNGhORE85TTVQZlh6c19sMmVKQQ?oc=5",
+   "when": "2026-11-29T15:44:22+00:00",
+   "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [
     "centro-lapa"
    ],
-   "translated": false,
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nfca6cc2c2",
+   "title": "Rio de Janeiro and 9 more cities enter on yellow alert of rains of up to 50 mm, says Inmet",
+   "summary": "",
+   "original": "Rio de Janeiro e mais 9 cidades entram em alerta amarelo de chuvas de até 50 mm, diz Inmet",
+   "source": "O Tempo",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQzdPMHphbUlwb0lwNjJka0lyblhYOXRhY3pFbDdscnRodFpTMDdtZVB2RmZvYmVRMlRPeDQyVW52Zl9la25UNDkzTVFaVmtzeDA2OXNSMmF0djFva1JXN3o4WENOUTViY1J4UlZYUlRrZmZqV2ZyYTBjNmJ3NWc5a3NuTW1ZUTRkRlpBLUp0WmxwT2wxTS03cDRkdkZ5aE55X3NDSU9QYTJ1LXdBLVNvV05WWmMwX2tTTnpDZ0xUWm1nSmxsNGN2bGtNcGc?oc=5",
+   "when": "2026-11-29T15:25:49+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n8e8592c23",
+   "title": "78 mm storm causes flooding, landslides and overflow of Rio Sacra Família in Mendes",
+   "summary": "",
+   "original": "Temporal de 78 mm provoca alagamentos, deslizamentos e transbordamento do Rio Sacra Família em Mendes",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbWJGTmw4dy00LV9QbmxPSGNya0k5dmJPZXMxSmtxTFRWM1E5d08wYTNjcDdpNW9IRHgwTkdfTm1TbkZYc1FISlNCcE9vOTFTY1ZvUjBhNU5xM1UwdEtuZHZrZ2dCREhkTGlrVEU1aUJNWUxla0J2b3Q2TENtWllXN1U0VFhCTjJPQkk2YUM4Mzd1YlZNY1NsT0Q1OUIxS2tSYVFfazcxT1JVd1pEUXVtUlE5SDNmZ0thUUFqZTdubU9SWDlQVlZZNmRiMEpGN0hYRlhOQUYwc05feHBxWlJwQkhEcTBaNlRTYm1pejd3WVI4UW05NF9BOFZGdjlaSGREa2fSAZACQVVfeXFMTWZJdmlVd1VQV09QTHRsQXBsbk5FQzRsdXFiR1lBTVE1dXdnWUIzVlNkYUp1azlYM1N4NmVPSDNpNGN6dmNfWl9jcEJSZ2VmVzlZdGQxWGtyRUE5eEhzV2NHMzM1UGJycTBfNW1CQnVyVHlNRFU0S2NTQ3ljWndreldjVm92dVd3blZYd1JORmEtZFAtWTJhUzZKUGNiMWZKX3JEc2YySGRUcDhfU2ZkU0tsS3NpZjU0S0k5X2hYcVVzeDR4UUQyRGNkZkJuN2JkYndHYXBPNXdxQ1dhT3pnTXNMQnI5SHl3QXV0SVdTRTVqYXFzeHJfUFRNWGhuV2ZJZjgtTVNBdXlrR1F2c09GMkc?oc=5",
+   "when": "2026-11-29T15:09:12+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n1f1fe9d19",
+   "title": "Under rain, complaints and tensions, Maria Bethânia imposes herself in Rio festival in concert with Roberto Carlos songs and duets with Vanessa da Mata",
+   "summary": "",
+   "original": "Sob chuva, reclamações e tensões, Maria Bethânia se impõe em festival no Rio em show com canções de Roberto Carlos e duetos com Vanessa da Mata",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUTZ1NXB5TllfOWhPdFJFZXBBZG9ZdEdURUgzbFRCX3JuODhiX1JBV2VYeG0zcU96QXVxV1oxREFCWDVuTkNuT3VKMVo0VmJaQzY2eHhNdDBlU3BySkhuSEJvVkpsUXhybDJ2Umd0RjN2VFFURDM5WDhTRmx6bl9sMmI1b3l1QU9WV1pXdEVUXzdEUnhXeUx1Q29aQ0FtN2RCSWZibmpJV3h0SmxKTE1IUzk0eExhY3o2UzBrQkF4QndmY0dDS3hrV0NJaGtQM2tKRnBOQlpUNnlrSnBaU19YSk00LUliUDdVN2pSSk14ZEl5Y25OWFlNcWhPWWM2UnZVWmQ3MUJJU2hDVjZMbXBWa3VTNTNxYndUSFM3TkZscEpUQzB5eDhQT01yWVJtbmcxek9waURoSHdSYlhoSnJpX0Vn0gHQAkFVX3lxTE9rZ3RybjZFU1hlSjJ0ZUJFaTZSVnJYRDVMaEJEMm5ET1RlMFFuX1Ruci1neHZpM1VvQ2FhT1ZkZy1RVWZjQVNxWkNSYjNVbGpXeC1OSGxaNVB1QmVTb05WeEJLYS1aaGRwUmg2NC1VUm5IZjgyNkFlVHNDa2VzYTd4aVR4ZXZieXFrVEtENVRPN3VuYXdsckhNemlPUGJrendIZ00zWUNfNENIcjNMbzl4QTVHb0p2X3hDU1paSHhRYkoybmVSRm1Pa2VYYnNWRmkxaFhLVFlaakNWYzFWdnprQ2lYVUNzX09MX2RZNkRkSnB0Zm9IanRrVk94R09UZE5UdGIzZS1keDJOV3NMWkx2UThzX2FVWV9Zb18tYjNaa3BHeTF5SFRLajlCTUxsYWdfeDk1STkwbXN3ZGE2ZUZCZnFIa3NOcC1kUnJVLS1NNg?oc=5",
+   "when": "2026-11-29T15:01:06+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nbae720e41",
+   "title": "Intense rain causes flooding and falls of trees in various areas of Rio de Janeiro; orange alert remains for the Metropolitan Region.",
+   "summary": "",
+   "original": "Chuva intensa causa alagamentos e queda de árvores em diversas áreas do Rio de Janeiro; alerta laranja permanece para a Região Metropolitana.",
+   "source": "Repórter Maceió",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMWNxT0FQLU1rOVRMS3RCMl9la0RLUzFvZk9XZjd6MHpZbTVHWFcxRE84VlRhMDl2S25WcjlkSWoydUhGaWR5NTdCclNUdEI5NEUteTllaXRWcVg2SUJpdlZSaElDbXRvQUk5THVoNUhDcDdCNmVIakhTS2RHVm1DaGdBSzVFX3drWWdLMzdJZWo1TjBVSHRoN1ZkdXh5UHBTUTE4SnZ2UXRTdUU4OGpTV0syX09paHo2WEh5b0ZNaHBvVmRoMFBqVnQ1d1RSd2w0MWRTbkJZSnBnOTdXYjhJTEstcFhvU196QzQ0bzBkSFI4MUMzWExtNlAwRDBVcWM?oc=5",
+   "when": "2026-11-29T14:20:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n8a5d2210a",
+   "title": "Intense rain causes flooding and falling trees in Rio; alert remains for possible disasters in other regions of the state.",
+   "summary": "",
+   "original": "Chuva intensa provoca alagamentos e queda de árvores no Rio; alerta se mantém para possíveis desastres em outras regiões do estado.",
+   "source": "Repórter Maceió",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPanZWYU9HczNvelNPQTBVdXJabHkta2VEZWpOel9ONndCNG1MeVpsTlhIcV83b09vcFRZbDFhallrMS02RHpyeEF5VEpFTUdaaG5LVDQzRDEzNTVrRG9nU0x4M054MUtkcGlVLXJOc2xCeERTN2MxZW42b01kZXo2U2VBVDE2LUR2SG93dWJfQjlJOUJ5VVlfMWtZb3NjVHJtMGNnZm9Sd3E2UF9NZ3RTUkNnSVljOUVjekFSNUlhOWFpM3ZDdVUtSFIwQUpfcUNMLU5LOXZZSVduM2xFRmsxV2FkUTVZZVZCYVZKRXNNa1N1UQ?oc=5",
+   "when": "2026-11-29T14:16:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ncf736ead8",
+   "title": "Chief of Ramos opens sale of costumes for Carnival 2027; see how to buy",
+   "summary": "",
+   "original": "Cacique de Ramos abre venda de fantasias para o Carnaval 2027; veja como comprar",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYWZPTDhLV0FDVURtekw1VC1yWC1ZbEVHWlNGSVotb2EtOW9kN19VZXFsUWFVUnAzV3lNLTQwak5qODlwaTZBM2R1QU9vZjBTY203blI1dHE1RFdGX2ZZOEUxVmNmLTNCdjIzaUVwU3ZOOG9Va1hxNVJVMGg0SXlzYXBzM2lzTk9XZFUybFZzX1lWc3VkTFZnQVZ4Uk05WUZsVmtBMm1uOVktaEpMLUY0WFpyV1UybjJOUlRBb3k4QzVkVWMtS0kw?oc=5",
+   "when": "2026-11-29T13:57:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "airport-road"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nd2ccc725e",
+   "title": "Christmas tree of 80 meters will be inaugurated in the sand of Botafogo Beach",
+   "summary": "",
+   "original": "Árvore de Natal de 80 metros será inaugurada na areia da Praia de Botafogo",
+   "source": "Jornal Agito",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXp1VFpHY09XUGROLWVYdW9jbG94R3Q0M0FXVnlVVGJBN2NQdllmRFRUY0lhbXY0Q0h2TXlodENhQ2lFUEM3RmFIazZuQlNQVmJUdXR4S2VvVlgtTUNvaFRWLWo3VUk5ekRhT1FPU3dSbzVMLTNnem1SbHdhTy1oQi0yeENZY1VlVFJXNzR5bFlQaEIyU0hKQV82NW5zSTJVR1RnNw?oc=5",
+   "when": "2026-11-29T13:31:45+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "botafogo-urca"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nf8f19f688",
+   "title": "Miners participate in craft festivals in Rio de Janeiro",
+   "summary": "",
+   "original": "Artesãos mineiros participam de festival de artesanato no Rio de Janeiro",
+   "source": "Jornal Panorama Minas",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTlVRTRHUHFOMmNFeWRCN3JsV1pvWWdNUmJGZ1ZDZG9ZZ01HRFFPemlDa1dRWl9XVGNxTEh0X2hBZnZpRXN3WGxNRXJtcllULWt1Tkl2QjdqX0V4ZVl5TmhidS1KeTJoWm1GeDlZTWlzSlJkdGhMekJtVERtM255M0xTZGc4cHRZZEZqWWlsOXJycmJlOUQwcFF0YVNOWU9BUm94YUtscWtHMG5D?oc=5",
+   "when": "2026-11-29T13:13:28+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nf20002c0b",
+   "title": "Storm leaves flooding, falls of trees and interdictions in Rio; Barra records 123 mm of rain",
+   "summary": "",
+   "original": "Temporal deixa alagamentos, quedas de árvores e interdições no Rio; Barra registra 123 milímetros de chuva",
+   "source": "Rádio Manchete Rio",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNk1ISXdxbHlEVHVGN3dJVWM1bFBTNE9MWl9jcDF5MFVYd1NFc0k5a0hKWUpNS0lZeW1oYXFXX3VLX0gzMnBOV1dEOU4ta2xtcHZIWDVNcVplcDdWcmNiczQxSXp4V0xEZGpiWGd0VE5fRFk4YUxRdkdnV0R0dEstcUh6Q3RiUWx3N3NUMEs3b2lQcWxhRUFCMV9WeThsZGJyZHZ3SHBBZm1DN2VOZ0tXeVpCeU1zckFFV3ZFWjlmMV9Vd1Jaai1NcG01V0o?oc=5",
+   "when": "2026-11-29T11:56:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nb80ce5df0",
+   "title": "Storm in Rio causes flooding, interdicts streets and accumulates 123 mm of rain in Barra",
+   "summary": "",
+   "original": "Temporal no Rio provoca alagamentos, interdita ruas e acumula 123 mm de chuva na Barra",
+   "source": "Agenda do Poder",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbW5zLUVpR0xJcFY2XzNLeUN4Zzl2S2FucDZ1UGo1RTUwTHl4YXM3cW5fd24yTWRVSjh3aGw4U3lZZnZxU0xUVnFLYXVUSm9QUm5maFdlVldWUlh4dWRmNWZRNmtaaUY4MmF4RTQ2SThBd1U2endYakw4ZnVtQmJ5VHVaNGxsV1VBWVVHdkpLN2lMLXA2T3FkTUYtRzYyd2FBTmFqODVTV21wWTliTDM3cUZwb2M5UQ?oc=5",
+   "when": "2026-11-29T11:33:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n8b16eea7d",
+   "title": "New Year's Eve party 2027: private parties in Rio de Janeiro",
+   "summary": "",
+   "original": "Réveillon 2027: festas privadas pelo Rio de Janeiro",
+   "source": "Riotur.Rio",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IVXh3R0d4OUFMYzNneXlWMkowbVQzYWZiV0lBNzZOc1lUTDZaNmNkSWZ0U3BFN1U3QUtRMTJvZ2NpY1AyazM4azNDUmJGM1lZQzZEOFo5QlQwa3FFX0dBUU9jV2tkZlYzdjBYRU94a2tGbUtjSjZ3?oc=5",
+   "when": "2026-11-29T10:25:08+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n6721e841f",
+   "title": "New Year's Eve party 2027: Dinners and Orders in Bars and Restaurants of Rio",
+   "summary": "",
+   "original": "Réveillon 2027: Ceias e Encomendas em Bares e Restaurantes do Rio",
+   "source": "Riotur.Rio",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODhqRm1ubXY5aVZKemtkazkwR0RpMnhHUTdUTUJlTFRpb0FmVTduV1hMNWx5M05JakZLbVpTOEdEQzEzbGhOcUxxczNMZnNQai1CUUktNlE2SnRXSW9sQ0tzYm85QVVGUmF5MTJkYmkyOG1uVXBoQTNCY1drM0lZd2czcXRvbVFL?oc=5",
+   "when": "2026-11-29T10:25:08+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
    "also": 0
   },
   {
@@ -49,23 +250,6 @@
    "also": 0
   },
   {
-   "id": "n555124d7d",
-   "title": "Learn how to parade at the Branch Chief at Carnival 2027",
-   "summary": "",
-   "original": "Saiba como desfilar no Cacique de Ramos no Carnaval 2027",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGV5YUNUUnozUTFLSFc3d1hqWTJRandZalF4b3JVN0s4MFRwckpvaVZMTkVUbUJSV2RUTTdaV0RJOVd4ZjNDSThpNjFtQnBjV1VHa3gwSUVDU1FLVlljNWxsUmJsM094X2JFWXJleklqMWlkV0lXaGY0bjVKcHo2VHp6TGdieVVxdUZOaEQzV2dUQzBaN0RHLXJmWjkyOWFDUk45SVNIZzYzQ3lyX2hmQ2drRW42YTlUd2RNdmZnNklzaXJ3UmM2TUtqQmQybU3SAd4BQVVfeXFMTjdHTEZDa0ZQM1BCVURTWkdFLXp3clNadDI5eTZ4Sms1M1JxTzBvdlNyeWNWSFRod2FPYzFHU0xWMHpSaVA3NUVLMTA3cTN5Tm0yczF1SktVT0dYMW45UUZ6T1Rha2VfYWJ6UXF5NVdXZ1lsNVd0VVpJNWVic2RhUmRrMXhmdTFJODV1ZW5zWVBQN0VMNUFad0pjV2lMMGVHa295TlV1STZkblo5NUJxTGpDQlE2cXhRd0lzekZBd0IteXQyNlhYVERkYUFSVzFGTjd0RWVrTWJ2RktMVGxR?oc=5",
-   "when": "2026-11-29T08:00:09+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "airport-road"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "ne73ecb619",
    "title": "Weather forecast in Rio de Janeiro today: INMET’s accumulated rain alert",
    "summary": "",
@@ -78,7 +262,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 5
+   "also": 2
   },
   {
    "id": "ndf5246fcc",
@@ -94,21 +278,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n6a27b123f",
-   "title": "Architect debate crafts and sustainability in festival in Rio",
-   "summary": "",
-   "original": "Arquiteto debate artesanato e sustentabilidade em festival no Rio",
-   "source": "bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1RaM2xQd1Y4UndYZ25oT0I5MkRtQmZnTWtISkoteG5lNU4wNGs5SFhKTTRzRDF3V0VTOEVzX2gteGJYYzBLNWRuVG1QUll2OEVyWjlfNmtRWDFhMEw4QVZNQmoxREd6QlI1YmZmUm80NjJqOWdGREdMZ1FraEktMDdqNFg4TjRCNGlrbFQ2aGpPUUtRSVFCdVhJWEFLaWZwU3ZCZTgyMnFUdw?oc=5",
-   "when": "2026-11-28T21:06:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "n240abe793",
@@ -141,7 +310,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "ne4ae11a39",
@@ -174,6 +343,21 @@
    "also": 0
   },
   {
+   "id": "n27e5f7772",
+   "title": "Craftsmen earn national showcase and make millions at the free festival in Rio",
+   "summary": "",
+   "original": "Artesãos ganham vitrine nacional e faturam milhões no festival gratuito no Rio",
+   "source": "bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXZOUW50Q2ZmUnBhazRMcnhqeXlzb3Z2dm9VUXRTSEJpVTZfcUpGS1lYbXhyUFNUV3dSckVQX1k3TndHRUZucENtRC1aaGM1ZHlVaElDWFNOM2xYdHNjRG53aExHcHdEUG5ERFViR1VRN3lpTXFObWxWOXhjdl9VYTRfbVl6LVlYQno4ZDNKU0F6ZTdmenpveGNxWVpVZmtqVUx5X2lXSlVqWHV2SWVrcjRLRDEyNWloanc?oc=5",
+   "when": "2026-11-28T18:15:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "n976c3f2ff",
    "title": "First Carnival March of Brazil was born in Rio de Janeiro 127 years ago",
    "summary": "",
@@ -187,21 +371,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n47e76a304",
-   "title": "More expensive passage in Brazil does not prevent failures and overcrowding in Rio Metro",
-   "summary": "",
-   "original": "Passagem mais cara do Brasil não impede falhas e superlotação no metrô do Rio",
-   "source": "ncnews.com.br",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnU0RXRFbno0QWozMHBEc3dXSnlfZjA5UUlYUnFOYWxBeGp2TXRPU3FkOGpqYWZUc2lDVDBEZmpoVHJ4dkpvY3hVR2pNN1JrblhfRW0wSmdlQmdWMzVjQ1BneUJaRUJHMGN1WjBPckRiMHlYNkl0UExqU1daWExZX2tvREJXb1NJbVQ4eUsyZkVkLXBpTmlsZTAyS2VRelA4bjlNYk1HazYyNGZHVTJWeg?oc=5",
-   "when": "2026-11-28T17:20:33+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
   },
   {
    "id": "nee4c2a6eb",
@@ -219,47 +388,13 @@
    "also": 0
   },
   {
-   "id": "n6c8276f65",
-   "title": "Casting Progress has Armandinho, Carol Biazin, Cone Crew and Awurê in December at Lapa",
+   "id": "nb0046c410",
+   "title": "Free exhibition of Picasso arrives to Centro of Rio with 120 original works",
    "summary": "",
-   "original": "Fundição Progresso tem Armandinho, Carol Biazin, Cone Crew e Awurê em dezembro na Lapa",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3ZjY3FDdDB4eEd2enNLbmR3QUVSM2s0U0NJQzN4RG5nVUJJR3N4SVFoZjBab0xidllXUVlIWVEyLVRiWEZ3NXFPMmpJVlRPZEJyLXRybEVXTGFCdEl6dVlQLXo2VW5GOFJtME9JS1ZIQUJNeG9tNmYyOGMxX2ZrNzRfMzlXZDNUSk5fbGZTVFhfb0llakUyYmxQRTZ5bkxBeWIzMjRZYl9xUW82LXlBSg?oc=5",
-   "when": "2026-11-28T16:42:18+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n65dfc7ef2",
-   "title": "Free exhibition of Picasso with 120 works opens on 22/12 in Sesc RJ, in Centro of Rio",
-   "summary": "",
-   "original": "Exposição gratuita de Picasso com 120 obras abre em 22/12 no Sesc RJ, no Centro do Rio",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzlYU1I3VlFuY1ZXVTNaNE53UVhKTUt0NEItOUFiV0ZJSnJVdVBqeTkxamRPdHEyb0VXUlQzTGgtVTBpN1l2SURSeTVGUmFrdnU5c3RFc3p5TG5JODdiNV9XazI5NThYcTlNelFRSVB6aWh5NlREc0lsc0hfV3M2SXNvWDQzSVpvQk5hcWJ1bWtpSExUZ0l6cEJDSnp5Wmx1a3hTVzJjbGpzTFNST0pFSWlR?oc=5",
-   "when": "2026-11-28T16:42:18+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 3
-  },
-  {
-   "id": "nc897ff8bf",
-   "title": "Summer in Lapa: Casting Progress announces international shows, samba, rap and Carnival rehearsals",
-   "summary": "",
-   "original": "Verão na Lapa: Fundição Progresso anuncia shows internacionais, samba, rap e ensaios de Carnaval",
+   "original": "Exposição gratuita de Picasso chega ao Centro do Rio com 120 obras originais",
    "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS3V0dVcxZ1o3ZVRPNHp1M2xtY0xGWmcwM3BUYk9lSWVlTUsyUU5jR1g5TDF5YTlXeGx3ZjJQV2NQUml4OTZYRk9wTDlMRXhDSWtSN2NFV0lpbW9aYnMwejc1aWQ3OUMzRnhVUVFtam9DdWRnZlFyVDBTUTFMQ29HQVJ5cGF6WG5SYnh4S3pSenZDUlBPTEdsUmhpeVJwdFJ3RXB0OXJwZnRwa1hpTVZMNnBQUFUzWDlIV0tmWFl6cTlGWTYtRHNPcHlGMzR4YjJlVnFjcER2UQ?oc=5",
-   "when": "2026-11-28T15:42:00+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGVMUVF4Y2pUN1FWb0ZycDhKbnQ0cjVYTkVuakJKbXJmekIxR1dSVEV4a0d6N3VKQ1FYN3h5bHp4YTVlTGp6aDJxc0VGYzcwQUVkSF9SSkdIUTZjcmF6SlNJNENTYkYyWm1iODNOaXJDOTlYUDVBS0dzY2kxZVdiV200YTVMS0cxbDc4SEszQmZpQktUdkFnTDdCYzFVdmJqYjVnY2FtZnhqYTZ3NjRGWE1HR3YtYS16Zzg4WmJSOFA?oc=5",
+   "when": "2026-11-28T16:22:19+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -267,114 +402,7 @@
     "centro-lapa"
    ],
    "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n5299ee381",
-   "title": "Classics of Brazil brings together great names of national music, mobilizes more than 3,000 professionals and moves the tourism of Rio on the eve of summer",
-   "summary": "",
-   "original": "Clássicos do Brasil reúne grandes nomes da música nacional, mobiliza mais de 3 mil profissionais e movimenta o turismo do Rio às vésperas do verão",
-   "source": "Eu, Rio!",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcDRKV3pMem54QTZfX19EaTJtQ2Nqdjh1Z21zREhvN2Q2a1NWNHpobU5hR0k3SkZlX2ZfZlF3WVVMZG04MWhYdFlZcThVWmxwME1IalU2eGpJRnFSdUd0NUdKdFZNQXVCSHRxOHE4OTJXbXZDVmFGOW9WeGVCT1dXMVp5OXRBNGVQQ0hJSUVIdnJjeGxqaDlMMEJYRjVuNmxhekg0WUdiNG9GdmVOTXNjRFJHYmxnTllzdkw5emdFcEtXVzVHZk43dm4yZE5SSFZTYTVpMHRR0gHWAUFVX3lxTE1wNEpXekx6bnhBNl9fX0RpMm1DY2p2OHVnbXNESG83ZDZrU1Y0emhtTmFHSTdKRmVfZl9mUXdZVUxkbTgxaFh0WVlxOFVabHAwTUhqVTZ4aklGcVJ1R3Q1R0p0Vk1BdUJIdHE4cTg5MldtdkNWYUY5b1Z4ZUJPV1cxWnk5dEE0ZVBDSElJRUh2cmN4bGpoOUwwQlhGNW42bGF6SDRZR2I0b0Z2ZU5Nc2NEUkdibGdOWXN2TDl6Z0VwS1dXNUdmTjd2bjJkTlJIVlNhNWkwdFE?oc=5",
-   "when": "2026-11-28T15:23:52+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n63d78a728",
-   "title": "Festival Arpoarte gathers about 300 artisans from 23 states at Pier Mauá, Rio",
-   "summary": "",
-   "original": "Festival Arpoarte reúne cerca de 300 artesãos de 23 estados no Pier Mauá, no Rio",
-   "source": "WebTV Paracatu",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmFBRVNBQVRTNVFiM01ROHJJTE9GT2VnV2NKaWNKYi15eWRYWmpGSkxWc3d6TDcyenBFR3ZiekxqeVFjYzktZ3ZWUjByazBLZ2x5emZUb1p5b3pyRmwyamtRZGNJQWk3SmxyalFVUzhROTZkcV83bFJyVHFFYkpYQnJGa182Qi1oSFQ0VEIxdkpkelJfbDVlbEpoUXBpanAwZ3RicEtqUjg5OXB0Z3dUNVNDd1B3cDkxSDZDeGxB?oc=5",
-   "when": "2026-11-28T14:20:52+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n722f962ef",
-   "title": "DF Handicrafts gains national visibility at the ARPOARTE Rio Festival",
-   "summary": "",
-   "original": "Artesanato do DF ganha visibilidade nacional no Festival ARPOARTE Rio",
-   "source": "VOENEWS",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjBIc1IxcGEyMnNXQXFWM1E0eTdUcGNlQnJVQ20zd0pqTmVjTmJPNzZ1MHJ3ZGgwR0NzS2p0YUdZcXZfSEVkVlR0WnRzQl9qN3NNNzFsUF9meGhTRnQ4YnpGUkZGUFA5dFZSdUZ6OWg4S2RySTJaTUE0NktMR25mUzFjcmotbWZaenFTME5xaFNfQjhHc1RtRw?oc=5",
-   "when": "2026-11-28T13:15:05+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n7c7bd86ab",
-   "title": "Market believes in Galeão (Rio's international airport) and capture of titles reaches R $ 1,8 bi",
-   "summary": "",
-   "original": "Mercado acredita no Galeão e captação de títulos chega a R$ 1,8 bi",
-   "source": "Revista Asas",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb05HbnFSb29DOW52cUM0TVB3T0duTnRtQ25FWi04RGZKZVdZUU5vS0V0cm5jWXRvV1M4YnRUQU5ZOFFGc19Ma3g4SGh6NDJJZ2pDQkZXa3hNYnZoX19ad25tSnVRQ014SjBfUmRHdWFlQl94NWdmbHdORFI1ZFpndTBFcVVrSU04VHpBSEttRHQ0RDROQXNiVDRmN2xONzBN?oc=5",
-   "when": "2026-11-28T09:40:26+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n488928960",
-   "title": "Rio will have unstable weather on the weekend; rain can squeeze this Sunday",
-   "summary": "",
-   "original": "Rio terá tempo instável no fim de semana; chuva pode apertar neste domingo",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEpLQ3dSd0M0SVd5N3BtUkt4SEVzTDlNaTlyd2h5YTFaRl9WRDZUcGxBMTNpdEU4d3dsWU1OclN2amZFQndJWUQ1NE82WXlGc1NxdUJHc3YyUjNFbEZtcHZ1b3B1YmplN0NRdlNvRmFEZVNOcnIwMnNMcmhlVWNZSWtGWFZjMzR1R1ZCRVRjOUZzR0xMUWo1MDZURDBrRnVqbGVObGVVTTd6RlB5WGpoVHdQM2tDTXE0Tk1hcHNiWlhwSXRUSUHSAdQBQVVfeXFMTkM1Q1BnRGVTRmlNYWpWWVQ4SVpuSGN6MnN0VGpibkNfaHg1Q1VDaFY5WHBVQnZGS3JRNkJBUjVsOGRkODdjSDZKaGthcG83M2Q5eWpFbmRpczNMTkkwUGw4VkZPSk9zV2hjZF9XM2M4NnQydm5mXzhmc29BWHljZ180QlVUYUlPWDBybVlwUXVCWEo3bXlYUjJmQUhtYmdCNDB4NWowSk9ScXlaMEUxeDNCTnVlMDFxX0N4RFVmdVQ3LWs0MEhEcEZFSXpSMWJmNHBZWDk?oc=5",
-   "when": "2026-11-28T07:30:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "na115c7eab",
-   "title": "Rio de Janeiro receives 2 million international tourists in ten months",
-   "summary": "",
-   "original": "Rio de Janeiro recebe 2 milhões de turistas internacionais em dez meses",
-   "source": "Folha do ABC",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGtlZXVyZ0RJWF9PN2psbGlUandadVlmTi1aN1FodDQyeDN4YW5fN3k4UzRKeVVkV3F5S3lXQ3NSdTNsTnYzRmtmaVM5R0V6VXFXQ2ZWcVZQbDByLVM1NVF0dXV3bmJGdG00UVE5TDI2SWZHdklmX005RGQyU2hxdklaR0VpdG9TalJnR1hPY0VDR3UxOFRNdUtMUXVNN3M?oc=5",
-   "when": "2026-11-28T07:10:20+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "ne1df35602",
-   "title": "RJ Metro has the most expensive ticket in the country and accumulates passenger complaints",
-   "summary": "",
-   "original": "Metrô do RJ tem passagem mais cara do país e acumula queixas de passageiros",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV2Z3UTVSbk41R1RFVmxZdm5ucW9xYTRTaHpUYnJBVDdWdHljc1hoS2laR2t1cDhiOXp1THktcnR3aDdTQzFkVnNnbzM1NzQya01Jd2E3NkdKTHNSOVR2ZDBIeWpDNFhrcmNnelVuOFF6VUZ3NTRHSlQzRUVMczI2Mzk2bkpmakNsN2VSS2JHTUJxdlFCUkxfRG5xZjJxWE1TOE1KR0Uyb0F1Vm9MVFV6azlMQ01zcXRnSzlRcXQzWmI2RXhpX0JyVHotSTczeVFaaTRzaXJB0gHkAUFVX3lxTE9VbFFMZUhDMmRTRzlScFFvbUltWDNCNW5uUUVFU0UwTUhpbDVnNXd5WXc2R2p6bUZrX0dCNnpMUmJQcUszYjVscnZWc1RHSUxxR21YSUR6M0FMYWlCYjZXa2pPdVdKQXQzTlM5RDYzdjA1UmEyWmtuTWhvaXhfcUM5X1lYeE90TFBuMHVOU3RuNURZbEs1eXFyb0pmZC1SYWtKWXBodFN6SzBNdkR3U3NVcUhXZXN0ZkFzRTFRbkkyNWlzY2tVYkU0eFpBdkREeUpob0pWOEpjT2VPMVlHVTRPVDdCOA?oc=5",
-   "when": "2026-11-27T22:25:02+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
+   "also": 2
   },
   {
    "id": "nb3c9e1567",
@@ -438,21 +466,6 @@
    "tone": "bad",
    "grave": false,
    "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n15213104a",
-   "title": "Cold front keeps heavy rain in Rio de Janeiro and state goes on alert for flooding and landslides",
-   "summary": "",
-   "original": "Frente fria mantém chuva forte no Rio de Janeiro e estado entra em alerta para alagamentos e deslizamentos",
-   "source": "Notícias Agrícolas",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQY21wQURmNHlZOXZPWkN0Tno2cV85NTl5V0V0RWlxYzdtaGh1UzBfNnc5bkp3WTEyTHBhZVZZZEwyXzA2TF83dzlVSGpwbGVMMmJRWThhQmt4a2NhVGN4R29FcHZHcTlXOC1mOHlDLUdUNDkybXM3VHNvWDNISURmb25QRF84YzlQZkw5cjlIS0tvMlp3UV9oTlM3T3hLZmkxUjd3WXRGbHZadkJ6anZtdVFSY21PWXotSXFXQzVCNkx4NktDanBqY3Q3VzVtMDBpTkVpQWZJcFhnM0t6cG0wV0VUM2Jhb3FrcFRzN2JYRDB0S1ZndEppQ2ZQUEEzQ2xSMWE4aU1pSjNWUdIBjwJBVV95cUxOQWhCZFo1XzRfSDRxRVMtdWlHT3RTSm1fRXVqMDg5cjBzRmJuYXRzYWNXd0ppRUM5SnVNNzRtT1FBTjZERm5HMFFYT21jVjdaSVotNmg4dW15MW82MkxUekU4RnNaOTgxTWZsVHdWZC1nX2NPQW91c2JMNk9tRE1FN2I0Z2lqWmZZTmZ2TTVPMHZOOUF2TkhjS3ctOEhnejBQNmI0WF9PSzJKM3pPUFplT1pJQXQ2b0xNNmppX010cndsaDdtS2JqeXdMMlE1MDZrUkdvaHpoZkVOUlRKb1lia25qZ2FCc3ljR2Q3Ym53d0RlU2g0azRuTWRyX0hYM05YRGlfM3BMbGJxaUFGMFQ4?oc=5",
-   "when": "2026-11-26T14:34:28+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": false,
    "areas": [],
    "translated": true,
    "also": 0
