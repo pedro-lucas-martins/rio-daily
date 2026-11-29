@@ -1,11 +1,11 @@
 {
- "last": "2026-11-28",
+ "last": "2026-11-29",
  "levels": {
   "airport-road": "red",
-  "centro-lapa": "orange",
   "barra": "orange",
-  "recreio": "yellow",
+  "centro-lapa": "orange",
   "flamengo-catete": "yellow",
+  "recreio": "yellow",
   "copacabana": "yellow",
   "tijuca": "yellow",
   "sao-cristovao": "yellow",
