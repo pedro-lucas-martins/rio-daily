@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T01:30:17.107044+00:00",
+ "updated": "2026-11-30T10:23:33.250049+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-11-30T01:30:17.105189+00:00",
+ "shootings_at": "2026-11-30T10:23:33.248801+00:00",
  "areas": [
   {
    "id": "barra",
@@ -238,7 +238,7 @@
    ],
    "robbery": 119,
    "theft": 383,
-   "previous": "yellow"
+   "previous": "green"
   },
   {
    "id": "lagoa-gavea",
