@@ -1,9 +1,31 @@
 {
- "updated": "2026-11-29T18:59:39.592198+00:00",
+ "updated": "2026-11-30T01:30:17.107044+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-11-29T18:03:05.468570+00:00",
+ "shootings_at": "2026-11-30T01:30:17.105189+00:00",
  "areas": [
+  {
+   "id": "barra",
+   "name": "Barra da Tijuca",
+   "bairros": [
+    "Barra da Tijuca",
+    "Joá",
+    "Itanhangá",
+    "Barra Olímpica"
+   ],
+   "score": 69,
+   "computed": "orange",
+   "trend": "up",
+   "why": [
+    "1,250 street robberies and 3,566 phone or pocket thefts reported in 12 months",
+    "48% more (weighted) in the last 3 months than a year earlier",
+    "2 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 1250,
+   "theft": 3566,
+   "previous": "orange"
+  },
   {
    "id": "airport-road",
    "name": "Airport route (Maré, Bonsucesso)",
@@ -27,28 +49,6 @@
    "previous": "red"
   },
   {
-   "id": "barra",
-   "name": "Barra da Tijuca",
-   "bairros": [
-    "Barra da Tijuca",
-    "Joá",
-    "Itanhangá",
-    "Barra Olímpica"
-   ],
-   "score": 60,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "1,250 street robberies and 3,566 phone or pocket thefts reported in 12 months",
-    "48% more (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 1250,
-   "theft": 3566,
-   "previous": "orange"
-  },
-  {
    "id": "centro-lapa",
    "name": "Centro, Lapa & Port",
    "bairros": [
@@ -58,7 +58,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 59,
+   "score": 57,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -70,29 +70,6 @@
    "robbery": 3756,
    "theft": 9294,
    "previous": "orange"
-  },
-  {
-   "id": "flamengo-catete",
-   "name": "Flamengo, Catete & Glória",
-   "bairros": [
-    "Flamengo",
-    "Catete",
-    "Glória",
-    "Laranjeiras",
-    "Cosme Velho"
-   ],
-   "score": 46,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "975 street robberies and 2,450 phone or pocket thefts reported in 12 months",
-    "23% fewer (weighted) in the last 3 months than a year earlier",
-    "3 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 975,
-   "theft": 2450,
-   "previous": "yellow"
   },
   {
    "id": "recreio",
@@ -137,13 +114,36 @@
    "previous": "yellow"
   },
   {
+   "id": "flamengo-catete",
+   "name": "Flamengo, Catete & Glória",
+   "bairros": [
+    "Flamengo",
+    "Catete",
+    "Glória",
+    "Laranjeiras",
+    "Cosme Velho"
+   ],
+   "score": 44,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "975 street robberies and 2,450 phone or pocket thefts reported in 12 months",
+    "23% fewer (weighted) in the last 3 months than a year earlier",
+    "3 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 975,
+   "theft": 2450,
+   "previous": "yellow"
+  },
+  {
    "id": "tijuca",
    "name": "Tijuca",
    "bairros": [
     "Tijuca",
     "Alto da Boa Vista"
    ],
-   "score": 38,
+   "score": 37,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -164,7 +164,7 @@
     "Vasco da Gama",
     "Caju"
    ],
-   "score": 38,
+   "score": 36,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -198,29 +198,6 @@
    "previous": "yellow"
   },
   {
-   "id": "galeao",
-   "name": "Galeão & Ilha do Governador",
-   "bairros": [
-    "Galeão",
-    "Jardim Guanabara",
-    "Cocotá",
-    "Portuguesa",
-    "Tauá"
-   ],
-   "score": 26,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "119 street robberies and 383 phone or pocket thefts reported in 12 months",
-    "13% fewer (weighted) in the last 3 months than a year earlier",
-    "2 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 119,
-   "theft": 383,
-   "previous": "yellow"
-  },
-  {
    "id": "ipanema-leblon",
    "name": "Ipanema & Leblon",
    "bairros": [
@@ -238,6 +215,29 @@
    ],
    "robbery": 616,
    "theft": 3245,
+   "previous": "yellow"
+  },
+  {
+   "id": "galeao",
+   "name": "Galeão & Ilha do Governador",
+   "bairros": [
+    "Galeão",
+    "Jardim Guanabara",
+    "Cocotá",
+    "Portuguesa",
+    "Tauá"
+   ],
+   "score": 24,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "119 street robberies and 383 phone or pocket thefts reported in 12 months",
+    "13% fewer (weighted) in the last 3 months than a year earlier",
+    "2 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 119,
+   "theft": 383,
    "previous": "yellow"
   },
   {

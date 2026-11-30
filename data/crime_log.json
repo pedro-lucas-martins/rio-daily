@@ -34,13 +34,6 @@
   ],
   "title": "policia prende capitao leo suspeito de homicidios em guerra por territorios entre milicia e trafico em vargem grande"
  },
- "565c81b4ac": {
-  "when": "2026-11-27T09:51:00+00:00",
-  "areas": [
-   "airport-road"
-  ],
-  "title": "operacao na mare contra roubos de veiculos tem barricadas em chamas"
- },
  "64d9a8d424": {
   "when": "2026-11-27T11:34:03+00:00",
   "areas": [
@@ -54,6 +47,13 @@
    "recreio"
   ],
   "title": "capitao da pm e preso por chefiar milicia de vargem grande fazer aliancas com cv e tcp e comandar homicidios"
+ },
+ "565c81b4ac": {
+  "when": "2026-11-28T01:30:00+00:00",
+  "areas": [
+   "airport-road"
+  ],
+  "title": "operacao na mare contra roubos de veiculos tem barricadas em chamas"
  },
  "4d62290c92": {
   "when": "2026-11-29T12:40:57+00:00",
