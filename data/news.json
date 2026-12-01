@@ -1,6 +1,115 @@
 {
- "updated": "2026-11-30T23:54:15.182978+00:00",
+ "updated": "2026-12-01T04:01:19.670530+00:00",
  "items": [
+  {
+   "id": "n8ef223c75",
+   "title": "The polvilho biscuit sold on the beaches of Rio was born from a family recipe in the 1950s and became a symbol of the city",
+   "summary": "",
+   "original": "O biscoito de polvilho vendido nas praias do Rio nasceu de uma receita de família nos anos 1950 e virou símbolo da cidade",
+   "source": "Super Rádio Tupi",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWU4LXVsX2JwV3BmX0FlckxCQk05Tk5tSHNXVHY1dWRPc3BUUkw4STRJWDFLSTRkYzAwT1QzOHVrYWRPVHVaSG40MFA0Z2RNVXphN1E5aGRRWS16SnYtQ29hNmN0bzhzWndSYW1RR29GTk9jRUpkY3k4eHFYSXlBbERMc1pEaElIUGNabDAyN3QzdW8?oc=5",
+   "when": "2026-12-01T03:28:19+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n3f2f74815",
+   "title": "Weather forecast in Rio de Janeiro: cloudy with 86% chance of rain and maximum of 27.9°C",
+   "summary": "",
+   "original": "Previsão do tempo em Rio de Janeiro: nublado com 86% de chance de chuva e máxima de 27.9°C",
+   "source": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZFpRX0VBcVVCNDhNMmxIaFluRF9YSDVTSXJHaFBmMy1kZmdXRDFZa1F2TDJ6YzJIdkhudmNhOTN4dGtSWE9TdU1xWmVFRE85WGFNeHZnRDJaRm1aTTFKX0VwM29jQWs3UWFsTkhIWEliX1VfWUlpQkI0SGNIYll4RFRlcVZiaHhrX1pib0h4UW9LdmY0OFhnbXFrUVB5eWJhRDRGSFd2amxqMnczRUdmMFpJRUdZVUYzN3RzMEQ5WmFRNUhJWlhOM09n?oc=5",
+   "when": "2026-12-01T03:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 10
+  },
+  {
+   "id": "n7e2768415",
+   "title": "With 30,000 pieces on display, Acre shows the strength of handicrafts at the Arpoarte Festival in Rio de Janeiro",
+   "summary": "",
+   "original": "Com 30 mil peças em exposição, Acre mostra a força do artesanato no Festival Arpoarte, no Rio de Janeiro",
+   "source": "Jornal Opinião",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzlKeFJUQ1lSaExGUzd2RkV4SXhqcGFCVk8xdVNpQW9uOTJXYUVGM05mWE1DdkxNdmNPS3lKaERzR1VDWEJoZ2xRZVN3VnRrVjlCQ1BDeGdUa2V1RzFBMWJfY2FVSHQ1NkRETjlIUy1ma0paOXJpcEJiSXhSaFF5aTlydHFBa3RCQUM0c2NpQUpJZXBhdlpuM1VRYjR0SFV5YnYtQVk3QldIaFlxWXd1VjF3SElCWkRCbktwNnQ5U19KaExnWjJZOA?oc=5",
+   "when": "2026-12-01T02:00:52+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n46ef273df",
+   "title": "Man dies after falling into rocky shore on Grumari beach in Rio",
+   "summary": "",
+   "original": "Homem morre após cair em costão rochoso na praia de Grumari, no Rio",
+   "source": "Ubiratã Online Notícias",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSG1ENnhPdlJEX1c0c1N4dUQxTTZudHM0WjRUd2NwZVJ6eGJJcUJveG9GYlo4aXRIdldYRERtajRvVWVKamtmb21ZcG5YWFBjQ1J3STYxQU4xSnFaT0hXTVBkLVBpSVNEMHl0QkdZYm1GcHQ0RncwZTFMT1BxVXd0X09od0hXbkNBQTVTby1iTHBvQktELXRoaWtNdE4?oc=5",
+   "when": "2026-12-01T01:03:27+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "recreio"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n1fc09b36c",
+   "title": "RJ activates crisis cabinet after storm and monitors more rain forecast",
+   "summary": "",
+   "original": "RJ ativa gabinete de crise após temporal e monitora previsão de mais chuva",
+   "source": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa0J6ZlRTR3pwRlY2VTVEYkVvQXprNnVRSUVmXzBmcXQ0cmJycFd3R2FrdmVwUkRZd1dlSDIzb2NsY0w1RHBkRFZmZ0YtX1Q1Q1ZDLXNiVmdYWUFKbURrTDVqelZhSnA4S0hCaF9Ba1VsaW9RMDM3ODB6MzB2ZTVvRjNRZGxWdF9wQndFTmRzSEpUTGtoRXBzU0d4NVFYQXVSa2NjdlJVeW5xU0ZISkhIRFNLQm5tRW1mMVo1dHpkaFRvUQ?oc=5",
+   "when": "2026-12-01T00:57:34+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nf0e4f7987",
+   "title": "Site of Burle Marx receives exhibition with about 120 works in Rio de Janeiro",
+   "summary": "",
+   "original": "Sítio de Burle Marx recebe exposição com cerca de 120 obras no Rio de Janeiro",
+   "source": "Portal IN - Pompeu Vasconcelos",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM3VMLW9ZV2FXYXpaWHV0M0tHUnJ3M1hUZjFGdXRhVDhDUDg1em85STlDOVVNUlV4NHpyY3pkRC1sY1JORDg4Q0Y5VXMzUVVjY0x6YmRXZ3lwRmk2Y0htRXkyREJoWEIxanU5ekdDOENBbm5rWUxVaWFnRkctZ01OdWFUUVlvel81T0Q2Ui1kYVdSNVk2czU3MGVacU85Tm1rdUg3Ymg0dFNLQldMZWJPUg?oc=5",
+   "when": "2026-12-01T00:31:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n58b9c539e",
+   "title": "Sofitel Ipanema opens on Tuesday and debut as flagship of the brand in Latin America",
+   "summary": "",
+   "original": "Sofitel Ipanema abre nesta terça-feira e estreia como flagship da marca na América Latina",
+   "source": "Panrotas",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYXd2U2llNW1PajNJNV9KVjNxcll1al82cDRxSjI5cEVGSlFiMVc5dEpya3cyVFBQV3pURlhVU0h6Sm9uVUtTNXhuWmpmZTNTc1NEQ2tRTjl5WjVjUGgwRm1xSmVNc19PcEJWVVBUdUVxZWVKNWZ3VFd0UDB5RFhnWVRla1V2NUtmMjlxQkY3elpha0g3c0xuQmNyZlhoUDlwLUV2RndrdVZ6d0hhUUVsQS1VdjkwNld0eUZhZG5sclFPUFJjTlpObDJSOXp4cTNFNTJBOTlhNnBNNGpPaGxmMVpuN0RiaVVRVGpHUnEzOHJ0NzVhaVE?oc=5",
+   "when": "2026-12-01T00:21:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "ipanema-leblon"
+   ],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "nfcdb8c64e",
    "title": "Rio activates crisis cabinet after rains and keeps flood alert",
@@ -14,7 +123,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 3
+   "also": 2
   },
   {
    "id": "nc53e22657",
@@ -60,6 +169,23 @@
    "areas": [],
    "translated": true,
    "also": 7
+  },
+  {
+   "id": "n2d477739a",
+   "title": "Free exhibition “As Barbaras” revisits 40 women from the history of Brazil in Gávea",
+   "summary": "",
+   "original": "Exposição gratuita “As Bárbaras” revisita 40 mulheres da história do Brasil na Gávea",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVUFZLU50b2NfeWUtNnVsX0dkcWQya3NEcHhsQTk5U3hDYkRPUTZ4b0xrRlNSeUE5ZG1jZFRNQmdVRU9HUXVHZWdOTm5faFk3UjB4bUJPenRmU21Pc0d5ZjVteXUzcjdaWlM2V1Q1c0dTR2R0TGludkw3UEtFRzVVZVFXSEs?oc=5",
+   "when": "2026-11-30T22:03:24+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "lagoa-gavea"
+   ],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n698719c6f",
@@ -109,10 +235,10 @@
    "also": 0
   },
   {
-   "id": "n23f96bb33",
-   "title": "Maria Bethânia faces delay, rain and technical problems on show in Rio de Janeiro",
+   "id": "n8b1c505d3",
+   "title": "Maria Bethânia faces delay, rain and technical problems in Rio show: ‘Where is my stool?’",
    "summary": "",
-   "original": "Maria Bethânia enfrenta atraso, chuva e problemas técnicos em show no Rio de Janeiro",
+   "original": "Maria Bethânia enfrenta atraso, chuva e problemas técnicos em show no Rio: ‘Cadê meu banquinho?’",
    "source": "Estadão",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk1WaTVfUFpESW9ZTnpUdTRnMkM3cGh6YngxN3NnUW02S3dpaFpRSUhpeXBvUkpIZ2stc0ZMSTBPekJzQVFJUmdDTHhDVWhMaG5oT05fb0NQSmoydmtfOWVHekU0NEE4RllDYldxaXo1dlQ1MGZ2ck1wdEI0WW15N2Y3anVjM21jY0dpeV8wdldZM0lXckdvV2pvTjlLR3BtUTQ2a3k4dHZkZFpwZGJUTG9yTzJPY2kxcHZ6WWk3X1o3M19YZlZZNWNSSVrSAdIBQVVfeXFMTUttS3hGTGdULVB5WnBxZGpSUUdnWmRUdDVMNi1saktSLXM5eVFuanlwRzZYR3Q5SlNRbnY4WjVxaDZieFhoNjlhUnE3QU91ZWRTYXFtbUlmNXZIZEpxSW1wTjg4bVRzZl83YnQ2N1gyVlU4c05JSlNQN2NPOVFHOTFZNnBCV0taQjNaM0k1UHQ4cl9wZjBGbkFfZlJILW43aFNqbklPMnlzLXd1bWpWa0RYalh0ZEZHd0V6S1RYRi11RlRMR1JUVUVfT1FwSXFRbE1B?oc=5",
    "when": "2026-11-30T21:49:00+00:00",
@@ -129,29 +255,12 @@
    "summary": "",
    "original": "INNSPIRE Rio Festival leva respiração, yoga e música grátis à Lagoa em 6/12",
    "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zMFBydE1nMmtxVTZFeVRabklGQWJzZVVQUXN1U2JPWVgxZklRSlVyZGh1OEtLRGZoOFVRS2l0ajRfTVgzcl9qQXNSUFRRZm1TUkxxVlQzQlRHWXlIaXlFX3NTSDJsNklaOU9xU2RVbll5blgtM0VZVW1TSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwRlVLM0ZuNWoyTDlMSEZVVFJ5VXJjNDRESUlJXzBFczVsNU45b1d0ZElZb29Fd3EtTVEtWGdWZW8zNDNnOGh0V3ZLbnBGX2pVOFo3WDJkWTNGX3kwMVpsUl9NQnltVmFveTdfbG9BREhCWnZjSXBB?oc=5",
    "when": "2026-11-30T21:43:24+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "ne71262ea3",
-   "title": "Man dies after falling on rocks at Grumari beach in Rio; he was rescued by firemen",
-   "summary": "",
-   "original": "Homem morre após cair em pedras na praia de Grumari, no Rio; ele foi resgatado pelos bombeiros",
-   "source": "R7",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY05uRV9ucmVoRDVoeHpQdEY4dnZ0dEtHM0liNkRSVEhsdFlHREdDb2xESkhiSFdZcFRuTUdwS0JPLVlTbzJIekEtdm90RDRuaU1MQUk5RVlOSTZWcDB4WVdmV1hhVG9aX0NEMlNCRU9IUWxpdFpMQjJmV2lfZ1RvUURmcmkwVHAxSXhfR3QxU1RuVnduU1pGbnVZcDB3TWZUZUZ6TzM1VF82NW1YcjV6YV9SaGlCT05NYWh3Nnd0WmE4OXlDaW5SMEh3Ty1FSFJlbkc4SlFZak5Ic0Vib0FWUg?oc=5",
-   "when": "2026-11-30T21:41:29+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "recreio"
-   ],
    "translated": true,
    "also": 1
   },
@@ -213,7 +322,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 3
+   "also": 4
   },
   {
    "id": "ndecb4fffb",
@@ -231,23 +340,6 @@
    "also": 0
   },
   {
-   "id": "n459c18144",
-   "title": "Forecast for December indicates month warmer than normal and heavy rain in the South-Central",
-   "summary": "",
-   "original": "Previsão para dezembro indica mês mais quente que o normal e chuva forte no Centro-Sul",
-   "source": "WebTV Paracatu",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU09kdm84d1N6THNWU19kVjNjMUtRal9hbjRhejBqYUNPY2U3TXlRaW95TFQ4TWs5bkZZSS1SMGRJdFB5MnJ1TUlaWUVNSzhiMVR4dGJLRjlhNmlycXdqb05EXzZIVkVGRkFGbzFzTkVESS1TVlZvbFQyYWJBeDhJcndmbFNDSGZZRGQ1cDA2Tm9manBBM0FWU3MxaFRlR2g2dWNLMFVyNzBEZk1PWXpkVDB2ekNacGZqYld6WUs5NWg1SXZqbi1r?oc=5",
-   "when": "2026-11-30T19:28:55+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "nf15fbe808",
    "title": "Entourage from Colombia visits the Salgueiro court to visit Carioca Carnival and Afrotourism Initiatives",
    "summary": "",
@@ -260,17 +352,17 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
-   "id": "nefa306f8c",
-   "title": "Tomorrow Museum receives seminar on medical cannabis this weekend -",
+   "id": "n26a4f2a05",
+   "title": "One teenager died and another is hospitalized in a serious state after drowning on Rio beach",
    "summary": "",
-   "original": "Museu do Amanhã recebe seminário sobre cannabis medicinal neste fim de semana -",
-   "source": "CRMV-RJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmxsZFVyVlk3aE1RZzNjMnJUZFdYa2pCcGl5cWwtRVMydmpiaFBaWnhHTlhyaVdiRWNrQjZhYXdnR2tfNTgybUhtUWVMUHBoa3Zma2RSYm9YNmNCWFk1dmRKUHlXZmFMZlVFVklFNWROazZqdVZ5Mk5GUlRPcGVya0Rpbm5qOWNBcUNqb0hVQ25abHFzenZHYXZuVFV6bmE1N3NIUFNmRQ?oc=5",
-   "when": "2026-11-30T19:12:24+00:00",
-   "tone": "caution",
+   "original": "Um adolescente morreu e outro está internado em estado grave após afogamento em praia do Rio",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYkR0czJLNHBJbXVEbG1ISFZfek9SeFdsWEpoWThVckp0dUFqSklPSkhFaXhaUHhSNjh1V1ZNaDVfQzFjU0hiQW5fMl9VSGkyOExEMEtwdkZpMzdNS01UYWctMUdjdEluUm90MVA3UGFTWklMVEZhX2JYQkxFczhrQ2VFWlhBeVhuQ091c3ZYWWphbURvZTJOUDdmR1VMN3RIUjJvSlVMM3pIWHRMRmFaTDdVRHNoWi1xcmRxdUFFczNnVmVzWEROelJQdnVhNXlsS3A0dmlJc2JZNUdGQnFkVQ?oc=5",
+   "when": "2026-11-30T19:15:35+00:00",
+   "tone": "bad",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -293,55 +385,6 @@
    "also": 0
   },
   {
-   "id": "nec7fd94b1",
-   "title": "Carioca Tourism Observatory: Copacabana and Leme lead rankings of attractions most visited by international tourists in 2026",
-   "summary": "",
-   "original": "Observatório do Turismo Carioca: Copacabana e Leme lideram ranking de atrativos mais visitados por turistas internacionais em 2026",
-   "source": "Riotur.Rio",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSDNSTjR6WEtZSE1PeHd0UC02VUtKczQtcGVvWVo4cDZBLS1laTdSdlEwekJzb1lNQ2VaeWw1OXk5aHJCdTlJTmhxaTRvSEhES1hScWI3VHBWSGtHbmJPdW9kcDRuMmJHVFd2dms1aXlZb0hjSG9aUmo5ejVTc2FnbGNjV3VPSWlmVlJhNi1jbUNuUlNNY2hqNnFNZFhEY2c1RWlBYnRQQXJaS0doN19BcmxoemVnWHlfY1hOZEhwNEItZk52UWJ5dG5BR3RfYnVHYjNqX3ZqQWpZbmNtRHN2Vm9Za29XQ1pXY0tUZTduaG0?oc=5",
-   "when": "2026-11-30T18:05:08+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n5b04c40ef",
-   "title": "Liniker will be one of the attractions of Mangueira at Rio Carnival in 2027, with plot about Oyá",
-   "summary": "",
-   "original": "Liniker será uma das atrações da Mangueira no Carnaval do Rio em 2027, com enredo sobre Oyá",
-   "source": "POPLine",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdkpQSkpGTEdhbTVaWlZnVlRzZjZBYnhFOXZBcm5aM3QtU2xpOF92M2NzX19XZXUzT0xTOHNYdEhaMm5HaU5QcFg2MG8ydEl3d3ZOd1ZaUEJiMmFwVXlKV3VHVW5uYVNpZW1wU2ZYN0Q2TDVCa0lCY254ZHJUd0hidA?oc=5",
-   "when": "2026-11-30T17:59:13+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nb84219fb1",
-   "title": "Museum of Image and Sound premieres cultural programming with shows, workshops and children's attractions in Copacabana",
-   "summary": "",
-   "original": "Museu da Imagem e do Som estreia programação cultural com shows, oficinas e atrações infantis em Copacabana",
-   "source": "Rede MRio",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlRET2lYdHN2ZDFOM1ZFRWRSV0pudWVRUE5TYjFLd3pWZE1sUDdjT1NnS2UzNDFwajBZYU9fOFlCaWY5LVB5aTVuQlJWWEp1ME42bjVLbU9NbmN1cjNjY0ZJRkRKUHRWMjlOUnNOZm04NmwydDRlSHVCQzQzMDl4UEFrRTJWS21UMzZtOGhiMGI2RVJ0SGFWb3NXdUhHZEdjdUhpb1MtbVRFeW95TkJ0MGdacU5GWVNBN2g5aFoyY2ZjRVBjWEt0ek0zSQ?oc=5",
-   "when": "2026-11-30T16:31:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 2
-  },
-  {
    "id": "n539bd70aa",
    "title": "RJ cities remain on alert after storm that left a dead woman",
    "summary": "",
@@ -353,38 +396,6 @@
    "grave": false,
    "crime": true,
    "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nb79d51172",
-   "title": "Rio de Janeiro Carnival Band Contest with Open Registrations until December 9",
-   "summary": "",
-   "original": "Concurso de Bandas de Carnaval do Rio de Janeiro com Inscrições Abertas até 9 de Dezembro",
-   "source": "Metrô News Jornal",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN25tc1QyMVFZZ2pTQTdoRDR1bTZCOE9ZUFYyMEo2WVVpMnhlM29hQmdTaEpFYll6OFduN1JwM29RU3BGamhjVUFNX1Q5VG5LeXE2QzA4Y2lzWjBWYkgxbzlKX09ub1NQV2NqVWZwLXdSM28zNE1nOEMtM1c0YVNHejZCd0VMcEpqa25NRURTeWk5aG5DbFZJSGxraTRfR0N6Nkh5dDVOeVFCU0VjckdmXy1VOHNiUQ?oc=5",
-   "when": "2026-11-30T16:04:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n1b58709ed",
-   "title": "New Year's party 2027: 'Harry Potter' drone show and great attractions in Copacabana",
-   "summary": "",
-   "original": "Réveillon 2027: Show de drones de 'Harry Potter' e grandes atrações em Copacabana",
-   "source": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUDhmODNZMmFlVEp4eE1pRUd6SUJSQTR1bmY3dUtsUnZqcVhEU3VlcU9DZUNMNkxkVjV6WjIxdTJHMWZ5MVRmTW54VmxLdk1kbkQ4Vm1MQ0hld1U3Z1RNVXNXc19xc2RhOVRycVhiMkI5Q1RaX2VYWG41Qmd1aXV6dnFNWFNqdzRYZXBpNnZteTBGUXRWSGV4QXhoSDZFMWVzNE44RmY5YlpKdUxsMkRlQ2tTS0VDb19FTVh2VmNYM0V4aWQ3UXh4eUJ3cWZrV19YQXVqSUVjdEthbWRXMXlzcUZKYm9DbjZmZ1BaTHJ6NA?oc=5",
-   "when": "2026-11-30T15:38:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
    "translated": true,
    "also": 0
   },
@@ -400,6 +411,23 @@
    "grave": false,
    "crime": true,
    "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n916654f28",
+   "title": "From 6% to 62%: what happened to the water of Ipanema in 2026 that is most unfit for bathing",
+   "summary": "",
+   "original": "De 6% para 62%: o que aconteceu com a água de Ipanema em 2026 que está mais imprópria para banho",
+   "source": "www.meteored.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb0NWcTQ2NUlkSUNOdDd0dUJ3ODVhUjkzeGMwVDg5OHN0d0NCSUoyR3JlTGFCcGpHMnZmYUF2LTRlZHFQWldkMnVjQ0R4ZHRxRGUxX1hoSVR2MUJBQjlQa1FNVmVYVU1maDJibVdxY0RmT2pUbVlMN2xwMlAxa1hFS3NYYVM0TnVhTnNESlVxc1FuSXlUUGMyS3lyNXdaMUFPTEpqbnZGRDJyX21ELTNjLUZTOG5zOGFtSHAzMnJER21ia1Bqa2toZ0haQUc2WXdvZ0VxSDNDTHBSS3NyRW1yMQ?oc=5",
+   "when": "2026-11-29T14:46:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "ipanema-leblon"
+   ],
    "translated": true,
    "also": 0
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:54:22.998918+00:00",
+ "updated": "2026-12-01T04:01:33.859459+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-11-30T23:54:22.997489+00:00",
@@ -35,7 +35,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 65,
+   "score": 64,
    "computed": "red",
    "trend": "flat",
    "why": [
@@ -269,7 +269,7 @@
    "bairros": [
     "Santa Teresa"
    ],
-   "score": 16,
+   "score": 15,
    "computed": "green",
    "trend": "down",
    "why": [
