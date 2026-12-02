@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T08:28:13.636016+00:00",
+ "updated": "2026-12-02T22:58:02.292354+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-02T08:28:13.634188+00:00",
+ "shootings_at": "2026-12-02T22:58:02.291051+00:00",
  "areas": [
   {
    "id": "barra",
@@ -35,7 +35,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 64,
+   "score": 63,
    "computed": "red",
    "trend": "flat",
    "why": [
@@ -58,7 +58,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 62,
+   "score": 61,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -78,7 +78,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 48,
+   "score": 47,
    "computed": "yellow",
    "trend": "up",
    "why": [
@@ -123,7 +123,7 @@
     "Vargem Pequena",
     "Grumari"
    ],
-   "score": 43,
+   "score": 42,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -204,7 +204,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 30,
+   "score": 29,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -216,6 +216,29 @@
    "robbery": 616,
    "theft": 3245,
    "previous": "yellow"
+  },
+  {
+   "id": "lagoa-gavea",
+   "name": "Lagoa, Gávea & São Conrado",
+   "bairros": [
+    "Lagoa",
+    "Gávea",
+    "Jardim Botânico",
+    "São Conrado",
+    "Vidigal"
+   ],
+   "score": 26,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "303 street robberies and 993 phone or pocket thefts reported in 12 months",
+    "29% fewer (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "1 crime report in the news in 14 days"
+   ],
+   "robbery": 303,
+   "theft": 993,
+   "previous": "green"
   },
   {
    "id": "galeao",
@@ -238,29 +261,6 @@
    ],
    "robbery": 119,
    "theft": 383,
-   "previous": "green"
-  },
-  {
-   "id": "lagoa-gavea",
-   "name": "Lagoa, Gávea & São Conrado",
-   "bairros": [
-    "Lagoa",
-    "Gávea",
-    "Jardim Botânico",
-    "São Conrado",
-    "Vidigal"
-   ],
-   "score": 21,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "303 street robberies and 993 phone or pocket thefts reported in 12 months",
-    "29% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 303,
-   "theft": 993,
    "previous": "green"
   },
   {

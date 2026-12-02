@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T08:28:13.634188+00:00",
+ "at": "2026-12-02T22:58:02.291051+00:00",
  "data": {
   "gardenia azul": {
    "count": 2,
@@ -7,19 +7,19 @@
   },
   "campo grande": {
    "count": 3,
-   "weight": 0.8117152449638286
+   "weight": 0.7863394939295029
   },
   "lins de vasconcelos": {
    "count": 2,
-   "weight": 0.7937256382034837
+   "weight": 0.7405722066724582
   },
   "mare": {
    "count": 16,
-   "weight": 6.199268623849038
+   "weight": 5.907648902897771
   },
   "ramos": {
    "count": 1,
-   "weight": 0.13397168281703664
+   "weight": 0.125
   },
   "cidade de deus": {
    "count": 2,
@@ -27,39 +27,39 @@
   },
   "costa barros": {
    "count": 8,
-   "weight": 2.898636686614426
+   "weight": 2.7406923984577523
   },
   "guadalupe": {
    "count": 2,
-   "weight": 0.5497134925527472
+   "weight": 0.5129008244446362
   },
   "padre miguel": {
    "count": 2,
-   "weight": 0.6101037901430331
+   "weight": 0.5692469644650987
   },
   "jacarepagua": {
    "count": 6,
-   "weight": 2.593362038027235
+   "weight": 2.453175844710139
   },
   "vargem grande": {
    "count": 1,
-   "weight": 0.1435872943746294
+   "weight": 0.13397168281703664
   },
   "deodoro": {
    "count": 1,
-   "weight": 0.1435872943746294
+   "weight": 0.13397168281703664
   },
   "iraja": {
    "count": 3,
-   "weight": 1.4223561864992686
+   "weight": 1.3367208592778903
   },
   "bangu": {
-   "count": 4,
-   "weight": 1.432184171556774
+   "count": 5,
+   "weight": 2.3362750820192812
   },
   "tijuca": {
    "count": 2,
-   "weight": 0.532822193295714
+   "weight": 0.5074464422613882
   },
   "andarai": {
    "count": 6,
@@ -67,7 +67,7 @@
   },
   "lagoa": {
    "count": 1,
-   "weight": 0.16493848884661177
+   "weight": 0.1538930516681145
   },
   "taua": {
    "count": 2,
@@ -75,7 +75,7 @@
   },
   "tanque": {
    "count": 5,
-   "weight": 1.7038300447659058
+   "weight": 1.6719109461335575
   },
   "agua santa": {
    "count": 1,
@@ -83,27 +83,27 @@
   },
   "realengo": {
    "count": 3,
-   "weight": 1.4887388284610439
+   "weight": 1.3890424427360097
   },
   "vicente de carvalho": {
    "count": 4,
-   "weight": 0.9123577017547412
+   "weight": 0.8512598358198725
   },
   "curicica": {
    "count": 4,
-   "weight": 1.7331020026834314
+   "weight": 1.629729221719317
   },
   "acari": {
-   "count": 2,
-   "weight": 0.7638137483123172
+   "count": 3,
+   "weight": 1.7126634265647835
   },
   "laranjeiras": {
    "count": 2,
-   "weight": 0.7253513020819463
+   "weight": 0.6767766952966369
   },
   "catumbi": {
    "count": 2,
-   "weight": 0.4071022116378308
+   "weight": 0.3798397943856958
   },
   "piedade": {
    "count": 1,
@@ -111,23 +111,23 @@
   },
   "guaratiba": {
    "count": 2,
-   "weight": 0.5193415485070233
+   "weight": 0.4972506741500289
   },
   "caju": {
    "count": 2,
    "weight": 0.5566164896823327
   },
   "madureira": {
-   "count": 1,
-   "weight": 0.2030630990890589
+   "count": 2,
+   "weight": 1.203063099089059
   },
   "cascadura": {
-   "count": 3,
-   "weight": 0.7355810064581043
+   "count": 4,
+   "weight": 1.6372977041441414
   },
   "camorim": {
    "count": 2,
-   "weight": 0.97549592407923
+   "weight": 0.960921382344258
   },
   "engenho da rainha": {
    "count": 2,
@@ -135,11 +135,11 @@
   },
   "senador camara": {
    "count": 2,
-   "weight": 1.103808811180326
+   "weight": 1.0298900371802666
   },
   "cavalcanti": {
    "count": 1,
-   "weight": 0.25
+   "weight": 0.23325824788420185
   },
   "catete": {
    "count": 1,
@@ -147,15 +147,15 @@
   },
   "cordovil": {
    "count": 3,
-   "weight": 1.237068962899805
+   "weight": 1.1779025680917912
   },
   "bras de pina": {
    "count": 3,
-   "weight": 1.2133925499997549
+   "weight": 1.1321352808347465
   },
   "manguinhos": {
    "count": 2,
-   "weight": 0.5978203433272968
+   "weight": 0.5757294689703023
   },
   "vigario geral": {
    "count": 1,
@@ -167,11 +167,11 @@
   },
   "inhauma": {
    "count": 1,
-   "weight": 0.32987697769322355
+   "weight": 0.3077861033362291
   },
   "taquara": {
    "count": 5,
-   "weight": 3.0447145395748154
+   "weight": 2.8408191152351034
   },
   "itanhanga": {
    "count": 1,
@@ -179,7 +179,7 @@
   },
   "recreio dos bandeirantes": {
    "count": 3,
-   "weight": 1.4861227699685822
+   "weight": 1.3866015738547528
   },
   "centro": {
    "count": 1,
@@ -187,11 +187,11 @@
   },
   "pilares": {
    "count": 1,
-   "weight": 0.4665164957684037
+   "weight": 0.43527528164806206
   },
   "rio comprido": {
    "count": 3,
-   "weight": 1.9534989699097927
+   "weight": 1.873430489927657
   },
   "vasco da gama": {
    "count": 1,
@@ -199,7 +199,7 @@
   },
   "penha": {
    "count": 1,
-   "weight": 0.757858283255199
+   "weight": 0.7071067811865476
   },
   "estacio": {
    "count": 1,
@@ -207,19 +207,19 @@
   },
   "anchieta": {
    "count": 1,
-   "weight": 0.8122523963562356
+   "weight": 0.757858283255199
   },
   "barra da tijuca": {
    "count": 2,
-   "weight": 1.7411011265922482
+   "weight": 1.6245047927124712
   },
   "vila kennedy": {
    "count": 1,
-   "weight": 0.8705505632961241
+   "weight": 0.8122523963562356
   },
   "vaz lobo": {
    "count": 1,
-   "weight": 1.0
+   "weight": 0.9330329915368074
   }
  }
 }
