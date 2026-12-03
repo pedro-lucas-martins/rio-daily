@@ -661,5 +661,101 @@
   "direct": false,
   "found": "2026-12-02T08:29:21.352075+00:00",
   "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4528,
+  "out": [
+   "WAW",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "CDG",
+   "WAW"
+  ],
+  "airlines": [
+   "Air France",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-03T13:06:12.609380+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 3229,
+  "out": [
+   "KRK",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FOR",
+   "CDG",
+   "KRK"
+  ],
+  "airlines": [
+   "Air France",
+   "Gol",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-03T13:06:31.545862+00:00",
+  "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-03",
+  "return": "2027-03-24",
+  "price": 3220,
+  "out": [
+   "WAW",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "AMS",
+   "WAW"
+  ],
+  "airlines": [
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-03T13:06:42.050374+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-03",
+  "return": "2027-03-24",
+  "price": 3295,
+  "out": [
+   "KRK",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "AMS",
+   "KRK"
+  ],
+  "airlines": [
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-03T13:06:55.550137+00:00",
+  "drop": false
  }
 ]

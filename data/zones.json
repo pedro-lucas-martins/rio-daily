@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T22:58:02.292354+00:00",
+ "updated": "2026-12-03T13:06:01.450379+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-02T22:58:02.291051+00:00",
+ "shootings_at": "2026-12-03T13:06:01.448588+00:00",
  "areas": [
   {
    "id": "barra",
@@ -13,7 +13,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 70,
+   "score": 69,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -41,7 +41,7 @@
    "why": [
     "1,358 street robberies and 1,441 phone or pocket thefts reported in 12 months",
     "9% fewer (weighted) in the last 3 months than a year earlier",
-    "19 shootings recorded in 30 days",
+    "17 shootings recorded in 30 days",
     "2 crime reports in the news in 14 days"
    ],
    "robbery": 1358,
@@ -78,14 +78,14 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 47,
-   "computed": "yellow",
+   "score": 52,
+   "computed": "orange",
    "trend": "up",
    "why": [
     "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
     "17% more (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "3 crime reports in the news in 14 days"
+    "4 crime reports in the news in 14 days"
    ],
    "robbery": 553,
    "theft": 4358,
@@ -123,13 +123,13 @@
     "Vargem Pequena",
     "Grumari"
    ],
-   "score": 42,
+   "score": 44,
    "computed": "yellow",
    "trend": "down",
    "why": [
     "681 street robberies and 957 phone or pocket thefts reported in 12 months",
     "19% fewer (weighted) in the last 3 months than a year earlier",
-    "4 shootings recorded in 30 days",
+    "5 shootings recorded in 30 days",
     "2 crime reports in the news in 14 days"
    ],
    "robbery": 681,
@@ -178,6 +178,26 @@
    "previous": "yellow"
   },
   {
+   "id": "ipanema-leblon",
+   "name": "Ipanema & Leblon",
+   "bairros": [
+    "Ipanema",
+    "Leblon"
+   ],
+   "score": 34,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "616 street robberies and 3,245 phone or pocket thefts reported in 12 months",
+    "17% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "2 crime reports in the news in 14 days"
+   ],
+   "robbery": 616,
+   "theft": 3245,
+   "previous": "yellow"
+  },
+  {
    "id": "maracana",
    "name": "Maracanã & Praça da Bandeira",
    "bairros": [
@@ -195,26 +215,6 @@
    ],
    "robbery": 1404,
    "theft": 2844,
-   "previous": "yellow"
-  },
-  {
-   "id": "ipanema-leblon",
-   "name": "Ipanema & Leblon",
-   "bairros": [
-    "Ipanema",
-    "Leblon"
-   ],
-   "score": 29,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "616 street robberies and 3,245 phone or pocket thefts reported in 12 months",
-    "17% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
-   ],
-   "robbery": 616,
-   "theft": 3245,
    "previous": "yellow"
   },
   {
@@ -238,7 +238,7 @@
    ],
    "robbery": 303,
    "theft": 993,
-   "previous": "green"
+   "previous": "yellow"
   },
   {
    "id": "galeao",
@@ -264,25 +264,6 @@
    "previous": "green"
   },
   {
-   "id": "santa-teresa",
-   "name": "Santa Teresa",
-   "bairros": [
-    "Santa Teresa"
-   ],
-   "score": 15,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "334 street robberies and 332 phone or pocket thefts reported in 12 months",
-    "19% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
-   ],
-   "robbery": 334,
-   "theft": 332,
-   "previous": "green"
-  },
-  {
    "id": "botafogo-urca",
    "name": "Botafogo & Urca",
    "bairros": [
@@ -301,6 +282,25 @@
    ],
    "robbery": 534,
    "theft": 1509,
+   "previous": "green"
+  },
+  {
+   "id": "santa-teresa",
+   "name": "Santa Teresa",
+   "bairros": [
+    "Santa Teresa"
+   ],
+   "score": 14,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "334 street robberies and 332 phone or pocket thefts reported in 12 months",
+    "19% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "2 crime reports in the news in 14 days"
+   ],
+   "robbery": 334,
+   "theft": 332,
    "previous": "green"
   },
   {
