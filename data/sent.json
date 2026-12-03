@@ -1,20 +1,20 @@
 {
- "last": "2026-12-02",
+ "last": "2026-12-03",
  "levels": {
   "airport-road": "red",
   "barra": "orange",
   "centro-lapa": "orange",
-  "copacabana": "yellow",
+  "copacabana": "orange",
   "flamengo-catete": "yellow",
   "recreio": "yellow",
   "tijuca": "yellow",
   "sao-cristovao": "yellow",
-  "maracana": "yellow",
   "ipanema-leblon": "yellow",
+  "maracana": "yellow",
+  "lagoa-gavea": "yellow",
   "galeao": "green",
-  "lagoa-gavea": "green",
-  "santa-teresa": "green",
   "botafogo-urca": "green",
+  "santa-teresa": "green",
   "rocinha": "unknown"
  }
 }
