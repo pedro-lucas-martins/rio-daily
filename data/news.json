@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-04T19:35:28.011252+00:00",
+ "updated": "2026-12-04T21:33:32.812172+00:00",
  "items": [
+  {
+   "id": "n0a57f791c",
+   "title": "Pietro Antonelli and João Victor Gonçalves enjoy beach day in Rio de Janeiro",
+   "summary": "",
+   "original": "Pietro Antonelli e João Victor Gonçalves curtem dia de praia no Rio de Janeiro",
+   "source": "Alô Alô Bahia",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0VBTW43MFFGVmtWMzBwRWJJMElvUDYxT2JJS2w5Zk1Dblh5UkVCWnRJeWpfdzR4WWJDVzNDZ01pRE5KMTdkTmowTTl3WHNGN3hFRFlVME9QSGNvZFhBVmd3SDEyVG5MZnY3NDVEdmdVeTRDaElrOFlyUzg0LWRycDlfcThRQkdfSHFPQzZZNmhlQmw4Zmp0NXliLVpaYVU1R3ZkdWtIQWI0OTZIeDBmcmk2ZnpOMm5Bc2lSMERERkQ?oc=5",
+   "when": "2026-12-04T21:14:24+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n3c5ed0da0",
+   "title": "Cold front brings rain and temperatures below average for Rio de Janeiro on the weekend",
+   "summary": "",
+   "original": "Frente fria traz chuva e temperaturas abaixo da média para o Rio de Janeiro no fim de semana",
+   "source": "Administradores",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVA0NlBYR3cxNWhrbHRKWW1kcUlmSGZUdVJ2WXFBbEpTdUVnVFFRalhQcmptS0Y2Q0o3WlZXLWRqOGdKMnhNQUpPWTNnaGZYWWR4b0JwZWdNa3VsTnB1TFNUdEtJSGN4WlROS0NTRFNWSEpaemZvalhmZm93VjZXTEpPc2Fwbk52NXdWS2dTYnktYzN6eGJ1SG1USDdYdDA?oc=5",
+   "when": "2026-12-04T21:10:53+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "ne8411a27d",
+   "title": "Kaio Jorge helps doppelganger after fans have stolen cell phone in Copacabana",
+   "summary": "",
+   "original": "Kaio Jorge ajuda sósia após torcedor ter celular furtado em Copacabana",
+   "source": "Portal MPA",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzAzYjRBSzRCWXhSM1RaRGY1WnB3VjZESVZrNV9Wd3hjbGhHdjh1ZTliSFFXTzFBTHRWV0VpN05PTC1QajZqMkVkYzdETDBZaUg5VV9valNyckIzMTh6ZWprM1RDYlJVS09Tc1RNYmtZYmxySEVWSUhkRXVOVTRQUkg5Y1FvYk5vV0F2UGNDWms5VGJTTlE5eG0zemFIX1pGdEJrYzBPd3FMTy1TYXc?oc=5",
+   "when": "2026-12-04T20:00:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n7f0e36031",
+   "title": "Maracanã Museum and Tour integrate to transform the visitor experience",
+   "summary": "",
+   "original": "Museu do Maracanã e Tour se integram para transformar a experiência do visitante",
+   "source": "Sopa Cultural",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWJLTkxOMnVHdEFGZ3dOU1lyOFp2b3FQdHVwaGRVeHRkeXUzY1owNkd5Rjg5MUtHU0l3MXV0RTFoVjJJaDhhc1FSV3hGYWExVkZYQlhBcHpwd2pNUnpHcGtPMU1VdjFWWUZMcFF0dy1QNzc2MGp6TzIxQ2MyNTVad2trXzF3ZDNlWTFlSWpsLVhhdjd6MDU4SXh4UDlJdlhGZnRBWVd3cjV4dw?oc=5",
+   "when": "2026-12-04T19:57:14+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "maracana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n56663dd84",
+   "title": "GCN: Dengue group assault meets City Petrópolis and Ipanema this Saturday",
+   "summary": "",
+   "original": "GCN: Arrastão da Dengue atende City Petrópolis e Ipanema neste sábado",
+   "source": "sampi.net.br",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWRhMVBOR0tGaUc0dGFlOGNpNV9ZUkFQbGgwZngxTEZCNTdaYm5CeVJQVEp4cFphUmtqbmZreVNKVU0tOFFVbkxXdHBxWTJkS2ltSF9JajVJUVJ0OUFJaW81SHBTb0w4ZjlLa2ZOV2JLNklUM2hfQVZEbmFKeHBpX2lQNWVkRDF1RVVfOWlUZVVOUUxRUHVfVVhzakJwVHNPanNXZmRkbnkyUlpiNC1VLXZUc0dQekhKb2ZzN0dRSXdDemFSRS1sbGF6UW11QQ?oc=5",
+   "when": "2026-12-04T19:50:44+00:00",
+   "tone": "bad",
+   "grave": true,
+   "crime": true,
+   "areas": [
+    "ipanema-leblon"
+   ],
+   "translated": true,
+   "also": 1
+  },
   {
    "id": "n9be7f3cfd",
    "title": "Maracanã Museum will be inaugurated in June 2027 and promises immersive experience on the history of the stadium",
@@ -14,23 +95,6 @@
    "crime": false,
    "areas": [
     "maracana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n073ee4494",
-   "title": "Hair exhibition curated by Luiz Zerbini is on a free poster at Leblon until February 5",
-   "summary": "",
-   "original": "Exposição de Cabelo com curadoria de Luiz Zerbini fica em cartaz de graça no Leblon até 5 de fevereiro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYzRoNkZnT0pFSDkya2p2LXBPRUhyY0dUZWNNSjdXb3lTYnhleDhobFVHZnRMMmYwcWE3YloxdmgzVmdaNVZYZk5RY0FDMGxpQmt0aVYxc1RsTXNyU0FWRUp1OG5ORE9oeUQ5ZDl5aEpyV2lhc3JBVFgxQUVlUUZLS3lJbHFfZWoySmsxWHR1M1BQY3lqQ0ZvNWJlb0JyMXpXTGgtSFFMVVcyRkx1ZFFEc2ZMTHFUTFJIVURqS3Y5M2VYOFk?oc=5",
-   "when": "2026-12-04T19:04:59+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "ipanema-leblon"
    ],
    "translated": true,
    "also": 0
@@ -51,23 +115,6 @@
    ],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "n030160f6f",
-   "title": "Maracanã: Eagle Group participates in project that integrates Museum and Tour of the stadium",
-   "summary": "",
-   "original": "Maracanã: Grupo Águia participa de projeto que integra Museu e Tour do estádio",
-   "source": "Mercado e Eventos",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVBxdXB4YVZxbW5RMHA2X0dqdTU0ZEstVndNOFAtTWdDdi1FdTQxd19PV1BaZTY3dUVGR1NDYUs5WFE1MjkycFgwUHdQckpWSXA0RTVnY0hKeXlKRXJuZExHTm1sUXpCMWxfc3hXQ0pLT1lsOVVlc1JRUGU4Qm8yc1dyb2xjQXUxQ0VSOTNmNjl0akIxbVRtSERPaVVQSW9sVDhkdFpZV1ZWbm1BT3JHNy1qb1BBNFVIVWdBOWdYRHhXQ2lRYU9jdHcyNA?oc=5",
-   "when": "2026-12-04T19:00:11+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "maracana"
-   ],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n7fa15e4b6",
@@ -98,6 +145,23 @@
    "areas": [],
    "translated": true,
    "also": 0
+  },
+  {
+   "id": "n8ba0e8ebf",
+   "title": "New Museum of the Maracanã will have immersive experiences; check out news",
+   "summary": "",
+   "original": "Novo Museu do Maracanã terá experiências imersivas; confira novidades",
+   "source": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnRkSkV1cEs5eTFGX3JoNm9QX3ZubXRyQTBjNk51NDBMTXN3S2NyX05MMWxHX1ZWSnBBX2lIVzhhR241NGl5WE1HNXJUY0xHcE14VTVoS0lxUHJETUxXTl9ZODVrSHRVX1VLaVdMV2pBMUU5MjVRbHFNZHBtN280UXZsUXU4VkNrNFZJeUhaaUhkUlpReDRDZG5zU0I5c1ZFNHRZNGFFUkZHbExPWUlaaF8yZzhkQnY5ZFczc0l6ak5mUdIBwgFBVV95cUxPdnRkSkV1cEs5eTFGX3JoNm9QX3ZubXRyQTBjNk51NDBMTXN3S2NyX05MMWxHX1ZWSnBBX2lIVzhhR241NGl5WE1HNXJUY0xHcE14VTVoS0lxUHJETUxXTl9ZODVrSHRVX1VLaVdMV2pBMUU5MjVRbHFNZHBtN280UXZsUXU4VkNrNFZJeUhaaUhkUlpReDRDZG5zU0I5c1ZFNHRZNGFFUkZHbExPWUlaaF8yZzhkQnY5ZFczc0l6ak5mUQ?oc=5",
+   "when": "2026-12-04T17:50:49+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "maracana"
+   ],
+   "translated": true,
+   "also": 1
   },
   {
    "id": "n4a73bb8fd",
@@ -132,18 +196,18 @@
    "also": 0
   },
   {
-   "id": "n4de751df6",
-   "title": "Museum of the Maracanã will have screen and immersive attractions in 2027",
+   "id": "nbcccfc9d0",
+   "title": "Exhibition \"Wound and Conspiracy\" gathers more than 40 artists in Solar, in Centro of Rio, from 5/12",
    "summary": "",
-   "original": "Museu do Maracanã terá telão e atrações imersivas em 2027",
-   "source": "Jornal Correio do Brasil",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3VHTjFEOGRFb0E3cVptVlRycnhPWjZHQ2pPOW9PSmRxTWMwQ3p5NGNfdXZlZmxfZmRtUWVIeXIyb0szTnY2ZmVpZzlMX091emRSbzRRUFZWNkFsd2htWHhBMkpYeWxXZWY5d214NlhmcWdiODd4dnpSdDNHX0tVWlprZw?oc=5",
-   "when": "2026-12-04T17:16:55+00:00",
-   "tone": "caution",
+   "original": "Exposição \"Feitiço e Conspiração\" reúne mais de 40 artistas no Solar, no Centro do Rio, a partir de 5/12",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2hZOUQ4cHdZZ3c4ZFVpOUp0TEpuR1pFVUJGd2xCZEw0MndiWFJKbnNrUGhfMU1ObVlRLVB4TFpYcXh2ZGV0aXg1djljNndTNlJKVmxHNkNEUnBzd195Z2pndlozT19IQWNYeGdZcUl3TFc1RkZYVnltY2hSOFhENFFTNkhCUnRBSXFkX1hqVWhUZnNzVlRQOUUtRmozT1JBUGRua1hpRQ?oc=5",
+   "when": "2026-12-04T17:34:06+00:00",
+   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [
-    "maracana"
+    "centro-lapa"
    ],
    "translated": true,
    "also": 0
@@ -160,23 +224,6 @@
    "grave": false,
    "crime": false,
    "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "ne8411a27d",
-   "title": "Kaio Jorge helps doppelganger after fans have stolen cell phone in Copacabana",
-   "summary": "",
-   "original": "Kaio Jorge ajuda sósia após torcedor ter celular furtado em Copacabana",
-   "source": "BH 24 Horas",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVVCQ2o1YUpOQmlMYldTYjBaaTUxejhpMHJoeklzNmhWVG9lMWNmZlZ1TFkyYl9mUVpOcTl6bVVqYW1wRTdyNmdsYUdxaDNELXJydnI5WEdlRk5YX0ltLVEzSU9ndTIzTFBuR1l3cDV1NkhSVHRCWUtTanl2RVNoTzBpYmt6YkppenY1SHQ5QWVEVWtMVzJYSkRrOENRQU80cHlqOHhiVERvWEIweW40bk1oX2Y?oc=5",
-   "when": "2026-12-04T17:00:01+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
-   ],
    "translated": true,
    "also": 0
   },
@@ -235,7 +282,7 @@
    "summary": "",
    "original": "Chuva no Rio: quando o sol e o calor voltam",
    "source": "Correio do Povo Penedo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXVjWkszZUVackR2WVM4VGdXT0FpdDRWMjA4YXJ2el9TcnZzUGJzaTNkbU83ZFhkZWhkcWluNGdXbzFIWlBBQkJfZUlhcVJKMU5nVlJhVnNEb1Q1eVRPbmM3ay14WGNvUHVBeGNRUkpvQUQzbWhTV1RFT1h0TEZOSGhwRUNqS2hwblVYU3RCM0poUG5DY2YyTDB1X2w?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkJxN3k5OWNPR0g2RVhjSml3WjU5dURUY3VmcHNqOHFEekh4NThZSWFLaFFxOGhQNGNVMEF6b2JXU3F4QUtzUXdoR3Vha1lWWFBPcGZ6ZEZjWVpyOUJNRFU1U3NXSmF0cWFCVnRCMjlxSnluSEFkVzF1a21zQUhWRlhyc1lGSlFKb3l4bWlqVjFEZ0RxVmJubw?oc=5",
    "when": "2026-12-04T16:24:04+00:00",
    "tone": "caution",
    "grave": false,
@@ -245,36 +292,19 @@
    "also": 0
   },
   {
-   "id": "nc9b998119",
-   "title": "Cold front brings heavy rain to the South, Southeast and Midwest, and the Civil Defense of São Paulo keeps the alert for storms and hail until Sunday",
-   "summary": "",
-   "original": "Frente fria leva chuva forte ao Sul, ao Sudeste e ao Centro-Oeste, e a Defesa Civil de São Paulo mantém o alerta para temporais e granizo até domingo",
-   "source": "Super Rádio Tupi",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGpNM1FZcEJNSjBMQmJXMnJnaEZTQnVYZ2w3dFpwMUdBbDJsQ1FwNzhudDlwVWx0bGZJNkd6dXhZNWhXaXdhUHVVanRRdXlLOVhCNm9tVWJIRnlIYTdxTmk4bjJ5blk2enpJZWNhclFwNVZmbmZyNUNEdjJCVWpBR2c5QXFqOEpVdE9Z?oc=5",
-   "when": "2026-12-04T16:13:23+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n2bbcd6ef6",
    "title": "King and Queen of the Sea: festival attracts 3,000 athletes from outside RJ",
    "summary": "",
    "original": "Rei e Rainha do Mar: festival atrai 3 mil atletas de fora do RJ",
    "source": "iG Turismo",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnVwdHdaeHc0am5zRjNIclpVMTJFNXZDS2ZlS2x3VU9QcFdDcWlXbWZUZWx0WV9EVHczT3R2QkVmUDJJb1F3amZjSnMwQklrVVp5R3Y0aUg3UndTWmw5UFZrQjR5VmtWMDF1cGZjMndaVEQ2dThBdnNRYlJOcGxNNG5yTlBTNnVlSGNlYVVaeTk0eEk5UlNjWW9LUnNPdG9IYm93YnJJNGdzWnNrdVpqd0VwWV8xZlBlTVhZU25R0gHDAUFVX3lxTE4zMXRnRWpFczN4YzVjWm5qZ1c1VWNwaE1WQ2JiSXEwM0hmWGY5bFZwZWVVYTdWYmplUXozeHV5U2pFTW5VUVA4cW0tOHBRMFJTVG12dWx1akl6bm92ZmoydlRKN2FFTk9pUi0yekV4NkdndWFuS2J2cXJGQnVOVFN2dllkSjNJZF9DSkZadC01allWbkpZa1NwdGRZV3dIaFl0aXRrZlpFTEhLV1U4Y2oyeUlIMmtEVlBXTTlHT29ZVHhNcw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMzF0Z0VqRXMzeGM1Y1puamdXNVVjcGhNVkNiYklxMDNIZlhmOWxWcGVlVWE3VmJqZVF6M3h1eVNqRU1uVVFQOHFtLThwUTBSU1RtdnVsdWpJem5vdmZqMnZUSjdhRU5PaVItMnpFeDZHZ3VhbktidnFyRkJ1TlRTdnZZZEozSWRfQ0pGWnQtNWpZVm5KWWtTcHRkWVd3SGhZdGl0a2ZaRUxIS1dVOGNqMnlJSDJrRFZQV005R09vWVR4TXPSAcMBQVVfeXFMTjMxdGdFakVzM3hjNWNabmpnVzVVY3BoTVZDYmJJcTAzSGZYZjlsVnBlZVVhN1ZiamVRejN4dXlTakVNblVRUDhxbS04cFEwUlNUbXZ1bHVqSXpub3ZmajJ2VEo3YUVOT2lSLTJ6RXg2R2d1YW5LYnZxckZCdU5UU3Z2WWRKM0lkX0NKRlp0LTVqWVZuSllrU3B0ZFlXd0hoWXRpdGtmWkVMSEtXVThjajJ5SUgya0RWUFdNOUdPb1lUeE1z?oc=5",
    "when": "2026-12-04T16:07:00+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 1
   },
   {
    "id": "n341a5a363",
@@ -322,11 +352,26 @@
    "also": 0
   },
   {
+   "id": "n4638ff7e7",
+   "title": "Weather in Rio de Janeiro: cloudy with 57% rain and max of 24.6°C",
+   "summary": "",
+   "original": "Previsão do tempo em Rio de Janeiro: nublado com 57% de chuva e máx de 24.6°C",
+   "source": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1ZWTVl0TXA4MWp5MUhFcTNJZjA0bk0wNVNfTEhHV2pCYlhfMkZ0Zk90Q3ZtQVNlcHo5ZHlYRno5c3VPTk1rV2lwM3FxTDZZSGJ2XzNzd0k1d3VNSHpVNEZTR0k1TGk4anB0OE9YUFBYczRha19wam94cnFDS2pYTmZrVDhJWF8yT0tLV09pUUI0amtyUVlMc04zVjBtMm5yX25aWDZ6dl9na1FqeUV4Y0RWM0dwYkw5?oc=5",
+   "when": "2026-12-04T15:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 6
+  },
+  {
    "id": "n8adbad8e8",
    "title": "Handicrafts of the DF move about R $ 180 thousand in sales during popular art festival in Rio de Janeiro - Agência Brasília",
    "summary": "",
    "original": "Artesãos do DF movimentam cerca de R$ 180 mil em vendas durante festival de arte popular no Rio de Janeiro - Agência Brasília",
-   "source": "bombabomba.com.br",
+   "source": "BOMBA BOMBA",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdXlaN0dvVjBCTUhxVmFpUi1fbmlDWk1pTngyRm9KVnR1ZmxnRk5tMTB5dy1qOVVPMlRyM1lyMk1Kb09aZ1lTblM2OUdBX2FkODFVR3o3d3NZdkdjbFg0bWxxelRTTGs2MG8tR20zNnUxdjRUUjJDNFlRQVM2MEF3Wms1TmJVWkJxeWxpY1l5VWw1MnpJdENrVzBsd2xrUEtmVGxXdllLT2U2UV9zRlpxdmYwVllKNERDSXhxTDhvMDFOdUxnbkFjVTdqWEc5VWZTYjA0d3RycXFzUnNiVVR4UXROMA?oc=5",
    "when": "2026-12-04T14:56:00+00:00",
    "tone": "good",
@@ -337,61 +382,29 @@
    "also": 1
   },
   {
-   "id": "nf3549771a",
-   "title": "Galeão (Rio's international airport) will have 6.6 million seats in the high season, with new routes to Salta and Lima",
+   "id": "n66d24a4e0",
+   "title": "Vera Cruz race will have races of 7.5 km and 15 km at the New Year's party of Rio",
    "summary": "",
-   "original": "Galeão terá 6,6 milhões de assentos na alta temporada, com novas rotas para Salta e Lima",
-   "source": "Panrotas",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWUxPWExuMkZyUldoc0lTclg4LWItZVVVQTBTdnRnTkMyUDRCMnUwZXphODE2SW9xdVBFRHg3N0hmaC1ITUktMDZNNC13UDdEaGk1cjFTOGdxYmNmQWY0QmN5Z3U2R1Y1RHVwcDVOd19xQzFMblYyOVluQ3l1bVZ3aXNiYXhIdjdiai1MNS1pX1JmYjJ1YjJLcWdfdTFMeE12QzZucXlOU0o5Uk5qSkJxWjBLT0xmaVBtV2s2VVhvbmVBVC14U212OC1mWWNzeHV1TWdhanV5ZzNOdVltTzMyS1dTeFdWNUFu?oc=5",
-   "when": "2026-12-04T14:40:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n5cce28773",
-   "title": "Rio Summer Festival brings together great music names in five days at the Museum of Tomorrow",
-   "summary": "",
-   "original": "Festival de Verão do Rio reúne grandes nomes da música em cinco dias no Museu do Amanhã",
-   "source": "Eu, Rio!",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTE9Kd0pmVG5XNDVidlJqekcxZHhTenp0NGExRmZhQ183Uy1Tbk5vdkxwT0l6Sy1DajV5d2FpMjJUQXVoOEhRbjFOUEhzOWhKekxvQ29xUm9NbjYzVWQyeXMwWU1fd0tpX0RiMWRHdks2TXF3aHI2N0FnRXJleDlJUy1XV2ZkNnpXemVhZnhKaU5LWkxpTmpSY1JwR1cyTmQ5empYTXlqUVhwXzJYVWp3TUcyRGIwbG00T0hsVGk3cXcwdUtkYWfSAcQBQVVfeXFMTlFMYjBrRkhPLTlGYjRKN211cnBUMk5NQVNMMi1rU2UtMnpQSkpUbEJ5dFVSVFR5UTRXTTRVT1hTZ0R6QVE3bUlQN0g4WFY3NUVkaURFWW1fQTVtTlZ5NVl4YUJlZUN6M0hXSGFvSW5yUUw0czhGTi05X2VkZ29iRHVXRURiSDROaUVpZTJZbFlhaHYxdExzWk1LaGpkNEVCbDUtTDZtcEJSVnA5c3NvRkZkXzlqOS1LbDJTbC1WTEZLd3pNZA?oc=5",
-   "when": "2026-12-04T13:03:21+00:00",
+   "original": "Corrida de Vera Cruz terá provas de 7,5 km e 15 km no Réveillon do Rio",
+   "source": "Jornal Atual",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWGRvSWYtQmg3RnctdXphTW9BQ2N6YmctTkxfMENmWEhBdHJJZ3Y5ZG5SQUk0Tm4yY3gwVnF3T1BCRnhmOEJQLXQwcDZyY2ZveG5LU0t5SU1OZ3ZvUFhVaE8yMVB1c2QyMGtLMjM0Z2o3YXhvUE9vUVRoaVZDREtmeG0wVmc3aVFFUmxJSU5OaFdueEd3Qm0xVDZfbC12UQ?oc=5",
+   "when": "2026-12-04T14:47:56+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
-   "id": "nee561a20c",
-   "title": "Rio House postpones rate vote of R $ 15 per daily for tourists after sector pressure",
+   "id": "n0e6b58101",
+   "title": "When the sun comes back and why doesn't the rain stop at Rio?",
    "summary": "",
-   "original": "Câmara do Rio adia votação de taxa de R$ 15 por diária para turistas após pressão do setor",
-   "source": "RedeTV!",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVFVZN1lXSER1QmR6NUxVYmNVYlFfZ0VhbFJnMDBqWHdfN291S0t2VzV5OWE4YzBuRkFxdjB5c01waFFhOG9ZY3FfWEdnejBxNGF4RFhveFpMSlBCWEdmX3FJYTNnR214ZVZWcWIydU52aGtncHMxSWtKMjU2bElsb3VlSHNnYlI4WTEzTTZSX2FkOW1TdjNtdVF1VjVpTFdQRllscF82d2hEQzVzVnFyOEdmS0Rtb1pGQm5Pb1lQRdIB1wFBVV95cUxPRG84Rk5yVDA2YjBSVnpLbVNXZkRicWFJWG4xc3JmZEtkWlZPUlE1R3gweG9RYXhha0tHV1ZJUERwMzljTlRNSHVJVUszRktuYmpRTGdSLTZBc3c1SzNOSDdJUmhQQndNYmdqb2YxQ3NOcnFwczZncWV3SElPYzZFWHpxUXY2VzZuQW1KVHhXS3JjZ1VnNy1ZN0hFMW9BUG41NGxudmVQOU5icWNxYmFLT3ZYOFlac3hSUF9GZHFaak8zcGtlOGcwNUhLUmFrdi1EcDdyUmxuWQ?oc=5",
-   "when": "2026-12-04T12:45:00+00:00",
+   "original": "Quando o sol volta e por que a chuva não dá trégua no Rio?",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeU0zM05KUTR6Q1cyTnhFbEQ5Y3NpQ2RORmVZLVZNMkg1RDdTMUtYS1ZuOVNQYXUxMDJ6SFJEWnI0RDFwM1VQcm5vQzZ4eW54bVdDQlNlci1YbG1SUDBKODExakNHRXN0eWphYWN2a2dCR196OVgxZXNBelNoN21pbHZPdTFSVjVtWlFmRVNldUwzREd3eWNzTjNERGVOVFEwUWtoTmtfTTU4c3JTYW1xdGpsNmpwMkEwNUtYTkRHUQ?oc=5",
+   "when": "2026-12-04T14:42:00+00:00",
    "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 6
-  },
-  {
-   "id": "n6a7e22ad3",
-   "title": "Free meeting at the Museum of Tomorrow future debate of the peripheries",
-   "summary": "",
-   "original": "Encontro gratuito no Museu do Amanhã debate futuro das periferias",
-   "source": "Mundo Negro",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHpRbnlKYWpRajhmUURzQktUSmFWNnM1cmdLaTVUWnVHeEdGNEstVnEwQ0MxMFZmdWU3cFpZcW9XQkVRaThaa2ZJMl9qUXFLR0pHOTI0eGRZaWtTVVVZeDBBQjlvajhSMzdhMVlzeWQzN3ZFUWJpSFVVY2xSN2RWOW9hLWplSXVDNXJhekNLQlhqS21lZkFJ0gGcAUFVX3lxTE9tRFhtUkVNQjBNLVNQNTB4bGQyNmJ6dmVDZU95elpOQldjaE1rc1haUUNjWWtMRFE0V1psMV9ldWhFMlJXNk4xODlUV1ZBdDl0d21QUEZJYXhxN05RdmZ4N2dfQ2g1M0dIWU1lVWpJanJIV051YjJOY0poMXBkTkJIRjR2RU0xTG1qSl9tTmEtakZnNDNPZTB6M0diZw?oc=5",
-   "when": "2026-12-04T11:01:12+00:00",
-   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -426,7 +439,22 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 9
+   "also": 11
+  },
+  {
+   "id": "nbbc0c2344",
+   "title": "Foreign tourists would have been the victims of “Good night, Cinderella” coup in Rio",
+   "summary": "",
+   "original": "Turistas estrangeiros teriam sido vítimas de golpista do “Boa noite, Cinderela” no Rio",
+   "source": "Gazeta Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUmpvenBmZksyRThwRG1YRHpxZGlBaDdmU3BhNmJYS1dRMTc5a21oQktiZktQa0ZybnhFbi1heldzZVZKSGRQa2VIUUZ6bW1nZ0txS0Z2R1RRWnJrTXlMY0xvTzdhb0pWcl9CYlFUcHNPWkFnZmYwa0ZTc3QyUmt2a21DV3htc0hnZzFTQ25TQ1RqUG5kaFN1UjFqUm81Ti1EQWN0bVBIdDdVdU54UlBKckdsc3BNYkhnXzFuRDFvMUl2WHd6ekFHWXp30gHSAUFVX3lxTE1wako5VzdCS1RIU01uUFpHc3JIZzZuOEFQWXAtYUxsRi1rSnpPZF9GTFJIUU5UNWFFRl96cVM2ampBaVlxYU5iaWltVmJaejVPd2FFU0ZXTmtfbl9sblhrTXQ3SllTQmtqSllUN1d6ZllxZ3ptcHMwaEw2cGt5bHVEREhIWHZvcE8tYXJPZ05HVHlGOTZEUkdTSFUzMi1mdC1QSl9lVEN2VjhRaU9kNjE3eS1vYlVxYVNsbU9wSjJwbndpUFFwTEwzUUc4ZjJZdE8xQQ?oc=5",
+   "when": "2026-12-03T15:00:34+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "ne12557ba2",
@@ -461,36 +489,34 @@
    "also": 0
   },
   {
-   "id": "n0b668789c",
-   "title": "Group robbery Dengue arrives in the neighborhoods City Petrópolis and Jardim Ipanema this Saturday",
+   "id": "n2a9359d0a",
+   "title": "Suspected of applying 'Good Night, Cinderella' to tourists is arrested in RJ",
    "summary": "",
-   "original": "Arrastão da Dengue chega aos bairros City Petrópolis e Jardim Ipanema neste sábado",
-   "source": "Portal Pop Mundi",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGI3TElFamVFcmhFMmhidk5QU2NmYm0zZEJrZTVyU2ZqR2wzTC1RZTN1TnY5Mjc3eHFZUTJCc2dadElROEdUOWR4YmY0dW9oV2VVSHpZYTV1RjVpNDdxOVpEWlZnQ0h0Nmh6VWt2aHhJRXBqaGkxakxxYXh4OXplY0gzRnNWQ2gzYmxEdnZJQUNYbzZPZmd6eXV2WWtYbWJtdFN2S0tKZ2MwS3BqdndsV01sMDNpZw?oc=5",
-   "when": "2026-12-03T11:17:00+00:00",
-   "tone": "bad",
-   "grave": true,
-   "crime": true,
-   "areas": [
-    "ipanema-leblon"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n4e6563a59",
-   "title": "21-year-old is arrested suspected of hitting 'Good Night, Cinderella' on tourists in Rio",
-   "summary": "",
-   "original": "Jovem de 21 anos é presa suspeita de aplicar golpe 'Boa Noite, Cinderela' em turistas no Rio",
-   "source": "Rádio Itatiaia",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOHdUYTZjNTZhWGFrYkxRa0F3MWhqNW8xXzh2MXp1TUpaWDNjR0M1MGlKc1E3OEF0UWJuNl9oc2pwcDdKNXlUcXpxX2M1V2Z1UXNBZEI1RGt4R3ZpNnY2ZzFQNEVzN2RxenBWNDNYYy1lMVRSbURtYWtGSGRfYmtxSm1NR2N0Z2RuZXNXbzRIc0swZkppdHpPQUJOWXZub21ZbjJKMkl0NW1OWnF0RXBzd0FyZ1VoREdHWkdXWV9PY1UyLWI1RjFGZDlGM280QjNCa3c?oc=5",
-   "when": "2026-12-02T18:26:07+00:00",
+   "original": "Suspeita de aplicar 'Boa Noite, Cinderela' em turistas é presa no RJ",
+   "source": "Band",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGlYRFljN1VCbnREbVgyY2FMWGtFRHVHSTBUZzZObnZUTldiZGhOUU5xT05ZZHl5aUpieU85T2N5YllYTHdlbmM5X0ROV29JMGxRQXVwLS12c2VNM3l2cEtBZlZnM18xNE01bFdVOUpIa2tERWFzQnY1ZXBPZUxWQ191eE5UYVNrQjcyUGEtUVpnUnlTTG5UQ2pqTWd3LWx3RW5r?oc=5",
+   "when": "2026-12-02T22:05:21+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 2
+  },
+  {
+   "id": "nd1a636ce9",
+   "title": "Cold front brings heavy rain to RJ, south of ES and Zona da Mata Minas Gerais on Thursday (3/12)",
+   "summary": "",
+   "original": "Frente fria traz chuva forte ao RJ, sul do ES e Zona da Mata mineira na quinta (3/12)",
+   "source": "Agrolink",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN0RMY1Jzb1Z3MmNjdFBJZFR2UHRJY3Rac0ZGdGgxR1BRVko0NjVyRUdfVmFwT2tpWkwwY2FKb1p1ZW4xZkFQZzR5d0xGTUoxdjhKSkJlZWtCUHY1MFRlVnZqbGEwdXc3U2hyTnpZQ2R0eHRWMEdFOVFZZmVKRFlLZVJ5VFBqM0JXY3Z1czBLVmg4LWd0QWhyRk81WG9UN01TRE1jYnlaTXRkelRYczJCQ0JaQ1lLMjNkaVYxekhVaVlROE5hWWhleThRTFU3TWd4bzd2Zi1TVnRqY2s?oc=5",
+   "when": "2026-12-02T20:03:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "nb5cd4e555",
@@ -535,23 +561,6 @@
    "crime": true,
    "areas": [
     "lagoa-gavea"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n0b845dec0",
-   "title": "Sliding of land interdicted street in Santa Teresa",
-   "summary": "",
-   "original": "Deslizamento de terra interdita rua em Santa Teresa",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkZUUjZjU3R3RklfQ0I3MUd5U29jVjVBVWxoWlloTTN0aFdSMXNEM2NOQkZpamh1NU0xUFgyZXhUdTcta2Q4ZUpXbkxjNkpQZkRfc0lWRjV0SWY1dmcyb1ZfcGozMEZxTmU4VHBJYWtSbmdNNHZFWW1WUjFtRVFpdGRYQVRGX09GcjlSWGFHRkZXS0p3eWlRU3RFMFN6SHI1bVNRY25DN1pQR2VHTVRV0gG0AUFVX3lxTE5ndlhRbWFsMUlLYmVVZkxGSnlMTU9rRVBvTnlJckxYVlM2bTNGeXV1MFpRTkYzeWRlZnNiMDZvMlNSR0JQVFpqWVo3THJQd2gxVld3TlVsMnR1SXl2SXoyemw2MmxwNnBsaUZqYzFzTVhtU0dpVktyZTBROGRzUmJEYjZlVDFCNlFTTmlCNGhsVms2RnhuWFFMMlpPaU1LVENHQ0pyS3g4UHEtczZ4ZER6b0JzOQ?oc=5",
-   "when": "2026-12-01T20:44:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "santa-teresa"
    ],
    "translated": true,
    "also": 0
