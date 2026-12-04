@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T11:37:11.405465+00:00",
+ "updated": "2026-12-04T19:35:38.284970+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-04T11:37:11.403340+00:00",
+ "shootings_at": "2026-12-04T19:35:38.283421+00:00",
  "areas": [
   {
    "id": "barra",
@@ -78,14 +78,14 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 51,
+   "score": 55,
    "computed": "orange",
    "trend": "up",
    "why": [
     "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
     "17% more (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "4 crime reports in the news in 14 days"
+    "5 crime reports in the news in 14 days"
    ],
    "robbery": 553,
    "theft": 4358,
@@ -184,7 +184,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 34,
+   "score": 33,
    "computed": "yellow",
    "trend": "down",
    "why": [
