@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T19:03:09.286318+00:00",
+ "updated": "2026-12-05T22:26:13.224990+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-05T14:36:58.420080+00:00",
+ "shootings_at": "2026-12-05T22:26:13.223585+00:00",
  "areas": [
   {
    "id": "barra",
@@ -218,6 +218,29 @@
    "previous": "yellow"
   },
   {
+   "id": "galeao",
+   "name": "Galeão & Ilha do Governador",
+   "bairros": [
+    "Galeão",
+    "Jardim Guanabara",
+    "Cocotá",
+    "Portuguesa",
+    "Tauá"
+   ],
+   "score": 29,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "119 street robberies and 383 phone or pocket thefts reported in 12 months",
+    "13% fewer (weighted) in the last 3 months than a year earlier",
+    "2 shootings recorded in 30 days",
+    "1 crime report in the news in 14 days"
+   ],
+   "robbery": 119,
+   "theft": 383,
+   "previous": "green"
+  },
+  {
    "id": "lagoa-gavea",
    "name": "Lagoa, Gávea & São Conrado",
    "bairros": [
@@ -239,29 +262,6 @@
    "robbery": 303,
    "theft": 993,
    "previous": "yellow"
-  },
-  {
-   "id": "galeao",
-   "name": "Galeão & Ilha do Governador",
-   "bairros": [
-    "Galeão",
-    "Jardim Guanabara",
-    "Cocotá",
-    "Portuguesa",
-    "Tauá"
-   ],
-   "score": 24,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "119 street robberies and 383 phone or pocket thefts reported in 12 months",
-    "13% fewer (weighted) in the last 3 months than a year earlier",
-    "2 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 119,
-   "theft": 383,
-   "previous": "green"
   },
   {
    "id": "botafogo-urca",

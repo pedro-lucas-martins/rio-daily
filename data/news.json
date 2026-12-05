@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-05T19:03:01.811256+00:00",
+ "updated": "2026-12-05T22:26:04.172767+00:00",
  "items": [
+  {
+   "id": "n84777d0ee",
+   "title": "Colombian tourists are arrested for theft at Galeão (Rio's international airport)'s kiosk",
+   "summary": "",
+   "original": "Turistas colombianos são presos por furtos a quiosque do Galeão",
+   "source": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa005SmxTUVQ4LTlUUUowUTYzYm1Qb0I2ajkzOVhPcXNueW5mUld0ZUZRRkx2dlNIQl9NdjdMQ0ZvMzlTdEFZTGVVdnBncGtuTjNZbUVUUUtoWXRsMGx6TEhsUi1JaGN6dWNvWUlqNUhuZUJtRHRmOFNUd01ZNVNzXzFwb3RRMEVzb25BZTlRVXdiSV9hV29Jd09MY3Fkc3pYaWZwTW10cDdwckpIQnQtX3BvM203TGxtZUNUUHcxTdIBxAFBVV95cUxOcFVWSDIyMF94NkdkR1ZqMDY0QnVmejA5Yl83ZGRsczE1VGlhbFJpM0txWTNDazN6Smpjc3cxYW1RcXdqci1XekpnRjNLZjFWV2FjWVduc253TWRmaHFhakNJdG5ZdGV1cTdnRGNYaHRiaTJkVFhCVExzcmhiM29ZbnVKRnlINXZkVWxmM2x4TDNXMEtraHBDdGI5OXFWOFV6YWJjMHpNODFyVFpwT08wVkpVcEdRZU5pYWRkVmZmZGFFeGtI?oc=5",
+   "when": "2026-12-05T21:34:36+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n63399c28e",
+   "title": "Rio has moderate rain on Saturday afternoon; see forecast",
+   "summary": "",
+   "original": "Rio tem chuva moderada na tarde de sábado; veja a previsão",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlBTaG5TUGtQSlItaEF1clJQejk2MURhZEpGV29rMElkS3U1ZXNpQ3lHS3djQjBCa0N0azV3ZWpvUncxSHZHUEhkRmtqc0llZUpCNVRMS2tzNkxtZ09iRDF4NDZxN0hyY1NDU3l4UXZ5Zmx1czdmX281RnhEZnd0NGlROTVfQy15azBOdzZBa2hRWFFkcjdkZ2xlRWl6YzFzbklKLS03SktTdFBVM2xYM9IBvwFBVV95cUxNT2ZVbTU2cEJwV0lsMlhUZTR5aG5pRXdweXNNclltOFhzSTFYX1BmQmhEbzlfQkxJX1RfbHc0UDYtQW1vWXBuNEJvblA1c0J0MTB2SFFiQWdiMjV4NzQ5dDR6RThwa1F1NU5UOVQySkotNUtuaG9iZm1YSWVlWURKaGxHX3V3SUJHckdOSGh1d1dOT3g1X1lXQlZRM0dRUFdHME1wMWRzSktPbmF3Ymk5bHJTSzJZcWlFcnMzX19Scw?oc=5",
+   "when": "2026-12-05T19:23:06+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n5627049da",
+   "title": "Heavy rain in Rio flood streets, affects circulation of trains and subway and causes flight diversion",
+   "summary": "",
+   "original": "Chuva forte no Rio alaga ruas, afeta circulação de trens e metrô e provoca desvio de voos",
+   "source": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMF94U08waG1KZHJnUVc2RDBCVnlRZ2Rsa1dMc3kzNnlDMm52Qm0zTXNWR09DR0pzWXJqUkM2TFk0bm1FQUZlUHFfLUw4UUdDU0R0amEwWE44REVuUzB4aFBSanJZTFpKanJZQWdqMG9DdEhuR2tIUlRtbzJGMGVvTlhMYXZ4dDZ3T1E5LURkUG83ek1ZRmJ4b3hWSnpIZw?oc=5",
+   "when": "2026-12-05T18:33:13+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
   {
    "id": "n03ca61628",
    "title": "New administrator of Galeão (Rio's international airport), Aena receives award for contribution to the tourism of Rio",
@@ -19,19 +66,51 @@
    "also": 0
   },
   {
-   "id": "n918a473ef",
-   "title": "Rio edge can be hit by rough sea with waves up to three meters",
+   "id": "n986f8f237",
+   "title": "Aggressive sea alert on the coast of Rio: waves up to three meters and safety measures for bathers are recommended by the Navy and city hall.",
    "summary": "",
-   "original": "Orla do Rio pode ser atingida por ressaca com ondas de até três metros",
-   "source": "Tribuna do Sertão",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNam5pMnc1N1pDOEFKdlUyMElxV2NXeWlWb0FRcDV1MWIxZllWY2N1T2swNi1odG1BdVkzeUFpMlpkVFFfTk1xLUgzWE5KdnFJNGktQUFrQ1RmZFAwbjZVejN4VXVmdy1iS200NTB5UFJmUHJzbDNSbGNLVjVnV3RRVEhSZE1WREF1eXR6ekRlSHh6bzFkRmR1REV1bVdfMWIwSEljVGhzUVNVUVlWRG85VS1tZ0tDa3hYanZsVVRVb3VaY2h3SGRoc1FTU2dzWVAz?oc=5",
+   "original": "Alerta de ressaca no litoral do Rio: ondas de até três metros e medidas de segurança para os banhistas são recomendadas pela Marinha e prefeitura.",
+   "source": "Repórter Maceió",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRkplWTlSVjc1SHk4QUNPZVQ5WExhaXJUeFI4ZTFYQjFVY0hkbjF3RlZFQUZQS2ZMOTU5QkFLU0VqWEJ4aEZtS2NWa0FNb1k1M0pnX3IyT2ZRVDd1TGZHaFJ6VHRFamU5cEM4aFoyR1pMR0RKeG9Kem5lYklOUlRqX2FYOVNvVXd0R1BCVU1peXhlTGI4SmdOak9mSGVhdmNRZXp0YmZpRkhhNV9ZYXdYVDdiVkNlYXA4NGRpbGs2d3FQZmtJUld0ZWZ3UkhJLWo1V2RHY3ZqRG9EVDJoSmFRV3h1RnByM3poZmM0VTB2Z1dXaEREYk9PQ2hsQjZUTGhMb1BFRnl3?oc=5",
    "when": "2026-12-05T17:58:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 3
+   "also": 1
+  },
+  {
+   "id": "nddf4eba3f",
+   "title": "Hectic sea with waves of up to three meters can reach Rio's edge this Saturday",
+   "summary": "",
+   "original": "Ressaca com ondas de até três metros pode atingir orla do Rio neste sábado",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlpPb2xBbV9NY1dwODdBbnhoTUMxSXZDMVJsbENUT2VzeFZLXzJxRjJFcU1fS3FqNXhvd3plWi1VWm0wNWJxR1JYY2MyU1dsbHBGNERBTk9EUGpiNFR2MVJObjZUX2FfLXpmVkI0VkxHWFF2SXliSkgycG1aT2lSM0RPOUZCV0lWcjhRNENmckt3Ml84dTV4YlpIQ3JxOFFsRjdEQU1uUC1KV2JRZ0RTcmJrLTV3b09EanJ4OHVwU2lFbUhkT0dsbVhEUzJGSXRaX0gyc3Jn?oc=5",
+   "when": "2026-12-05T17:48:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n614c924c2",
+   "title": "American Tourist denounces coup ‘Good Night, Cinderella’ after meeting at the Fair of Glória and loses valuables in the South Zone of Rio.",
+   "summary": "",
+   "original": "Turista americano denuncia golpe ‘Boa Noite, Cinderela’ após encontro na Feira da Glória e perde objetos de valor na Zona Sul do Rio.",
+   "source": "Repórter Maceió",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWHo3Snc1SFlsdGtqSmpUMDVkV0JIdzI3Z2tTOXIwaGZGMDlvN09sWVJpWVAtXzBWNF9uYVhKUGFWWDlwYjZCaTVTYl9nRXNqeU13aEkyWjRLYThuRVNnRXNtakQ4UDRqNGYzME53RllldTZvU2dZd3U1NFJmek80aVhrOEJtS2I5aU16QXQ4ZXhKNXhOZWYyOXNqakE1WmNTYlljQ1FGR0xHa1A5RDhWZGx3MHNhZXBldGs3dVNkbXhlbjJMM0pHdHhJTDMybzd5c01VbzdyZFlxUUlZSnYxWmJxUGdzcDF6MlR2ZDBHZlQtZw?oc=5",
+   "when": "2026-12-05T17:47:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "flamengo-catete"
+   ],
+   "translated": true,
+   "also": 4
   },
   {
    "id": "n161c876a0",
@@ -49,14 +128,14 @@
    "also": 1
   },
   {
-   "id": "ned2576bc2",
-   "title": "Navy issues hectic sea alert for the edge of Rio",
+   "id": "n59aa01235",
+   "title": "DF craftsmen move around R$ 180 thousand in sales during popular art festival in Rio de Janeiro",
    "summary": "",
-   "original": "Marinha emite alerta de ressaca para a orla do Rio",
-   "source": "Rádio 93 FM",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejczMnBNMEZmc2NRcnd1NVN3WFp6c0ZXcFNVQVY4WGFaY0o2aUxPd20zRkQ1M25jaG5VYWRId3ZOdUtzWGpRUm9BYXNTWEZYYmhuNzFtd05SY1cxWkpGcDNsbjVRdHIwMDcwM2dMZ2RMVVY4czdVV1VFd2tlTXZXZ2RPVDRoNnBGQzUzN1NJRnVTZw?oc=5",
-   "when": "2026-12-05T17:09:13+00:00",
-   "tone": "caution",
+   "original": "Artesãos do DF movimentam cerca de R$ 180 mil em vendas durante festival de arte popular no Rio de Janeiro",
+   "source": "VOENEWS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY0E4U3RSejQ0RDQ0T0VCSmZMMXkxMHFYNklSY0VVOGZRbV93eXQwOG9vSWxpVTlEYWZMcUJVSWpCVG5IMXNEMUJjU2FONjM2cFNBbnlGdG00NWZxTGw5cWVNNXd6azRnMVAxSnNUQndWT1FoWXlJMnZadHVWRVU2TGVCazlGMzVEdWNjMmlsV3pnWlBJN3FmOTV4MUhsaTVpa0JqSXFfamFzb2hKZE00SUFDV2hSRmJHblRkYmlXcHdMaDB1MnY1Tg?oc=5",
+   "when": "2026-12-05T16:51:26+00:00",
+   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -76,22 +155,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 5
-  },
-  {
-   "id": "n1c3611e81",
-   "title": "U.S. Tourist Suspects “Good Night, Cinderella” coup in Rio",
-   "summary": "",
-   "original": "Turista dos EUA suspeita de golpe do “Boa noite, Cinderela” em encontro no Rio",
-   "source": "Brasil 247",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDc3Q04tNEZwNGhvYkdDeV90U19TNXdCYXczY0hIeHp0ajYwZlk4OUVUV1dDajdhNjJNQS1yLUY0TGNkbXVua2ZpS0c5NFdESlk5TjRraHk2SV92cmllQmVlNlN2T3E1SjdtZ1o5b1JOV3prVF9iaV9mbXpRSldpTFlrTjh5Tkd3UklKcVJpS2t5SGJCa0FNY0VFcElvNks2M1NJQk83NUJCSW1x?oc=5",
-   "when": "2026-12-05T15:10:36+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 3
+   "also": 4
   },
   {
    "id": "nb3c9c240f",
@@ -99,29 +163,12 @@
    "summary": "",
    "original": "Polícia investiga denúncia de 'Boa noite, Cinderela' dado a turista estrangeiro no Rio",
    "source": "Extra online",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUJiNmcyb0EyTllzdXR1RHNwZG8tdmlGZDhudVdwVmZXbDdtWE96Q2lFOWtlSGx1a1J5MVd5eVQwQjkyNVE0XzVTOXpCUXk4dzIxR2lVZklQWDBQWEpzMkNuZ0xMU1ZXUFJHaHhaekd6ZXM5Z08wMWk5TnRreFpQaXRoZDBOblNjRmZoQmgxU2ptZ0lhTmRvZnFSNVpxMFYxbDBLc3hTUE9MaGxid0NDX055Z1VXSmRKWXZWN3dsUEEyNlBSNEFGU1JnOFZkN2FjcUtiMWowa0stdHdxY1hnclZnTVc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUJiNmcyb0EyTllzdXR1RHNwZG8tdmlGZDhudVdwVmZXbDdtWE96Q2lFOWtlSGx1a1J5MVd5eVQwQjkyNVE0XzVTOXpCUXk4dzIxR2lVZklQWDBQWEpzMkNuZ0xMU1ZXUFJHaHhaekd6ZXM5Z08wMWk5TnRreFpQaXRoZDBOblNjRmZoQmgxU2ptZ0lhTmRvZnFSNVpxMFYxbDBLc3hTUE9MaGxid0NDX055Z1VXSmRKWXZWN3dsUEEyNlBSNEFGU1JnOFZkN2FjcUtiMWowa0stdHdxY1hnclZnTVfSAfMBQVVfeXFMT0lkaUt1TUZxeDliOU9QOE83Y3FRejNFXy1pdDYtTkxHbUlsRjdsd3V2TXBGQ0JlN18wdmF1MW9ENnZ0TExranBQWjVRREtnMnNtMHk0QVg2ZWIxUFlhTHUwZTBvSGxBWnltSEVFbHMxMjF0N21MRkR6SFloRnRZQ0ltV19lb0hHOVJvWUczWU5VS2dfSmJwbkMxZ1lVbGRCMl9VLWYyNzZMY1A1X25NVWRjSmxFb1l5VTJuamQ4WXRtTkhlRzVuRzdpcmI4OGR5ZFpWWENiUHdVN3VlWUZpRWdybW1hYXB3aVRPN01LNmwycmxj?oc=5",
    "when": "2026-12-05T14:49:56+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
    "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n491da8d94",
-   "title": "American Tourist is doped and stolen after meeting in Gloria, Rio",
-   "summary": "",
-   "original": "Turista americano é dopado e roubado após encontro na Glória, no Rio",
-   "source": "Povo na Rua",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNllnNXd0RjY3VHRPZWJwSzlSdjZ4VnhSQmV3SlpIVWxhbm13MTBtYUlvWkJYOHQwMkxUcDlFWFYtQ3g5WmwxX0RST19feVJhWFIzMDNYVk5SY0c5eGE5cGJQdFRsR3NnRVlPNDdtbWR3LWdKTVh5OXBiV2pqcE5yWnZn?oc=5",
-   "when": "2026-12-05T13:31:58+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "flamengo-catete"
-   ],
    "translated": true,
    "also": 0
   },
@@ -154,21 +201,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n5b0bcc905",
-   "title": "Rio will have rainy weekend and mild temperatures; see forecast for Saturday and Sunday",
-   "summary": "",
-   "original": "Rio terá fim de semana de chuva e temperaturas amenas; veja previsão para sábado e domingo",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWVNuN1M3VVcxb25YUHM1V0xCa2JiMTJVajlzTEEzT3lmak0wdEFoVk9JSVFkNUp0Z2NZd1I4TTBnbWJ5RXNRU0pSVUtJRVY5aW5XVjV0dUZGQ3JuRXNNZkhIV2tTcjVFX2trb0hDamIwT2Z6QUR6alBSWXNIUWk2TEg2NGd4RDRZc0NJRmpFNVBJLVFsQndjME1lQWJ4ZWppanZLMDh2cER2cDhuQ2I2LTJQek1taWU2c1ZiV280VzJLcTdIYkZHeXhzUDhhOUtzTTFxRkxveXhveFBi?oc=5",
-   "when": "2026-12-05T13:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "nb977fd6cb",
@@ -286,23 +318,6 @@
    "also": 0
   },
   {
-   "id": "n178e59fbb",
-   "title": "Exhibition of Fernanda Gomes opens on Saturday (5/12) in the Carpentry, in the Botanical Garden, and stays until February 13",
-   "summary": "",
-   "original": "Exposição de Fernanda Gomes abre neste sábado (5/12) na Carpintaria, no Jardim Botânico, e fica até 13 de fevereiro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPenNLNWhyMHJWUDJWM2dOamhjQTlhbnBVUjVoWVpMOFZBSG9JcXo0M2RxbkR0SnVfbFpwWVVCQnFaMkNGRGRmT1dJUTZBUUtWb1lmRTMwbnprX0c2TXRESVdoNHlOcTRYRVdEY3l5YkNuNEMwaXptUEJNaGwxR19pOWpzSmRDUmZEeE9ETzctd25fMHRFNG9oanA5aW5aRndBSkV4MldGRGNGM0RuOHFzRWtsSHRxcHdKVnlJb2N5RXE?oc=5",
-   "when": "2026-12-04T23:09:09+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "lagoa-gavea"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "nb046a187a",
    "title": "Rio de Janeiro evaluates charging daily rate of R $ 15 of tourists; understand",
    "summary": "",
@@ -362,7 +377,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 1
   },
   {
    "id": "n56663dd84",
@@ -380,23 +395,6 @@
    ],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "n9c5163923",
-   "title": "Flights through Galeão (Rio's international airport) Airport will provide over 6.5 million seats for this high season",
-   "summary": "",
-   "original": "Voos pelo Aeroporto do Galeão disponibilizarão mais de 6,5 milhões de assentos para esta alta temporada",
-   "source": "AEROIN",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOE10SGExSjlwMXl1WjBCTmFyV0Rxemh3djFvT05jV2dOZ2dfYlM5MW93elYtMkVCUEhNQU5SblZlMnZtRFBwOTFyRG5xQXI1VFJaQVZpeVhyY3A1cEFOaUphMGhvQXlSaWE0ZU1rTlF1YXZVVzhiSGlkVERFTVFqVVVESF95MkxiVzJiYTAyeUFPRXB6UHM4NE94VDNDSmM3dXdkQnJFUGdldjBBQ09GYXp3SVJCUmY1X05hS3pOb9IBvwFBVV95cUxOOE10SGExSjlwMXl1WjBCTmFyV0Rxemh3djFvT05jV2dOZ2dfYlM5MW93elYtMkVCUEhNQU5SblZlMnZtRFBwOTFyRG5xQXI1VFJaQVZpeVhyY3A1cEFOaUphMGhvQXlSaWE0ZU1rTlF1YXZVVzhiSGlkVERFTVFqVVVESF95MkxiVzJiYTAyeUFPRXB6UHM4NE94VDNDSmM3dXdkQnJFUGdldjBBQ09GYXp3SVJCUmY1X05hS3pObw?oc=5",
-   "when": "2026-12-04T19:50:12+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n9be7f3cfd",
@@ -494,7 +492,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 9
+   "also": 7
   },
   {
    "id": "ne12557ba2",
@@ -504,36 +502,6 @@
    "source": "Jornal da Cidade Online",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR0s2a0tYcUtEZ1BaY1FUUGprdlFHNWxqU1JHZHoxcnp2UXBGblRPSE51VWdmZEQwb2RtVXg1cFhLM0RKT3JTZTBGYVFUenVjczJvSnFvQ2tqd2dPVmhtd0tHbGdiQk0yNDNUbXNpVDVvNjZBc05iQVJUTVIxUWxQTDI2WFlFZ1VSci0zcF9nY0MxVy1IRXB3WXpOUktsMmZZcE1WOW5sVThZRkVHTEJ3cnE1cmcwQWpnY2NTM1dYVVdiV3NPeWtUbzNveVZOaGpoZlF6dWxkdTZOSWpMRy1Dc1k5NVNSYnV3RFV6cWRqYW9FYmY1X09DVENsOXM1SHBtWmxfU9IBigJBVV95cUxORWZQeGNDTFVrQV9Ib1JOYXZfN2U1bXdIWElEalVTU29MN2M5RFBBSTNwMFhUd2lIRTE1U091SmZtUUdFek1pWUh1bXA3QXRzUGdLMU51a21vd3pURlpJZWF0bGVXNDZ3cnNHWlU5R1JQUk80RWVTa0FISGZaYlVKeW9HZV9ENjMtcnVWeGI4SUFmSTJ0b2NUdVpSY2sxSkY4a3VVMy04SFVaaVR4RTZLWVRZNWktUTN1ZjgyeFV3YkVwNHY2aWJmLVhJLS0ySUM3R0RtdnZELVZxaldzV2VXY1d1LW9QdHNNUXFZOHJ3QlBURXc4dXR0SE5oUl9zMkRlXzRIV3RmZDBvZw?oc=5",
    "when": "2026-12-03T13:35:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n2a9359d0a",
-   "title": "Suspected of applying 'Good Night, Cinderella' to tourists is arrested in RJ",
-   "summary": "",
-   "original": "Suspeita de aplicar 'Boa Noite, Cinderela' em turistas é presa no RJ",
-   "source": "Band",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGlYRFljN1VCbnREbVgyY2FMWGtFRHVHSTBUZzZObnZUTldiZGhOUU5xT05ZZHl5aUpieU85T2N5YllYTHdlbmM5X0ROV29JMGxRQXVwLS12c2VNM3l2cEtBZlZnM18xNE01bFdVOUpIa2tERWFzQnY1ZXBPZUxWQ191eE5UYVNrQjcyUGEtUVpnUnlTTG5UQ2pqTWd3LWx3RW5r?oc=5",
-   "when": "2026-12-02T22:05:21+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nd1a636ce9",
-   "title": "Cold front brings heavy rain to RJ, south of ES and Zona da Mata Minas Gerais on Thursday (3/12)",
-   "summary": "",
-   "original": "Frente fria traz chuva forte ao RJ, sul do ES e Zona da Mata mineira na quinta (3/12)",
-   "source": "Agrolink",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN0RMY1Jzb1Z3MmNjdFBJZFR2UHRJY3Rac0ZGdGgxR1BRVko0NjVyRUdfVmFwT2tpWkwwY2FKb1p1ZW4xZkFQZzR5d0xGTUoxdjhKSkJlZWtCUHY1MFRlVnZqbGEwdXc3U2hyTnpZQ2R0eHRWMEdFOVFZZmVKRFlLZVJ5VFBqM0JXY3Z1czBLVmg4LWd0QWhyRk81WG9UN01TRE1jYnlaTXRkelRYczJCQ0JaQ1lLMjNkaVYxekhVaVlROE5hWWhleThRTFU3TWd4bzd2Zi1TVnRqY2s?oc=5",
-   "when": "2026-12-02T20:03:00+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
