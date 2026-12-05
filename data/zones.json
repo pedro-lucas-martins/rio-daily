@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:36:58.421806+00:00",
+ "updated": "2026-12-05T19:03:09.286318+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-05T14:36:58.420080+00:00",
@@ -78,7 +78,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 54,
+   "score": 53,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -123,7 +123,7 @@
     "Vargem Pequena",
     "Grumari"
    ],
-   "score": 43,
+   "score": 42,
    "computed": "yellow",
    "trend": "down",
    "why": [

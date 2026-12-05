@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-05T14:36:48.746776+00:00",
+ "updated": "2026-12-05T19:03:01.811256+00:00",
  "items": [
+  {
+   "id": "n03ca61628",
+   "title": "New administrator of Galeão (Rio's international airport), Aena receives award for contribution to the tourism of Rio",
+   "summary": "",
+   "original": "Nova administradora do Galeão, Aena recebe prêmio por contribuição ao turismo do Rio",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcTlxbkYzbGhMeFBINjNqZzZBWFkwQ3FMdkRQaDRoakFYRmxWdTFxNVhfeEtzNDRiSEFZVGJicGZoeTl0aVdJYUxEYTItbnNZYTdpYXpLaDlBRmpQQzlVbE4yTEpHb1BSeGY3Y0I4Z28xLXBZVmhTNFZUNm1NZVlVVGFlQlNRRXJyWUhVNFJsaEVLMWZ5cmxDMW1TYURTa3BNVlAyLTlLVXBaQXh3S19fYzlYODkwMVRLSmNDXzIwcGdOcXpHbktDUUlYTXNLVDZvX3RwRjJrRm84U0l3ZUFLdHpQRQ?oc=5",
+   "when": "2026-12-05T18:00:22+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n918a473ef",
+   "title": "Rio edge can be hit by rough sea with waves up to three meters",
+   "summary": "",
+   "original": "Orla do Rio pode ser atingida por ressaca com ondas de até três metros",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNam5pMnc1N1pDOEFKdlUyMElxV2NXeWlWb0FRcDV1MWIxZllWY2N1T2swNi1odG1BdVkzeUFpMlpkVFFfTk1xLUgzWE5KdnFJNGktQUFrQ1RmZFAwbjZVejN4VXVmdy1iS200NTB5UFJmUHJzbDNSbGNLVjVnV3RRVEhSZE1WREF1eXR6ekRlSHh6bzFkRmR1REV1bVdfMWIwSEljVGhzUVNVUVlWRG85VS1tZ0tDa3hYanZsVVRVb3VaY2h3SGRoc1FTU2dzWVAz?oc=5",
+   "when": "2026-12-05T17:58:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "n161c876a0",
+   "title": "Foreigner denounces being the victim of 'Good night, Cinderella' during meeting in Rio",
+   "summary": "",
+   "original": "Estrangeiro denuncia ter sido vítima de 'Boa noite, Cinderela' durante encontro no Rio",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNkxIWDJmOFZNMDZ4SUVkUS05OXNYblhLWE9qRFlnN2lGTUFmTTlGc2tPM2hUU1NHQ2F4VEtnUS15N3dCTl9BVEloU0k1SXRVd1lpSjl1MG1tY0RFdklabXdSbnROQkEzemttZFA4N0lpbS1oMUp1TlZLUHZyZk83LVRNRmI3WHFHUUI0RlNKaC04SDkzbTEtVDFGYmRWMXJYclFvSGdMTzJLMl9sek8xaWtfLWwxNm1GRU01VG50M0hyZWVaM1dMeWtPSnlGUU1lNFdoQW1xc3NHQmt2SEp4cWJn?oc=5",
+   "when": "2026-12-05T17:36:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "ned2576bc2",
+   "title": "Navy issues hectic sea alert for the edge of Rio",
+   "summary": "",
+   "original": "Marinha emite alerta de ressaca para a orla do Rio",
+   "source": "Rádio 93 FM",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejczMnBNMEZmc2NRcnd1NVN3WFp6c0ZXcFNVQVY4WGFaY0o2aUxPd20zRkQ1M25jaG5VYWRId3ZOdUtzWGpRUm9BYXNTWEZYYmhuNzFtd05SY1cxWkpGcDNsbjVRdHIwMDcwM2dMZ2RMVVY4czdVV1VFd2tlTXZXZ2RPVDRoNnBGQzUzN1NJRnVTZw?oc=5",
+   "when": "2026-12-05T17:09:13+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n9ee6494a6",
+   "title": "Weather forecast in Rio de Janeiro: cloudy with 58% rain and maximum of 25°C",
+   "summary": "",
+   "original": "Previsão do tempo em Rio de Janeiro: nublado com 58% de chuva e máxima de 25°C",
+   "source": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEM5TldsaEFkdnc0Z2UyV3dhMTEzaUdjalVrSEI5ckJ2QU94UFVuX1ZYekRkZ043UHVPVzBkTW1nSWhva1VSQVo4QTlBYWQ1U1oyR29RRXVOLUh6cHRDV0xvS1F6TllRMWFhSWw0aWlURzZHbURMazB5Unc3cDdSa0xQZ19jMTlzblUxVHFtSTZmS3FtM25yNzFOU1RRQVVqUERNOFJFVXg1OFQybEljUA?oc=5",
+   "when": "2026-12-05T16:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 5
+  },
+  {
+   "id": "n1c3611e81",
+   "title": "U.S. Tourist Suspects “Good Night, Cinderella” coup in Rio",
+   "summary": "",
+   "original": "Turista dos EUA suspeita de golpe do “Boa noite, Cinderela” em encontro no Rio",
+   "source": "Brasil 247",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDc3Q04tNEZwNGhvYkdDeV90U19TNXdCYXczY0hIeHp0ajYwZlk4OUVUV1dDajdhNjJNQS1yLUY0TGNkbXVua2ZpS0c5NFdESlk5TjRraHk2SV92cmllQmVlNlN2T3E1SjdtZ1o5b1JOV3prVF9iaV9mbXpRSldpTFlrTjh5Tkd3UklKcVJpS2t5SGJCa0FNY0VFcElvNks2M1NJQk83NUJCSW1x?oc=5",
+   "when": "2026-12-05T15:10:36+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "nb3c9c240f",
+   "title": "Police investigate complaint of 'Good night, Cinderella' given to foreign tourist in Rio",
+   "summary": "",
+   "original": "Polícia investiga denúncia de 'Boa noite, Cinderela' dado a turista estrangeiro no Rio",
+   "source": "Extra online",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUJiNmcyb0EyTllzdXR1RHNwZG8tdmlGZDhudVdwVmZXbDdtWE96Q2lFOWtlSGx1a1J5MVd5eVQwQjkyNVE0XzVTOXpCUXk4dzIxR2lVZklQWDBQWEpzMkNuZ0xMU1ZXUFJHaHhaekd6ZXM5Z08wMWk5TnRreFpQaXRoZDBOblNjRmZoQmgxU2ptZ0lhTmRvZnFSNVpxMFYxbDBLc3hTUE9MaGxid0NDX055Z1VXSmRKWXZWN3dsUEEyNlBSNEFGU1JnOFZkN2FjcUtiMWowa0stdHdxY1hnclZnTVc?oc=5",
+   "when": "2026-12-05T14:49:56+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "n491da8d94",
    "title": "American Tourist is doped and stolen after meeting in Gloria, Rio",
@@ -16,7 +123,7 @@
     "flamengo-catete"
    ],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "nc50a99cb0",
@@ -113,21 +220,6 @@
    "also": 0
   },
   {
-   "id": "n25f7a60df",
-   "title": "Good evening, Cinderella: police coup against tourist in Rio",
-   "summary": "",
-   "original": "Boa Noite, Cinderela: polícia apura golpe contra turista no Rio",
-   "source": "Agenda do Poder",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OTk0taFQ1eDZaSlZBaEdITmNlSjNPekV6c0xOQjQxd2VsRDY1Q0pKd3lIenFHMzVyQ1hoLU1qVVZBS1ZRWFJlMTJwSHE3YzJ2VXFmb3J0am01SGNzb2cyQ3czTXRtOXh1ZkpmSkNUUmdvQQ?oc=5",
-   "when": "2026-12-05T10:09:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n899f55fc9",
    "title": "What to do in Rio: Armandinho in Lapa, sambas and show free",
    "summary": "",
@@ -143,21 +235,6 @@
    ],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n0f4f1a106",
-   "title": "Weather forecast in Rio de Janeiro: cloudy with 76% rain and max 25°C",
-   "summary": "",
-   "original": "Previsão do tempo em Rio de Janeiro: nublado com 76% de chuva e máx de 25°C",
-   "source": "www.bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVFCclhDQkROSXVxR2gzalVSVzVFUEI4RTdwUFJRbUtrbHZrbGZzZW9JZlFRaGdzbzI3cVFYUk9Vc0lGY2JPTWNJTEV1Z3dqLUxmX28zYmhRaWJXOFJUWVhWX2k4QmlHX3RyZ0lHQjhBc20yRnhZT3dEcU9hbGp5dTkyRm52MFNybUd4M2dLbXMyR2I4anN6dkY5bFB2UUhEWEdiVmpnclN4Mk5PWTYteEwtUHlEandt?oc=5",
-   "when": "2026-12-05T04:13:29+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 5
   },
   {
    "id": "n0ad81040e",
@@ -285,7 +362,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "n56663dd84",
@@ -354,53 +431,6 @@
    "also": 0
   },
   {
-   "id": "n909ad85d2",
-   "title": "Climate for tomorrow in Rio de Janeiro: heavy and cold rain keeps the city on alert on Saturday",
-   "summary": "",
-   "original": "Clima para amanhã no Rio de Janeiro: chuva forte e frio mantêm a cidade em alerta no sábado",
-   "source": "Portal do Holanda",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZGxZSDdMcWNEbHpmVmtJZW1uUFpGTGxQUEdDYmZCOFRpcHVmLUJ1c195VUtkQWFYRGdTZ0dqUmVFaGU2M1FCTjZBYmNFUnE3SHNNTXpsV3ViRjJHQWdSbkxMVFlvY0JNODE1QVpuUTBnTXotLUt5NmcwbS1ZMHRGZV9mSkNDbl9tNktGWnVJX09sVmNfVVkwVVdSdlZ5R043b3Q5NEFnemM1Z051ZXFVQUYxdkpib1hyMlJpWEJWTGp6R0JsdnpTYzFIQ0pDZmIxM24xdlpfMzhGV2J6Z1E?oc=5",
-   "when": "2026-12-04T18:10:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nf4278aeca",
-   "title": "Tourism moves R $ 7.7 billion in Rio and generates about 48 thousand jobs",
-   "summary": "",
-   "original": "Turismo movimenta R$ 7,7 bilhões no Rio e gera cerca de 48 mil empregos",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGllX3FvWlJvMjBscWVoOWs2aWM5dmVHY2ducUNMczRKb01TYlh2UTdVYnNQZUpNSVRELUV1NHhjblloSlNfcEVYMFBOV0xNenRMeU5URldjRG5GeUFsN1VFc0hNQ0I0SlQ5M1Ntdjd2WkVwMHRkUFNtajJUTFZ4Y01SM2RRM2t5M2lDZEpVWFE1NW1RalJuZ3JUVUkwaXlvZVRMcG5YX3dVMGtNVUgzYWVGSFFwQ3pNeWhR?oc=5",
-   "when": "2026-12-04T17:55:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n8ba0e8ebf",
-   "title": "New Museum of the Maracanã will have immersive experiences; check out news",
-   "summary": "",
-   "original": "Novo Museu do Maracanã terá experiências imersivas; confira novidades",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnRkSkV1cEs5eTFGX3JoNm9QX3ZubXRyQTBjNk51NDBMTXN3S2NyX05MMWxHX1ZWSnBBX2lIVzhhR241NGl5WE1HNXJUY0xHcE14VTVoS0lxUHJETUxXTl9ZODVrSHRVX1VLaVdMV2pBMUU5MjVRbHFNZHBtN280UXZsUXU4VkNrNFZJeUhaaUhkUlpReDRDZG5zU0I5c1ZFNHRZNGFFUkZHbExPWUlaaF8yZzhkQnY5ZFczc0l6ak5mUdIBwgFBVV95cUxPdnRkSkV1cEs5eTFGX3JoNm9QX3ZubXRyQTBjNk51NDBMTXN3S2NyX05MMWxHX1ZWSnBBX2lIVzhhR241NGl5WE1HNXJUY0xHcE14VTVoS0lxUHJETUxXTl9ZODVrSHRVX1VLaVdMV2pBMUU5MjVRbHFNZHBtN280UXZsUXU4VkNrNFZJeUhaaUhkUlpReDRDZG5zU0I5c1ZFNHRZNGFFUkZHbExPWUlaaF8yZzhkQnY5ZFczc0l6ak5mUQ?oc=5",
-   "when": "2026-12-04T17:50:49+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "maracana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n4a73bb8fd",
    "title": "New Year's party in Copacabana 2027: check out the shows, the stages and the time of the fires",
    "summary": "",
@@ -413,23 +443,6 @@
    "crime": false,
    "areas": [
     "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nbcccfc9d0",
-   "title": "Exhibition \"Wound and Conspiracy\" gathers more than 40 artists in Solar, in Centro of Rio, from 5/12",
-   "summary": "",
-   "original": "Exposição \"Feitiço e Conspiração\" reúne mais de 40 artistas no Solar, no Centro do Rio, a partir de 5/12",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXoxUkx4cmtpd0dXeU9aUUZTYldCdGhJVXJ5OXo5aWJFZm1PN3BXbWFlTFE5YzE4Sm5jdDl1dEItZ1N3dHNzMllOVUp4X0ZGck82MVk3VVZrYTJhamVOMFR5Z0ZnaHF0X0sxUE5XSzJaTEl5T1FfVVhvTG1PbkZDdnYxNDN5TXVsbGh0eXlmZE5fcktydG9vZGw3WXBucDFrQ1E?oc=5",
-   "when": "2026-12-04T17:34:06+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
    ],
    "translated": true,
    "also": 0
@@ -452,6 +465,23 @@
    "also": 0
   },
   {
+   "id": "nead9f095a",
+   "title": "Maracanã will win a new museum before the Women's World Cup in 2027",
+   "summary": "",
+   "original": "Maracanã ganhará novo museu antes da Copa do Mundo Feminina de 2027",
+   "source": "CBN",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFVtOFlpLU5CSWFBTTBMN3FPZ0Nza0ZQOGJucDdmSXMtOTZwZDdkQ3V1em9fOVREWm0xTzRmbUZ2MWVZdHdYTFYzVlY2QVoweFRWZkdLNWNLc1MySG8tdTZRNlFiZVpfTm14SVNNSUdENHd3eFkwZnNNdTBBTXJlTE13ZEpDYlRBYmVYWERBdllLTU91NmdvTXp5TFhqZW5OTC0xLVRyVzBVT3RjTDg2c1FrcXM1aE1mR0JUcmVPTDlOdzjSAdIBQVVfeXFMUEZVZFFwbVIza0xLVnB1alFvY1ZBSUlXMGN5NGtrSGZiM3ZUN1B3UWlRajZMeWczUHNYdVhBSW9yV05YOG03M045ZkdxaEJ4aXQwV3FnTG5yLTlYdzNIV003LXcxMEZNVjg2a3pkWHdabWVtc3JfRzlfMTFPbV8xRmxsMEUxbzljNjZKSTMxcXFnOFppRzhqQ1ZOYXI3eWJ4YjMzT1F4Y1M2RTRJOFdnb0JqWWdRd2Vrcnd1NGtqOUxrUWxPdkZVMVF1TjZZTWUxR1Rn?oc=5",
+   "when": "2026-12-04T16:50:55+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "maracana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "n2d7696913",
    "title": "Woman is arrested suspected of doping and stealing tourists in Rio",
    "summary": "",
@@ -464,7 +494,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 12
+   "also": 9
   },
   {
    "id": "ne12557ba2",
@@ -494,7 +524,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 3
+   "also": 0
   },
   {
    "id": "nd1a636ce9",
@@ -512,6 +542,6 @@
    "also": 0
   }
  ],
- "untranslatable": 0,
+ "untranslatable": 1,
  "errors": []
 }
