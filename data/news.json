@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-06T19:02:45.955724+00:00",
+ "updated": "2026-12-06T22:25:44.781866+00:00",
  "items": [
+  {
+   "id": "n02e9ece3e",
+   "title": "Fire hits building apartments and causes black smoke in Copacabana",
+   "summary": "",
+   "original": "Incêndio atinge apartamentos de prédio e provoca fumaça preta em Copacabana",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUxYaWxtcC1ZVVFIUE9qVlZ3c05abC11MHBXc3dQZUpzdTZrZWtsSVV3WVJUUkFjLV9uRDBRMlpsUGE0Q3I0aC1aOXYyazJTMjRQc0V1cmlPRHlpWVo5N3BGbGRIVFNGNE1XOUU1QjVfWDJVc3FUYlFLWmNydFNFWWcyM0w1czBvcFpNcHpoTjNTYWdkWFF4cWNsdk56RUdfeHVudjZFZjd5U19MV1pHMk5LQ2NkSWRhZHQ5RXU2T2ZXRU9jMWR5SVF3?oc=5",
+   "when": "2026-12-06T20:50:12+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n307f46192",
+   "title": "Rio Metro Pass could cost R $ 4.88, points audit of the TCE-RJ",
+   "summary": "",
+   "original": "Passagem do metrô do Rio poderia custar R$ 4,88, aponta auditoria do TCE-RJ",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2F5NTFnNDRvZ29fUmszU1ZOUDBUZ2stMUxHcTB3VnZraFdFdW52ZkhZVFB5X0FfWjYzQlV1bHpDcGFraE5wbmU0Qk5fWjF3akxFUDkyWWdyMDFnd3FPWkYtdVU5TFJpNWxwd3pwWDJaV3l3U2hiUk5EVzZFOFFMNTFOM1dQM29IVVVhWW1LZEllVHlIRUxUa2JTTWF3YzJhY25TbjRIZ28zS2hCYzlvTmpEejZXSldtUlJWaDNERzI2OFNkdDBJbldFM3YzMnpVdU81cVN3?oc=5",
+   "when": "2026-12-06T19:24:58+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nffdb37100",
+   "title": "Weather in Rio de Janeiro: dense drizzle and 96% rain today",
+   "summary": "",
+   "original": "Previsão do tempo em Rio de Janeiro: chuvisco denso e 96% de chuva hoje",
+   "source": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTlmYlRwOFdqUDR2U3oxajkyVmczOHh1LWJFWEFCWk1GR2xwM2FjQUljMGJsSTVNREZxbGt0eE81Y2NqeG5ib0VUZlN0bUQzSjBGVUxRNGxGUVp4OVFjUkgtWC11Zl9tV1RKR0VhTVA2V2lVeDVFX1kxNEhpWkh4TFNrMktJZEtMYkVOdGI0cjBVdTJkS2lUT2s1azhXeTBfZDRjaEI2YmowX3FrN3VLZw?oc=5",
+   "when": "2026-12-06T19:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 6
+  },
   {
    "id": "n224cb1d96",
    "title": "Classical Festival of Brazil brings together Fábio Jr., Clothes Nova and Paulo Ricardo in Rio",
@@ -10,6 +57,38 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGJGclc4MU5FYTk3QUNtVDl1anBmZkNoWGxmSWdUZHJxSGRTdm5ZUjU1MnVBaEM1NGZVOVFBU3FxeEFHZzNIZzNSRWVWNjNWOS1Wa0pHZnNGMDFpalJBcFBydE5jbnVzSzRWbFFNS3lWWUUxU2pPZC1xaG9wVXJyLXRKUmhYTG9hQWN6SmJTWk4xR0RGdEZWZWx1dHVUeS1BeWQtTWo0VUNKZ2E5V1ZJVUxQYkJnd3c?oc=5",
    "when": "2026-12-06T18:53:00+00:00",
    "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n7f873104b",
+   "title": "PT Headquarters in Lapa is invaded and 43 inch TV is stolen in São Paulo",
+   "summary": "",
+   "original": "Sede do PT na Lapa é invadida e TV de 43 polegadas é furtada em São Paulo",
+   "source": "bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd21LVUUzZXlxR3JzdGFlRlBCNTg1bDZOY0hLOE1MSUEtTWhUNE9RTTNTeDF5MnJ3YmxZbFF2YlVRMkNuNVVLNHVlX19pOEp0TEJtVU5kaThBdjlwTVhRTkNJdzkxUG5RVzFYVi1zOTBycEhGcERwbXVMbFVtcEhyOVNxSGpKQ1BVUU04QTgxWWJBN0duaHBidnVlOVBCLVhraENRNHE4TTBFcmVsbEFWYUtWcw?oc=5",
+   "when": "2026-12-06T18:30:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n68bf0ff51",
+   "title": "Ibis hotels in Rio de Janeiro: find daily from R$ 216",
+   "summary": "",
+   "original": "Hotéis ibis no Rio de Janeiro: encontre diárias a partir de R$ 216",
+   "source": "Pontos pra Voar",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmMwQWU5WnJSampybVpmT2lWb2NtMGFyS1dEOE5JcmVObzJ6ajdFYklsbGdKTDEwTWFOeDdSZmI2bS1SNVh1dGxiam95dEtRbzRQdDJMNjdWYWlqM00yblFwTnBjTnZfYnRsaDNrQ0J0UERBa0NpQXZvRm9UVlE2WTBVRzBCR2s?oc=5",
+   "when": "2026-12-06T18:06:07+00:00",
+   "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -39,7 +118,7 @@
    "summary": "",
    "original": "Rio tem previsão de chuva para os próximos dias",
    "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFBabFhpdFoxZmMweWRIS3RtZUpSZEhqX3MzS3VZV2c0aGsydWI5WTBIMkd5WmU5T1YwMGdIUDNVSUxEOWRrRlVCMXpxOGZ6dmFNMG4xdm1iX29KdzYwZG5Zc3E0eC0yeDZrOFRNZDlJaXZFOTd5QkV5X3NBUVYyYUhqNE41OWxRN09kbWdLOUFIMUF4Z3JEVk1WSlN0TkU2SHltQmpKQ2lRQdIBrwFBVV95cUxOYlNpS25XVVVDdkdsdVRlRzdFeXZscExhVnIyUy1NdHJaYmM1UnFZaUJzejFiSUJDWHJzemM2eV9hQW5pYUoyMS1NVHBRam1DdzlCNGlfM2tfRXJwemdEdV9QdG84RkJoVEtfOC1vbUxQdExNSGNQbFR3Y0FpSzdWYjZZU2dFNHA1bW5sR0syS0FTekk2SXFLbzY0NzFibHNLVUxMcXoydHZuOU9Wd19R?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlNpS25XVVVDdkdsdVRlRzdFeXZscExhVnIyUy1NdHJaYmM1UnFZaUJzejFiSUJDWHJzemM2eV9hQW5pYUoyMS1NVHBRam1DdzlCNGlfM2tfRXJwemdEdV9QdG84RkJoVEtfOC1vbUxQdExNSGNQbFR3Y0FpSzdWYjZZU2dFNHA1bW5sR0syS0FTekk2SXFLbzY0NzFibHNLVUxMcXoydHZuOU9Wd19R0gGvAUFVX3lxTE5iU2lLbldVVUN2R2x1VGVHN0V5dmxwTGFWcjJTLU10clpiYzVScVlpQnN6MWJJQkNYcnN6YzZ5X2FBbmlhSjIxLU1UcFFqbUN3OUI0aV8za19FcnB6Z0R1X1B0bzhGQmhUS184LW9tTFB0TE1IY1BsVHdjQWlLN1ZiNllTZ0U0cDVtbmxHSzJLQVN6STZJcUtvNjQ3MWJsc0tVTExxejJ0dm45T1Z3X1E?oc=5",
    "when": "2026-12-06T17:44:56+00:00",
    "tone": "caution",
    "grave": false,
@@ -98,13 +177,13 @@
    "also": 0
   },
   {
-   "id": "n68bf0ff51",
-   "title": "Ibis hotels in Rio de Janeiro: find daily from R$ 216",
+   "id": "n4aa241ba5",
+   "title": "What is the nearest subway station to Rio Bus Station? See how to get there easy",
    "summary": "",
-   "original": "Hotéis ibis no Rio de Janeiro: encontre diárias a partir de R$ 216",
-   "source": "Pontos pra Voar",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmMwQWU5WnJSampybVpmT2lWb2NtMGFyS1dEOE5JcmVObzJ6ajdFYklsbGdKTDEwTWFOeDdSZmI2bS1SNVh1dGxiam95dEtRbzRQdDJMNjdWYWlqM00yblFwTnBjTnZfYnRsaDNrQ0J0UERBa0NpQXZvRm9UVlE2WTBVRzBCR2s?oc=5",
-   "when": "2026-12-06T15:01:37+00:00",
+   "original": "Qual é a estação de metrô mais próximo da Rodoviária do Rio? Veja como chegar fácil",
+   "source": "Mobilidade Rio",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbzYxdFZjWmFqQUoxanVUU0dNUWZPVVhOa3lpTEZjcW9oekt6bjY0VjQxbVVuN0hYQmVNbjFJYVNkV2UyaGw0ZlNjbUVHUUQteGJpY0pQTjdLcTQwOVB6N3JPN0dPZEJnaW9Oa2paeE54NWRmX05Wb1VJTEdLVmlBYTUzVjRTTm8?oc=5",
+   "when": "2026-12-06T14:59:25+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -113,28 +192,13 @@
    "also": 0
   },
   {
-   "id": "n499582b9a",
-   "title": "Weather in Rio de Janeiro: light drizzle and 96% rain today",
+   "id": "n9eec52de8",
+   "title": "Heavy rain causes falls of trees in Rio and generates hydrological risk in several regions of the state; forecast points more rains this Sunday.",
    "summary": "",
-   "original": "Previsão do tempo em Rio de Janeiro: chuvisco leve e 96% de chuva hoje",
-   "source": "www.bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGt4VWFDdFRBQXBUTm9DNEJaZGdSUm9lSzZFZ3ozdWtBVWUteW5KQ294QlhpTTZ2bTNTb2NWVTdXb3JOemF1eS1NNFNxNFAyZ2hOcVpCTHhZaDdiTS04MVRLcVdralBKbU05Y3o5SDZpQ2pmTzBqeDV4WF9uMlUtM3lLNG14WElmNHk5eFJDMXZaSEtfNTlHRWdaOEM3Qkw0b2xlQTJtV2pickZnQkRZ?oc=5",
-   "when": "2026-12-06T15:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 5
-  },
-  {
-   "id": "n0e02798e7",
-   "title": "Sunday will be rain in Rio, with risk of storms in regions of the state",
-   "summary": "",
-   "original": "Domingo será de chuva no Rio, com risco de temporais em regiões do estado",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZDhYcDl5aTRjRDdxVGxwVllHcXV4eU9MeFBjS2lmYmFwVk9ZSGdjY2txVklHMW5Dc2FreXFta3k3ZVZVSWFGS1ZpbDBqLVZseHo3RFhQN2tldnVTS1AyMm55ZUJRbTNzWTFzVVhyRTMtYWFQZFFDMDJ1SWV6Z1J0NkphRnN0ZEItbzdYY3hLdTVPWmF0c0N6VEc1SUV1WUUwU1BjNU9lTDFRV1ZDNVRCX3NEQzNVQkt3UHFDdWE5NVR3eGdiX0E?oc=5",
-   "when": "2026-12-06T14:48:23+00:00",
+   "original": "Chuva forte causa quedas de árvores no Rio e gera risco hidrológico em diversas regiões do estado; previsão aponta mais chuvas neste domingo.",
+   "source": "Repórter Maceió",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSS1ZREROSnZrY3dTY0puMmREUlBxUVQtcWJ3VFRHTGt0OThFV0paS1hzZmVZbmRjQkY1THY1OE1zTjRCZVdKekhUYzR1Ni1pUGpjYXlDUlc1dlk1cjZjRzMzV1dmTWlweS0yTGZIeU82amZHX19mM1FwSURGOG5xTmt6emtBZ2xZdjU5dWFnU0o2U3dxMkhFQW1JTjA1S0h0S3R0eDRuaVM5QWF4aWVuaEpKZDZ1RU9jLVlBZzA3RjNweWg3b2ZKX1Y3TDV5RFdzOWNBeUN2Ymd5M2Q1b0tlX1VvOG1fNUcxNTBaYmRvamxVM292MXVKR3g1NjJSME0?oc=5",
+   "when": "2026-12-06T14:43:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -150,21 +214,6 @@
    "source": "Povo na Rua",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54SVFDdWxqa1F2X29QWEd6M052Q0hyY0xKUFJhVXNlaW9lV0doMzNIdnBST0w4cnBoWFFHX3pCUUU0M19hSEhNWkg2dTdMU0pGM194Tw?oc=5",
    "when": "2026-12-06T13:04:28+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n7c05e6ea6",
-   "title": "Rain in Rio: falls of trees and risk of flooding",
-   "summary": "",
-   "original": "Chuva no Rio: quedas de árvores e risco de alagamento",
-   "source": "Correio do Povo Penedo",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWVsdzlnXzBjeWVpMWlFdHdVSDVsenNDTjRtQmNTaDBWcUd5Y2ZSam42NnhkNXpsOWJWQjQ3MzhtMW4zMkpydDZlTnc0OUV5UDR4TGVSdzhsRFhCc0M1RmFLT3QtM1hyTnQ5amdzZ0ZpVTYtdnlhM2FqM0FYdFlmZUh6N0ZZZHBrdF9zeTZVOU9xTHMtS283ekJMcXlVZzZIMDRvRFpn?oc=5",
-   "when": "2026-12-06T12:50:10+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -237,66 +286,19 @@
    "also": 0
   },
   {
-   "id": "nf9afbff60",
-   "title": "Under the asphalt, old pavement reappears during works around the Selarón Staircase, in Lapa",
+   "id": "n26c6cfdf0",
+   "title": "Desert beaches, lakes and historical centers: the little explored beauties of the interior of Rio",
    "summary": "",
-   "original": "Debaixo do asfalto, calçamento antigo reaparece durante obras no entorno da Escadaria Selarón, na Lapa",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYnFwNjM0T2tUQS0tSnVhWnRCR2RXb0l0ZlhJMEVDTl9LUjVGYWdHM1dZejRBVEdQTEdmT3lWUWZ0M1ZUS01BODd5TVNqMjZXVUVLNWhLTWJpWDRBeTFrdHBlTVdtRjRlbEd3ZHZlZ0UyeUpTTkR3eXZ6aHRDRnNOa01GMlNBUGJoeExTWnQzRnRGWDQ3Q1I5SEZhemV1MTl5VFpZNjNrTlFBdHgtV2pMSEhuWFNpT284RkFmcF96a2E4LUpETWRqMGRCNVlsaEpBdGVHbDUwMGpUYktReWFQUEhUTzVpMHlLdF9iTGdwWlUxQTc4bjA40gGGAkFVX3lxTE05NzI1aDlFaE9HNTdvUWVMWVRaZ0FXRWdLWTRqWkdTdWhmUFQxZmZvVzFfbGhvOGtXZTRmUlFrNUw0NzdfSGJCRDVDbGxEazcwNXlFTFppNlFtNzU2c1o1UkdTMzBBbnhtdHg1WlNIZWx3MUFEV3BuSTFTMzE5VmxPNVlOYkpWRlQwOEFlSXhieTRPT1RfdHcydm5pM3NXbTUxMVV0cFZ6dTg1STdjb28tZ3BxZndpd2lnNjVKeGs2MllwX0F1MGJRSElGWWE3ZEREMjloTkFnT0xiTWxGTkNOY1ZCVTk3dXR4c1MzalpkcDZ0Sjd0X0NRWGhZVHVZUnVLRzQzVkE?oc=5",
-   "when": "2026-12-06T09:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nd522ff0d7",
-   "title": "The beach of Rio de Janeiro with stairs in the hill and water between the green and the blue that was in 44th place among the best in the world in 2026",
-   "summary": "",
-   "original": "A praia do Rio de Janeiro com escadaria no morro e água entre o verde e o azul que ficou em 44º lugar entre as melhores do mundo em 2026",
-   "source": "O Antagonista",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNenlIb3BmYXRVWkQ0TldoVkZTRnBvQzdob0hjWmZXaG5mdWJFOVlWa1lqeEhUOUJTWERZUXRnODJzVjgtVzNPTTdUVTBfUEtrTXdLVTVpdmZwRS1qTS12MGxRTUVGOTNfcUFuOFdQUnpVMnA4RDB5c0pWQzNyMmtLcW5IdnhtZ1NCOFJhUWxaUzFEeFRWYTE0ZXJNRWdSMWs5VjZJMWxRNTMzbGViNS1YamZVa1pQU3d6Q3FpalQxRW81YzVoRHY2aVpnendWd1phd1ZLa2Z0N05meUNUZGlySlhTN0Y0S1hJQXF4dlA2TGNhTHZ3VUxmR2pVYTZJOEh5bDRaZFhvUFFIcjN3bTZ6eTJ1M2RvUQ?oc=5",
-   "when": "2026-12-06T07:43:00+00:00",
+   "original": "Praias desertas, lagos e centros históricos: as belezas pouco exploradas do interior do Rio",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcUg2YU1TNExUZ25GdDQ4SFV6Z3NYdEdIREs5TE5Ubk9yb213UkhVemU1VUhpdkM5cDVGNHk1RkVQLXY2NklXMWttU1pDMWI5TEFxRTRqdHk2OFFmd0l3XzlMMkllUlpWdlNDRTFDbVZsQVBvT0lvQUdWZHBQSDQtR09pVFoyenFmOVU4dUZwcFBqcXc3eW1FYnRyUlNWaEstdmdvU0U2Z1MxR1VDTUFaeUt5dFozd0xFX3lNaW1icklMa2hyS0lhVnR5YksyLVZncUZsbmd3UUk5cE9BS2NqZU5KOHlnaVJ6aHc?oc=5",
+   "when": "2026-12-06T10:30:02+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n575464289",
-   "title": "Mayor of Rio de Janeiro reveals clue about Lady Gaga's possible free show",
-   "summary": "",
-   "original": "Prefeito do Rio de Janeiro revela pista sobre possível show gratuito de Lady Gaga",
-   "source": "Jornal O Sul",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQUxfVXU4TVphOW9iTGltZUR5cmRQXzNXbk53RktpRGpkLUk3Snk5MzNmelNxLVY3emlGenA0ZDZhZ0xCR3pJMXF5THRjLVhQUV92X1RkMHJxM3BuZ3RYek1MOXZaZDhwaXlHeTlKRmx4TXpYbWx2UkNpT3FQWF94dlpGOHlHd3JIelVHV2J4YTVMazRVNFZOUndYNUVVVmhtRFhyNEJILVZTMnBXMVlKb0dxTTliT3NKNXZn0gGvAUFVX3lxTE54aGhrVFBzSFJRN3pSMjJuODFzY004WmxnUEVPSzJvVUlZZnlTOHk3Vk9ERHNZN2dWbTZVYW01V2xfcGVUeHd2MXl4dkJiWGRlTGo0WDBOa2hfQV9LUE5DWU1EUERQd3ZERG44T3phaDVtdzc0Z1FicXVJaTdqdUV1RVgyajJKRm9xT0l3eXVLSVpUOG9qeEUyWUJoTTVsR1g5cHBDNkJvSU1hbDJaRXM?oc=5",
-   "when": "2026-12-06T04:19:38+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n1d994ea4d",
-   "title": "Exhibition \"Fluentes\" presents history of the Amazon Fund in RJ",
-   "summary": "",
-   "original": "Exposição \"Afluentes\" apresenta história do Fundo Amazônia no RJ",
-   "source": "planetaosasco.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV2tDejFmanFieWE0TXBDLWl2a3FXZExIUUpHaFpKX3FFbUtPdFBMV0xRTXhYT2tLWXFDX3NRZk14di0wdE51Q1FHNWtWZExrSV9WamxnZlVmNzRlUFNxQnp3alNHS09udWJuVmVldm5GNTQzSjBLV3hpNndfLUJzRmtUSXpVV2VGVndhUkJYN0tPSnlveWxFN3NxYnIzMXZDSkV1WHprdw?oc=5",
-   "when": "2026-12-06T03:44:24+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
+   "also": 1
   },
   {
    "id": "ndfbc31e19",
@@ -360,7 +362,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "n59aa01235",
@@ -472,6 +474,40 @@
    "also": 0
   },
   {
+   "id": "n7547fac0f",
+   "title": "New Year's party Rio must generate R $ 4 billion and wins new show day 26 in Copacabana",
+   "summary": "",
+   "original": "Réveillon do Rio deve gerar R$ 4 bilhões e ganha show inédito dia 26 em Copacabana",
+   "source": "Portal do Holanda",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZXhNZjd6UTIxS29FX2hISXpGMkxZR3hiZUtBZG9YRHpfVVpoNndoM0xnOGxDOWMxa0xST25UY0xmTExTaEF2RTNhdlJqUnRGZFhfUUh0LUxUZ1ZzaWx5c3R5aUp6UXZQOWhabkRURWp6NGVQSE5zSTAySzE4WEdLaHdyckpBdXJCVWVEOHpQSDY0WU9sdXdfWWJScE96YWpPbDF3N1pRVVhGZVFlNmhtRm1fSjdRVDlteXUwYWEyQVVCVFpIMjZGbHMtYXREU0RWRVE?oc=5",
+   "when": "2026-12-05T01:40:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n871c11246",
+   "title": "Forró will be celebrated on Saturday in the Catete (RJ)",
+   "summary": "",
+   "original": "Forró será celebrado neste sábado, no Catete (RJ)",
+   "source": "Jornal do Brasil",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDF6NEozeVN4ZURGd2pGMUlWZ1BLZXN0QnV5M2p1akdZMVBiX1N4SVVpYUtQYnFnNnRrdV9LcDlSOENMbUlSdW5IRUUwRENfVnplTUlpay1Keng3TlVnRWJnTEw5UkhNeEYxM05feHd3SHAzRDRnQ3VYTFdtSFJVWld1NGdJalRnVEJ0Vk1uQ3Q4aEQ1V0U3QXpDVUNkdmhscUI4SWhB0gGmAUFVX3lxTE9sMXo0SjN5U3hlREZ3akYxSVZnUEtlc3RCdXkzanVqR1kxUGJfU3hJVWlhS1BicWc2dGt1X0twOVI4Q0xtSVJ1bkhFRTBEQ19WemVNSWlrLUp6eDdOVWdFYmdMTDlSSE14RjEzTl94d3dIcDNENGdDdVhMV21IUlVaV3U0Z0lqVGdUQnRWTW5DdDhoRDVXRTdBekNVQ2R2aGxxQjhJaEE?oc=5",
+   "when": "2026-12-05T01:01:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "flamengo-catete"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "n56663dd84",
    "title": "GCN: Dengue group assault meets City Petrópolis and Ipanema this Saturday",
    "summary": "",
@@ -502,21 +538,6 @@
    "areas": [
     "copacabana"
    ],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n2d7696913",
-   "title": "Woman is arrested suspected of doping and stealing tourists in Rio",
-   "summary": "",
-   "original": "Mulher é presa suspeita de dopar e roubar turistas no Rio",
-   "source": "iG Último Segundo",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVFIYzAxcTI2Q3VDeHZSc0NBRnZLNHRKWXdSUzN3Y215aE5jRm14RVVKRTRuY1JHX28taUJkOUtGLUQyRWdnNVBucGhzekV6aFh3N0EwU090N0RsdTVLY1doRVc1RHhuRzh6LXRVRHZEWTNXX01NMFpLdi1nX3A4SW9WNDRGT2tvOVJUZWNjRmpLVnA4VWI1bXFUcVEzcHltQjB6ZXZuMkRDeDFROWxrYU5iOGNjQdIBuwFBVV95cUxQVmVsdkpwYTBhYTlSUUI5ZVc3c05PRU5ENnZVYmViRUFlOENFWmFGOW85ZWRKdHM4aTZ5akgwWGFPQ29xWGR6bnE2MnEwSVV3YjRQTFlQak1nc0lMZFpWYlByV2VXbDBMSFc0V2pBTk1OejFiLWNFS0hqazZibnBQRlFwYjl3YkhUR21fRzl6YWtQVDhpVUdXRmNTaVR5YXBnSlRselNtNmpvV1g1R0pZLV9LaVozQWllcTVR?oc=5",
-   "when": "2026-12-03T20:10:13+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
    "translated": true,
    "also": 1
   }
