@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:36:59.049164+00:00",
+ "updated": "2026-12-06T19:02:54.011551+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-06T14:36:59.047747+00:00",
@@ -137,6 +137,26 @@
    "previous": "yellow"
   },
   {
+   "id": "ipanema-leblon",
+   "name": "Ipanema & Leblon",
+   "bairros": [
+    "Ipanema",
+    "Leblon"
+   ],
+   "score": 37,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "616 street robberies and 3,245 phone or pocket thefts reported in 12 months",
+    "17% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "3 crime reports in the news in 14 days"
+   ],
+   "robbery": 616,
+   "theft": 3245,
+   "previous": "yellow"
+  },
+  {
    "id": "sao-cristovao",
    "name": "São Cristóvão",
    "bairros": [
@@ -195,26 +215,6 @@
    ],
    "robbery": 1404,
    "theft": 2844,
-   "previous": "yellow"
-  },
-  {
-   "id": "ipanema-leblon",
-   "name": "Ipanema & Leblon",
-   "bairros": [
-    "Ipanema",
-    "Leblon"
-   ],
-   "score": 32,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "616 street robberies and 3,245 phone or pocket thefts reported in 12 months",
-    "17% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
-   ],
-   "robbery": 616,
-   "theft": 3245,
    "previous": "yellow"
   },
   {
@@ -282,7 +282,7 @@
    ],
    "robbery": 303,
    "theft": 993,
-   "previous": "yellow"
+   "previous": "green"
   },
   {
    "id": "santa-teresa",
