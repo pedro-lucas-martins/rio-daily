@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T04:24:12.481444+00:00",
+ "updated": "2026-12-07T17:23:29.242072+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-06T22:25:54.262415+00:00",
+ "shootings_at": "2026-12-07T17:23:29.239968+00:00",
  "areas": [
   {
    "id": "barra",
@@ -36,14 +36,14 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 66,
+   "score": 64,
    "computed": "orange",
    "trend": "flat",
    "why": [
     "3,756 street robberies and 9,294 phone or pocket thefts reported in 12 months",
     "2% fewer (weighted) in the last 3 months than a year earlier",
     "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 3756,
    "theft": 9294,
@@ -58,7 +58,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 61,
+   "score": 60,
    "computed": "red",
    "trend": "flat",
    "why": [
@@ -72,26 +72,6 @@
    "previous": "red"
   },
   {
-   "id": "copacabana",
-   "name": "Copacabana & Leme",
-   "bairros": [
-    "Copacabana",
-    "Leme"
-   ],
-   "score": 52,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
-    "17% more (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "5 crime reports in the news in 14 days"
-   ],
-   "robbery": 553,
-   "theft": 4358,
-   "previous": "orange"
-  },
-  {
    "id": "flamengo-catete",
    "name": "Flamengo, Catete & Glória",
    "bairros": [
@@ -101,18 +81,38 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 49,
-   "computed": "yellow",
+   "score": 53,
+   "computed": "orange",
    "trend": "down",
    "why": [
     "975 street robberies and 2,450 phone or pocket thefts reported in 12 months",
     "23% fewer (weighted) in the last 3 months than a year earlier",
     "3 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 975,
    "theft": 2450,
    "previous": "yellow"
+  },
+  {
+   "id": "copacabana",
+   "name": "Copacabana & Leme",
+   "bairros": [
+    "Copacabana",
+    "Leme"
+   ],
+   "score": 50,
+   "computed": "orange",
+   "trend": "up",
+   "why": [
+    "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
+    "17% more (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "4 crime reports in the news in 14 days"
+   ],
+   "robbery": 553,
+   "theft": 4358,
+   "previous": "orange"
   },
   {
    "id": "recreio",
@@ -143,7 +143,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 37,
+   "score": 36,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -233,7 +233,7 @@
    "why": [
     "119 street robberies and 383 phone or pocket thefts reported in 12 months",
     "13% fewer (weighted) in the last 3 months than a year earlier",
-    "2 shootings recorded in 30 days",
+    "1 shooting recorded in 30 days",
     "1 crime report in the news in 14 days"
    ],
    "robbery": 119,
