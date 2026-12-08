@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T17:23:29.242072+00:00",
+ "updated": "2026-12-08T00:17:51.465570+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-07T17:23:29.239968+00:00",
+ "shootings_at": "2026-12-08T00:17:51.463676+00:00",
  "areas": [
   {
    "id": "barra",
@@ -64,7 +64,7 @@
    "why": [
     "1,358 street robberies and 1,441 phone or pocket thefts reported in 12 months",
     "9% fewer (weighted) in the last 3 months than a year earlier",
-    "17 shootings recorded in 30 days",
+    "18 shootings recorded in 30 days",
     "2 crime reports in the news in 14 days"
    ],
    "robbery": 1358,
@@ -87,12 +87,12 @@
    "why": [
     "975 street robberies and 2,450 phone or pocket thefts reported in 12 months",
     "23% fewer (weighted) in the last 3 months than a year earlier",
-    "3 shootings recorded in 30 days",
+    "2 shootings recorded in 30 days",
     "2 crime reports in the news in 14 days"
    ],
    "robbery": 975,
    "theft": 2450,
-   "previous": "yellow"
+   "previous": "orange"
   },
   {
    "id": "copacabana",
@@ -101,8 +101,8 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 50,
-   "computed": "orange",
+   "score": 49,
+   "computed": "yellow",
    "trend": "up",
    "why": [
     "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
@@ -227,7 +227,7 @@
     "Portuguesa",
     "Tauá"
    ],
-   "score": 29,
+   "score": 28,
    "computed": "yellow",
    "trend": "down",
    "why": [
