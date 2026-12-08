@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:17:51.465570+00:00",
+ "updated": "2026-12-08T05:44:57.438796+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-08T00:17:51.463676+00:00",
@@ -112,7 +112,7 @@
    ],
    "robbery": 553,
    "theft": 4358,
-   "previous": "orange"
+   "previous": "yellow"
   },
   {
    "id": "recreio",
