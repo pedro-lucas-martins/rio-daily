@@ -1131,5 +1131,53 @@
   "direct": false,
   "found": "2026-12-08T00:18:54.276450+00:00",
   "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-05-08",
+  "return": "2027-05-15",
+  "price": 4608,
+  "out": [
+   "KRK",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FCO",
+   "MUC",
+   "KRK"
+  ],
+  "airlines": [
+   "ITA",
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-08T22:12:39.644618+00:00",
+  "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-05-08",
+  "return": "2027-05-22",
+  "price": 4172,
+  "out": [
+   "WAW",
+   "LHR",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "LHR",
+   "WAW"
+  ],
+  "airlines": [
+   "British Airways"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-08T22:13:03.858072+00:00",
+  "drop": false
  }
 ]

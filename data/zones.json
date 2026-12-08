@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:40:35.607795+00:00",
+ "updated": "2026-12-08T22:12:32.608708+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-08T19:40:35.606445+00:00",
@@ -24,7 +24,7 @@
    ],
    "robbery": 1250,
    "theft": 3566,
-   "previous": "orange"
+   "previous": "red"
   },
   {
    "id": "centro-lapa",
@@ -101,7 +101,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 49,
+   "score": 48,
    "computed": "yellow",
    "trend": "up",
    "why": [
