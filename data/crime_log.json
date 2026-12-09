@@ -1,11 +1,4 @@
 {
- "8daf4bcfc8": {
-  "when": "2026-11-25T12:52:35+00:00",
-  "areas": [
-   "santa-teresa"
-  ],
-  "title": "homem invade predio e furta arvore de natal em santa teresa"
- },
  "c06b2c1293": {
   "when": "2026-11-27T09:50:49+00:00",
   "areas": [
@@ -138,5 +131,12 @@
    "botafogo-urca"
   ],
   "title": "homem e encontrado morto sem roupas na praia de botafogo no rio"
+ },
+ "ab4ea5c3bc": {
+  "when": "2026-12-09T14:40:00+00:00",
+  "areas": [
+   "barra"
+  ],
+  "title": "policial e assassinado em tiroteio na barra olimpica apos perseguicao a criminosos investigacao e aberta pela delegacia de homicidios do rio"
  }
 }
