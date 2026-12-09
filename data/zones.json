@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T22:12:32.608708+00:00",
+ "updated": "2026-12-09T05:58:53.456317+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-08T19:40:35.606445+00:00",
+ "shootings_at": "2026-12-09T05:58:53.454927+00:00",
  "areas": [
   {
    "id": "barra",
@@ -19,7 +19,7 @@
    "why": [
     "1,250 street robberies and 3,566 phone or pocket thefts reported in 12 months",
     "48% more (weighted) in the last 3 months than a year earlier",
-    "4 shootings recorded in 30 days",
+    "5 shootings recorded in 30 days",
     "1 crime report in the news in 14 days"
    ],
    "robbery": 1250,
@@ -64,7 +64,7 @@
    "why": [
     "1,358 street robberies and 1,441 phone or pocket thefts reported in 12 months",
     "9% fewer (weighted) in the last 3 months than a year earlier",
-    "18 shootings recorded in 30 days",
+    "19 shootings recorded in 30 days",
     "2 crime reports in the news in 14 days"
    ],
    "robbery": 1358,
@@ -150,7 +150,7 @@
    "why": [
     "809 street robberies and 1,677 phone or pocket thefts reported in 12 months",
     "42% fewer (weighted) in the last 3 months than a year earlier",
-    "3 shootings recorded in 30 days",
+    "2 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 809,
@@ -248,14 +248,14 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 14,
+   "score": 19,
    "computed": "green",
    "trend": "down",
    "why": [
     "534 street robberies and 1,509 phone or pocket thefts reported in 12 months",
     "42% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 534,
    "theft": 1509,
@@ -290,14 +290,14 @@
    "bairros": [
     "Santa Teresa"
    ],
-   "score": 12,
+   "score": 11,
    "computed": "green",
    "trend": "down",
    "why": [
     "334 street robberies and 332 phone or pocket thefts reported in 12 months",
     "19% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 334,
    "theft": 332,

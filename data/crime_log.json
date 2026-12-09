@@ -1,11 +1,4 @@
 {
- "8678942d7a": {
-  "when": "2026-11-25T02:18:45+00:00",
-  "areas": [
-   "santa-teresa"
-  ],
-  "title": "idosa de 81 anos e agredida durante tentativa de assalto em santa teresa"
- },
  "8daf4bcfc8": {
   "when": "2026-11-25T12:52:35+00:00",
   "areas": [
@@ -132,11 +125,18 @@
   ],
   "title": "jornalista e mae de 77 anos sao agredidos durante tentativa de assalto apos festival na marina da gloria"
  },
- "cc1fca581c": {
-  "when": "2026-12-08T18:20:00+00:00",
+ "8337747b17": {
+  "when": "2026-12-08T15:58:00+00:00",
   "areas": [
    "barra"
   ],
-  "title": "contraventor vinicius drumond e morto a tiro na cabeca em shopping da barra da tijuca no rio"
+  "title": "bicheiro vinicius drumond e morto a tiros dentro da vogue square na barra da tijuca"
+ },
+ "94635146bd": {
+  "when": "2026-12-09T01:05:19+00:00",
+  "areas": [
+   "botafogo-urca"
+  ],
+  "title": "homem e encontrado morto sem roupas na praia de botafogo no rio"
  }
 }
