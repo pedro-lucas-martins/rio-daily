@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:39:38.209309+00:00",
+ "updated": "2026-12-10T01:16:35.739760+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-09T22:39:38.207716+00:00",
@@ -89,7 +89,7 @@
    ],
    "robbery": 1404,
    "theft": 2844,
-   "previous": "yellow"
+   "previous": "orange"
   },
   {
    "id": "flamengo-catete",
@@ -248,7 +248,7 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 19,
+   "score": 18,
    "computed": "green",
    "trend": "down",
    "why": [
