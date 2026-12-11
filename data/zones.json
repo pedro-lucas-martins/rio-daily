@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:06:55.996655+00:00",
+ "updated": "2026-12-11T06:43:38.874001+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-11T04:06:55.994705+00:00",
@@ -215,7 +215,7 @@
    ],
    "robbery": 1404,
    "theft": 2844,
-   "previous": "orange"
+   "previous": "yellow"
   },
   {
    "id": "galeao",
