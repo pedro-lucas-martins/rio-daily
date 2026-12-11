@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T11:24:20.150955+00:00",
+ "updated": "2026-12-11T04:06:55.996655+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-10T11:24:20.149499+00:00",
+ "shootings_at": "2026-12-11T04:06:55.994705+00:00",
  "areas": [
   {
    "id": "barra",
@@ -13,7 +13,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 80,
+   "score": 79,
    "computed": "red",
    "trend": "up",
    "why": [
@@ -36,7 +36,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 60,
+   "score": 62,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -58,7 +58,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 60,
+   "score": 59,
    "computed": "red",
    "trend": "flat",
    "why": [
@@ -72,26 +72,6 @@
    "previous": "red"
   },
   {
-   "id": "maracana",
-   "name": "Maracanã & Praça da Bandeira",
-   "bairros": [
-    "Maracanã",
-    "Praça da Bandeira"
-   ],
-   "score": 53,
-   "computed": "orange",
-   "trend": "down",
-   "why": [
-    "1,404 street robberies and 2,844 phone or pocket thefts reported in 12 months",
-    "27% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 1404,
-   "theft": 2844,
-   "previous": "orange"
-  },
-  {
    "id": "flamengo-catete",
    "name": "Flamengo, Catete & Glória",
    "bairros": [
@@ -101,7 +81,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 50,
+   "score": 51,
    "computed": "orange",
    "trend": "down",
    "why": [
@@ -121,7 +101,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 47,
+   "score": 46,
    "computed": "yellow",
    "trend": "up",
    "why": [
@@ -184,7 +164,7 @@
     "Vasco da Gama",
     "Caju"
    ],
-   "score": 34,
+   "score": 36,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -204,7 +184,7 @@
     "Tijuca",
     "Alto da Boa Vista"
    ],
-   "score": 33,
+   "score": 35,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -218,6 +198,26 @@
    "previous": "yellow"
   },
   {
+   "id": "maracana",
+   "name": "Maracanã & Praça da Bandeira",
+   "bairros": [
+    "Maracanã",
+    "Praça da Bandeira"
+   ],
+   "score": 33,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "1,404 street robberies and 2,844 phone or pocket thefts reported in 12 months",
+    "27% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 1404,
+   "theft": 2844,
+   "previous": "orange"
+  },
+  {
    "id": "galeao",
    "name": "Galeão & Ilha do Governador",
    "bairros": [
@@ -227,7 +227,7 @@
     "Portuguesa",
     "Tauá"
    ],
-   "score": 26,
+   "score": 27,
    "computed": "yellow",
    "trend": "down",
    "why": [

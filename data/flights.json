@@ -1278,5 +1278,104 @@
   "direct": false,
   "found": "2026-12-10T01:17:38.555691+00:00",
   "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4527,
+  "out": [
+   "WAW",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "CDG",
+   "WAW"
+  ],
+  "airlines": [
+   "Air France",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-11T04:07:10.447092+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4843,
+  "out": [
+   "KRK",
+   "MUC",
+   "FCO",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "MUC",
+   "KRK"
+  ],
+  "airlines": [
+   "Air Dolomiti",
+   "ITA",
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-11T04:07:28.815685+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-05-11",
+  "return": "2027-06-01",
+  "price": 4429,
+  "out": [
+   "KRK",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FCO",
+   "MUC",
+   "KRK"
+  ],
+  "airlines": [
+   "ITA",
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-11T04:07:43.496342+00:00",
+  "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-06-11",
+  "return": "2027-06-18",
+  "price": 4712,
+  "out": [
+   "WAW",
+   "LHR",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "LHR",
+   "WAW"
+  ],
+  "airlines": [
+   "British Airways"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-11T04:07:55.598654+00:00",
+  "drop": false
  }
 ]
