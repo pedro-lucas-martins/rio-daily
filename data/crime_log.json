@@ -1,25 +1,4 @@
 {
- "c06b2c1293": {
-  "when": "2026-11-27T09:50:49+00:00",
-  "areas": [
-   "recreio"
-  ],
-  "title": "policia prende capitao leo suspeito de homicidios em guerra por territorios entre milicia e trafico em vargem grande"
- },
- "64d9a8d424": {
-  "when": "2026-11-27T11:34:03+00:00",
-  "areas": [
-   "copacabana"
-  ],
-  "title": "pm recupera motocicleta furtada e prende homem no jardim copacabana em campo mourao"
- },
- "b3c9e1567f": {
-  "when": "2026-11-27T16:43:44+00:00",
-  "areas": [
-   "recreio"
-  ],
-  "title": "capitao da pm e preso por chefiar milicia de vargem grande fazer aliancas com cv e tcp e comandar homicidios"
- },
  "565c81b4ac": {
   "when": "2026-11-28T01:30:00+00:00",
   "areas": [
@@ -145,5 +124,19 @@
    "ipanema-leblon"
   ],
   "title": "homem e preso no botafogo apos vender bateria furtada no leblon"
+ },
+ "1cffbd0aa0": {
+  "when": "2026-12-11T14:17:00+00:00",
+  "areas": [
+   "ipanema-leblon"
+  ],
+  "title": "dupla furta moto de professor em frente a escola de santana do ipanema"
+ },
+ "bdc553491f": {
+  "when": "2026-12-11T22:19:10+00:00",
+  "areas": [
+   "centro-lapa"
+  ],
+  "title": "turista do rio e esfaqueado por morador de rua no centro de sao paulo"
  }
 }
