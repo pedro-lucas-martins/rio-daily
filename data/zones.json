@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:42:14.197540+00:00",
+ "updated": "2026-12-12T03:56:22.111252+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
  "shootings_at": "2026-12-12T00:42:14.196162+00:00",
@@ -13,14 +13,14 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 78,
+   "score": 82,
    "computed": "red",
    "trend": "up",
    "why": [
     "1,250 street robberies and 3,566 phone or pocket thefts reported in 12 months",
     "48% more (weighted) in the last 3 months than a year earlier",
     "5 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "3 crime reports in the news in 14 days"
    ],
    "robbery": 1250,
    "theft": 3566,
@@ -67,7 +67,7 @@
    ],
    "robbery": 553,
    "theft": 4358,
-   "previous": "yellow"
+   "previous": "orange"
   },
   {
    "id": "airport-road",
@@ -78,14 +78,14 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 59,
+   "score": 58,
    "computed": "red",
    "trend": "flat",
    "why": [
     "1,358 street robberies and 1,441 phone or pocket thefts reported in 12 months",
     "9% fewer (weighted) in the last 3 months than a year earlier",
     "15 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 1358,
    "theft": 1441,
@@ -112,7 +112,7 @@
    ],
    "robbery": 975,
    "theft": 2450,
-   "previous": "orange"
+   "previous": "yellow"
   },
   {
    "id": "ipanema-leblon",
@@ -248,7 +248,7 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 18,
+   "score": 17,
    "computed": "green",
    "trend": "down",
    "why": [

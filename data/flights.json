@@ -1377,5 +1377,106 @@
   "direct": false,
   "found": "2026-12-11T04:07:55.598654+00:00",
   "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 5221,
+  "out": [
+   "WAW",
+   "FCO",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "WAW"
+  ],
+  "airlines": [
+   "ITA",
+   "LOT",
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-12T03:56:26.350499+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4854,
+  "out": [
+   "KRK",
+   "MUC",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FCO",
+   "MUC",
+   "KRK"
+  ],
+  "airlines": [
+   "ITA",
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-12T03:56:39.640643+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-06-12",
+  "return": "2027-06-19",
+  "price": 4740,
+  "out": [
+   "KRK",
+   "MUC",
+   "FCO",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FCO",
+   "MUC",
+   "KRK"
+  ],
+  "airlines": [
+   "Air Dolomiti",
+   "ITA",
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-12T03:57:15.501975+00:00",
+  "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-06-12",
+  "return": "2027-06-26",
+  "price": 4796,
+  "out": [
+   "WAW",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "WAW"
+  ],
+  "airlines": [
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-12T03:57:31.168400+00:00",
+  "drop": false
  }
 ]
