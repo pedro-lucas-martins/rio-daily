@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T03:56:22.111252+00:00",
+ "updated": "2026-12-12T15:45:50.697649+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-12T00:42:14.196162+00:00",
+ "shootings_at": "2026-12-12T15:45:50.695861+00:00",
  "areas": [
   {
    "id": "barra",
@@ -27,6 +27,26 @@
    "previous": "red"
   },
   {
+   "id": "copacabana",
+   "name": "Copacabana & Leme",
+   "bairros": [
+    "Copacabana",
+    "Leme"
+   ],
+   "score": 68,
+   "computed": "orange",
+   "trend": "up",
+   "why": [
+    "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
+    "17% more (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "4 crime reports in the news in 14 days"
+   ],
+   "robbery": 553,
+   "theft": 4358,
+   "previous": "orange"
+  },
+  {
    "id": "centro-lapa",
    "name": "Centro, Lapa & Port",
    "bairros": [
@@ -36,7 +56,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 65,
+   "score": 64,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -47,26 +67,6 @@
    ],
    "robbery": 3756,
    "theft": 9294,
-   "previous": "orange"
-  },
-  {
-   "id": "copacabana",
-   "name": "Copacabana & Leme",
-   "bairros": [
-    "Copacabana",
-    "Leme"
-   ],
-   "score": 64,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "553 street robberies and 4,358 phone or pocket thefts reported in 12 months",
-    "17% more (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
-   ],
-   "robbery": 553,
-   "theft": 4358,
    "previous": "orange"
   },
   {
@@ -101,7 +101,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 49,
+   "score": 48,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -121,7 +121,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 42,
+   "score": 40,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -271,7 +271,7 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 13,
+   "score": 12,
    "computed": "green",
    "trend": "down",
    "why": [
