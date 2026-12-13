@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-13T02:33:13.443010+00:00",
+ "updated": "2026-12-13T06:59:23.620875+00:00",
  "items": [
+  {
+   "id": "n95b2338f7",
+   "title": "Weather in Rio de Janeiro: cloudy with 80% rain and max 28.7°C",
+   "summary": "",
+   "original": "Previsão do tempo em Rio de Janeiro: nublado com 80% de chuva e máx de 28.7°C",
+   "source": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUtuNm5xZ3NHUEJySEhkUm8tNTNwWTBRVzF5RnVnSmRvWUk2dDZHZkhIcGh6ajlqZnotZDhoYUFkQXpMWV9DR29TX3JCQXh2UEtka3MyTlRLMzk2VjF3ZGtqa2xORmhKTlpnVzN5UjJVcC1kRDVtN0p0YVM5QjlnWEFaazlWdlFFME1FMVdmV1JDUVAxZWlPYmRfR0pMZFRJY01nd1prUmNMZHE0VVJ4UA?oc=5",
+   "when": "2026-12-13T02:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 9
+  },
   {
    "id": "n49ce606ef",
    "title": "Carioca tourist gets stabbed on Augusta Street and suspect ends up in jail",
@@ -17,23 +32,6 @@
    "also": 0
   },
   {
-   "id": "nd9f6b4128",
-   "title": "Rescuer falls from board during event in Copacabana and disappears in the sea View video",
-   "summary": "",
-   "original": "Socorrista cai de prancha durante evento em Copacabana e desaparece no mar Veja vídeo",
-   "source": "Metrópoles",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDNpQkktbWRySlVyam5yUmhpN0hETGFjM3EwNFdaTmU5QklDZW1wOUVKMjVoSEg5Y0JuTFQyMDYzQUkzZ21TbFFGcnRpUjkxVFBGY0VRQnpwTTNnbnN6X0I5bzlBYkxoYXNBa3gtRDNQMGdiWmZrOHBfM0tULTV4THNvZV94SXhaSVI2NWJ5em8xX1pqeC16SzlxMmd6Tm5oaXlUckJMbGxDMHZJ?oc=5",
-   "when": "2026-12-13T00:42:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 3
-  },
-  {
    "id": "n28359f6ae",
    "title": "New Year's Eve party 2027 at Emiliano Rio in Copacabana: Mangueira no rooftop",
    "summary": "",
@@ -48,7 +46,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 1
+   "also": 2
   },
   {
    "id": "nea5a4bc57",
@@ -63,7 +61,22 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 11
+   "also": 12
+  },
+  {
+   "id": "nf77596291",
+   "title": "Arlindinho is seen with new girlfriend on Rio beach five months after ending with Erika Januza",
+   "summary": "",
+   "original": "Arlindinho é visto com nova namorada em praia do Rio cinco meses após término com Erika Januza",
+   "source": "Tô Na Fama!",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbEFxR3cycnVEQ0xMeWtnN3czcDZEX0E0WUJrU1U5UEctaDhYVWJ2ckQyZ0syS3NnZFRKNmxvQ2t3UFdBSk1LSEJPRTFhT0RoTDZSNlpycFRHYTdpaEh2VTBUV2o1RTJMb0wwMHpjUjlMMlpBWURqeU9JRGdOT1ZHaDF6NXBadjlLYmtpc3prTDFuWkF4Z2ZRMUlOejZxS01NNjlXSnRzMXA4LUlBVGV5anY0QkVHTE4ySHduQUlSNA?oc=5",
+   "when": "2026-12-12T20:38:34+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
   },
   {
    "id": "n7602f0d34",
@@ -110,7 +123,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
+   "also": 3
   },
   {
    "id": "n48c207e47",
@@ -177,6 +190,23 @@
    "also": 1
   },
   {
+   "id": "nc1edd52d8",
+   "title": "Socorrista disappears in the sea during competition at Copacabana Beach, in Rio",
+   "summary": "",
+   "original": "Socorrista desaparece no mar durante competição na Praia de Copacabana, no Rio",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEhGekUwcE45bGZTcXlsamZkV3RmcEM4YVhLLTQyX1J5dENEMDVJc2hDNkdBUmdseUdOVk9ydGlMbXItaTdORVFza3JfZkhhRUdPU1FDRkJJRjAwOU5WdUhwZFJJQUU1a25iRzRVczJaQmpWY0dfa3VBckM1VjJRdS1FUXhFYTNuYzVoSjFxNnM5dFViUWhYRmJZREZVMF9GcF9uZ1JJcFZ4OE9PLWYwSGlmUFhaeFdNaTgyLVN5V2d6cmFs?oc=5",
+   "when": "2026-12-12T18:12:19+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
    "id": "n9496f688f",
    "title": "Gordon Parks' biggest exhibition in Latin America arrives at CCBB RJ",
    "summary": "",
@@ -209,16 +239,16 @@
    "also": 0
   },
   {
-   "id": "n428a2f0a7",
-   "title": "German tourist is the victim of a coup of \"Good Night, Cinderella\" and suffers loss of almost R $ 30 thousand in Rio",
+   "id": "nac769b8f3",
+   "title": "MPF sees ‘imminent risk of violation of rights’ in security operation on the beaches of Rio",
    "summary": "",
-   "original": "Turista alemão é vítima de golpe do \"Boa Noite, Cinderela\" e sofre prejuízo de quase R$ 30 mil no Rio",
-   "source": "RioPress",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE81cFA1c0RqNTdkUUE5M2lMbFc2dVdtcG9vOE52OVVkRGdlTHh5R2t6Y0lrcEV6eVpBcDc1ejR3LTJUb0NWX29NUzNfbm4yOFhGNkV4WXp1c255R1pYSmtWbEltME9ESEE3bE1YMThPMFlKQ1g1VUJGTmV4WkZsNXhTSFhHa1VYSThBd05IS012OHdaS2NaVlVOWTY3TGFoOTk5WHl2VFotQmljTmNrM0tQeU1CRG9LQ2VpaWtCQQ?oc=5",
-   "when": "2026-12-12T16:24:56+00:00",
-   "tone": "bad",
+   "original": "MPF vê ‘risco iminente de violação de direitos’ em operação de segurança nas praias do Rio",
+   "source": "Brasil 247",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVVVWDFkQ2VDb3VLYjNtcWNQUXBlMUxueVVkWVhfQU1Od3FuSUJERTRYbHV2VldvRHNJRXlMMElKQjdLZm1JVmJ1SkxuUzFWNVpUU1VkMDVrYUY4TjQwaWVXZl96RXRRUTFYaUdzNWo0TFhmRFJmbkVtTUpSVXg5YVl4SFJBSmwxMWJQZ18yS2NZSUlXYUtxaWp5TVh0LW9oeHlZVEQ1dlZnWVY4azBMa2xlU2daVDhFTFJVVFZjSGk?oc=5",
+   "when": "2026-12-12T16:58:10+00:00",
+   "tone": "caution",
    "grave": false,
-   "crime": true,
+   "crime": false,
    "areas": [],
    "translated": true,
    "also": 0
@@ -269,21 +299,6 @@
    "also": 0
   },
   {
-   "id": "n2fcc00919",
-   "title": "Attention, beach miners! Rio will have magazine for bathers and can implement fee for tourists",
-   "summary": "",
-   "original": "Atenção, mineiros praianos! Rio terá revista para banhistas e pode implementar taxa para turistas",
-   "source": "BHAZ",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SUGp6Z3h1cWlFVTRTdC1lRXl1bjZZRGIycUFOeWEzQTEwZlRZc3JlYjFuOGpHdjVmMzZMMTZBc29GX2tVeDdlVFRnRmkyV0R2ZEV3UEVjMnhMS2luMGtKMno1WDl6ZlJMbkFCS19aclB2akxBRmt6eWpUSWM?oc=5",
-   "when": "2026-12-12T15:30:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "nc19a2b893",
    "title": "Tomorrow Museum 11 years ago with free entry in December",
    "summary": "",
@@ -311,22 +326,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n18bfe435a",
-   "title": "Weather in Rio de Janeiro: 80% rain and maximum of 28.5°C today",
-   "summary": "",
-   "original": "Previsão do tempo em Rio de Janeiro: 80% de chuva e máxima de 28,5°C hoje",
-   "source": "www.bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUhpa0hQUWZvd2tQOTA4Z0tZU204czQwWDdPUlVESEpMZnJVelFzSHk5TDE0RllRWklyenhVd3dIdWNieTVjTHZQemFENDczWENFRjEwQ3RnRk1EaFNLTnJlU2RlUUo0Wk51OEJZUkdvUHg2RGtURzZtcS1HSUlQTlh0VHZTbDdwRjNsYlpHMjhmN1ZzWTM3MEJ3Nk1XVlJvYXdFNXhENjJZVUxLeTdwc25obw?oc=5",
-   "when": "2026-12-12T15:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 7
+   "also": 0
   },
   {
    "id": "n29e071913",
@@ -337,21 +337,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1EyWDF6STFoRDRHb0tZZDhqMlhrSlNyUjlaRF9JMC1ibDBwalZadEstNmFwRU0xZXkxT05MVEFTcENFWlIzSUd5dlIyTGQ2RTZDU291dGRFYnRNTWxoUHpnS0d6SWZmZkZuYkZzalZjcWZTU3BBN0Q0X2paLXNLRWdkOGV0UEQ2NFVFTFdPaFNNWmZLd0w2aGxYVWZRZHhuYk1Jc0JCc0dCOGVOS1ZxeXEyb0VYWC1BVU9hYVBUeFZwbGtWTFZ6Yl9HQ1A?oc=5",
    "when": "2026-12-12T14:49:00+00:00",
    "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n9363bd119",
-   "title": "Heat and isolated rains mark Saturday in Rio; see the forecast",
-   "summary": "",
-   "original": "Calor e chuvas isoladas marcam o sábado no Rio; veja a previsão",
-   "source": "Tribuna do Sertão",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzlMdzNHUXZiZXZ4Sk1weDhfT196eGRZUU9GQzdieE5WUXF2NzhOX2ZlTzhQbk9uYzVyVlZLNVpINEp5cUFsaGsyNVJKbzVnZ3VXTE4xRm5ETjExVHBLNU02SU8zZWFXTWZjWVhKTVVWRXVPM0lKeXNvSFZCd0l1bXIxX1FfY1o1cUREcVlxb2JRbkF6VWVXQXIyUVJ2Y2lYTnJ6d0t0R3JyZW9XSW5uWUR3QW9ia0xQYnpMS3cyTC1QNjNFcXc?oc=5",
-   "when": "2026-12-12T14:41:00+00:00",
-   "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -498,6 +483,21 @@
    "source": "Página 3",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEtSOVpyTmlOZXp3UDFBYy03eEpBcjdfQnFIMzB2ZXVTZ1NDa0p4d3BXSWNiSEtvZlRxVGlxVVFiZ2lGZ242VXNUb05sMGJ3Xzh0TTRWekppdmllVFhsYzZMODZaNnB1SWdZeHZnRGNYVlVIWnhBQlAtaXNVQndHQWw5V1QzVTJFcUI4aDVWczBMcHZsYjFROEhKVmRZeDNxRDE4VjBROE5UejlYNnlUb0gxQ3ZEZDJIS2V3?oc=5",
    "when": "2026-12-10T19:46:50+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n848c4a847",
+   "title": "It looks like a deserted island beach, but it is in Rio: the small beach surrounded by 147 hectares of Atlantic Forest has Blue Flag and surfer waves",
+   "summary": "",
+   "original": "Parece praia de ilha deserta, mas fica no Rio: a pequena praia cercada por 147 hectares de Mata Atlântica tem Bandeira Azul e ondas de surfista",
+   "source": "Correio Braziliense",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxON1hSbFk4OW05MXFyeGR3T0x0ZC1xS2o1ZnhYYzhrMHZTdk5NV044UWJmTnQzNnItOFF6WGJmMUpPeXdzV1Q1aDZiN0VPV1dfTzdqenZYZnBWU0VfbnBjVDFYeXd5NXdKNFBHbV9OUWpvRGU0dGdTaTk1bjFjZEQ5eEplRTJHa2ZpbHRqeWs5RUFrbU9tcG1kWGdGV2g5Z1l1SlBwX01uOG13S2I3Q3RIRTBEQTNLbjk2WUxrR1UwdWlSYlNzUy1nMGlQc2RzR1RxNTB3UUh2YzZISmRMN0pIamNRRUtMWkEyZEtjb2tvaVQxR0ZYTTFhVTRndWcteFZSOFFoSGZDUWQtYXg4dGxJalNrUHhPOUE?oc=5",
+   "when": "2026-12-10T15:25:00+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
