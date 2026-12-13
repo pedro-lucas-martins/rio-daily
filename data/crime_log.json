@@ -1,11 +1,4 @@
 {
- "4d62290c92": {
-  "when": "2026-11-29T12:40:57+00:00",
-  "areas": [
-   "airport-road"
-  ],
-  "title": "arrastao assusta motoristas na linha vermelha"
- },
  "f3d88a8ec5": {
   "when": "2026-12-01T09:51:27+00:00",
   "areas": [
@@ -132,12 +125,12 @@
   ],
   "title": "dupla furta moto de professor em frente a escola de santana do ipanema"
  },
- "bdc553491f": {
-  "when": "2026-12-11T22:19:10+00:00",
+ "c5fa36ecb7": {
+  "when": "2026-12-11T14:21:32+00:00",
   "areas": [
-   "centro-lapa"
+   "airport-road"
   ],
-  "title": "turista do rio e esfaqueado por morador de rua no centro de sao paulo"
+  "title": "arrastao na linha vermelha provoca panico e faz motoristas fugirem pela contramao"
  },
  "be040b3785": {
   "when": "2026-12-12T11:17:35+00:00",
@@ -145,5 +138,12 @@
    "copacabana"
   ],
   "title": "copacabana e a praia com mais roubos e furtos do rio veja o ranking dos bairros"
+ },
+ "bdc553491f": {
+  "when": "2026-12-12T15:01:00+00:00",
+  "areas": [
+   "centro-lapa"
+  ],
+  "title": "turista do rio e esfaqueado por morador de rua no centro de sao paulo"
  }
 }
