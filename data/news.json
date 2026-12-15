@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-15T08:14:20.056839+00:00",
+ "updated": "2026-12-15T10:55:31.957206+00:00",
  "items": [
+  {
+   "id": "ndf5154df1",
+   "title": "State of Rio receives more than 2.1 million foreign tourists and records record in 2026",
+   "summary": "",
+   "original": "Estado do Rio recebe mais de 2,1 milhões de turistas estrangeiros e registra recorde em 2026",
+   "source": "Jornal Agito",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlpRUEg1ZWoycUNzUV91eWcwVV9JTlU1QkM2VkpBTjZzTVA0dGhiQ240N1VBZGp0RlNvdkdJM09LN0lTZFhUd3hQbmlTUDhsbFhKUlBmdzdTSk9qVllqTkdYY2RwdXFpX3FpXzRzalVkRDBfRWQ0aEM5Y2FjTzBRQzVfcTBDZVdjRkFneHFCbGp5Yjh0a3hFajY2U1czb2NLeW91TWxoU1RhMkFMLXFNd0NQQ0RWVkxtaWFBbA?oc=5",
+   "when": "2026-12-15T10:48:47+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "n3cad721b7",
+   "title": "Tainá de Paula project that recognizes the Samba Museum as public utility in Rio de Janeiro is sanctioned",
+   "summary": "",
+   "original": "Projeto de Tainá de Paula que reconhece o Museu do Samba como de utilidade pública no Rio de Janeiro é sancionado",
+   "source": "Noticia Preta",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMEFIU0dMQzV4S0U2dWM4enNBbFE4cFd6cmFEazdFNEJseHlERWg5NGlYRWhHWE9qYm94ZG8zekJyMnpXOUFkMGtYWWtUX3lLMGRsUkt0VDRCUXVDMUR4am9rVG5wVUpDT2tSYmY2WDN1ZkVZd3hKWVRlNVpCVktJbXZMUHBZUDVvQk90ZDN1MmxCTTBRX1ltZElsRHBqYUFxWnhocXRPUVVlWmktbUJKbmh0c3Z5TUNQOUpBUkdmRkNRd2luQkxvU213MWRCYW1RVTNNazVZMkRJZw?oc=5",
+   "when": "2026-12-15T10:14:19+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "nc05b8c3d2",
+   "title": "Are you going to spend the New Year's party in Copacabana? See how much it costs and how to guarantee the subway passport",
+   "summary": "",
+   "original": "Vai passar o Réveillon em Copacabana? Veja quanto custa e como garantir o passaporte do metrô",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUlrXzhBY3M4S2dVZ3RPVXNNRHktZ0tuM0QtbFVCTFMwbGViMjJSNFpVMjNZajVXc25DVTNadWxJS3AxczlwNVlFOEtCeFhCeVpwcjJpeUttRVBOdjZZOEprd1pWMUxpRkpjUVo1ZDJuSXNFQ0ZZZVZESnNpVEVBNXF5dHZxR2VWLUhFQjE4Qkc3ZHhVTEpKQjlFNFUyek9JZWJ0NzRrT2hlclNXeTRDX2dvdmFoam5pX3FZdmFQXzBhRzRNYUE0YWpGaWhOQkpqMEphQ3ZWdlcwZTk2QlJJ0gHuAUFVX3lxTFBKQ0g5aHRNdUFOa0QzYl9SS1h0N25EajNxcEhBNHhRaXpxUm1sLXkzcV8ybVBobnBhLUdRbThSS053NFVUTHFGVlBwbmx6NlhYTTA2OWN6RndBWHRRWGxZSkJZRmRNeGVmS1JBdFdyWTJVUUlPTFdDY1pPTThVamZ6NXBqcDUzX0hZVmNhMDZreHR0Vk10c1F3UC1sN2pqQUcwbnVQT2MwcGhsQVFfSjhFWGljUnM4aFcyUmJOUlRMa0dERGdveEIzc3FiWVl6M0k3UW1ndmtad1RNUS1KTUtlS1RaX3RaaDhSSmtFNHc?oc=5",
+   "when": "2026-12-15T10:04:30+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n1803a280c",
+   "title": "Body is found in Copacabana Beach; IML will evaluate if body is missing rescuer",
+   "summary": "",
+   "original": "Corpo é encontrado na Praia de Copacabana; IML vai avaliar se corpo é de socorrista desaparecido",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFo5emdaUzIzNThLQlRsQWVjLXR0SHZiWWRIUm1UckxJOXNkaFZraUc3V1pkRkYzZVQwQldoMjU1eEs0ZTQwdlJ0YXVZNXd3ZEY4cWUtVXJwSGR0c3BzVjB4YVA1WENUa3hpaW8tdWh0NzB3aGlyVk93cUpCMkdJcTdLT2JRLWV4LWFCNnEtRkR1Ylo4azlZdzM1dHFaY0R2SmlYR3FHcWZjbWY1dmxZT29VWGhJU1QtNi1vYnlYbw?oc=5",
+   "when": "2026-12-15T09:54:27+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "n2c7a23347",
    "title": "Rio: exhibition Traces of Landscape opens in Copacabana Fort on 16/12",
@@ -8,7 +72,7 @@
    "original": "Rio: exposição Vestígios da Paisagem abre no Forte de Copacabana em 16/12",
    "source": "ABIH-RJ",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUQwVXRRWUVOZzhPVzc5VThCRmE1YldzcF9CVjZtMFZqSHVZQVgtbEp1WEg5NDBRRS1qSWRrQ25NZG5USmZuTkQ4a2dpMDg0UDVRS0VhU1VsY0FLdF8tcDhWcWYzUGlDUGlJcGNvMmhIWVBXU2pKS1dWRjFIbHlGcGtKbGwxakR5R2d6eE5FUHBuU2ppNzAzM1JTcTZlOUVCdEJrSVBR?oc=5",
-   "when": "2026-12-15T08:09:22+00:00",
+   "when": "2026-12-15T08:38:52+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -51,36 +115,19 @@
    "also": 9
   },
   {
-   "id": "n13f62114d",
-   "title": "Insect exposure has 125 million-year-old bee fossil in the Botanical Garden",
+   "id": "n828327d2a",
+   "title": "Rio de Janeiro beats new international tourist record",
    "summary": "",
-   "original": "Exposição de insetos tem fóssil de abelha de 125 milhões de anos no Jardim Botânico",
-   "source": "Diário da Guanabara",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnpNc2cxbnZzQjQtTTZ6T0RqblBIWENRRTBjbHU3TUZCRFFJUVN4bjU3b2dMWDhwa1cyX2pwbkRxOWhpMEE2aWhaMHEzbTFwNzBodDEzZ182bTNCUU5xXzZsUmVSdW9YTjBwaWprblhTZkRMby1yR2hnckR2ajE2X00xdXdzel9iWEgxV0NvQXdtSWZN?oc=5",
-   "when": "2026-12-15T03:33:36+00:00",
+   "original": "Rio de Janeiro bate novo recorde de turistas internacionais",
+   "source": "www.correiodamanha.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUVdlbVpfa1NNU0ZQa3RrVjRzSmNHQ3ltT3Z4bnIyNTFoUVloTzlVX0JrZWZXdTR1aWlFOTVhU1R2TThOX3B4MzhpMzRsOWlEN3FjSFFDUy1TNkxKRTJTcnd3cndMdm5jNlVMVVZHUEVxa1Vyd1lFdUlHbEpneUJFaFJSQ1Y2T0kzSEJiVjJPNllPeUQtUzBOYnZhbTRWaDZyd1JNNVhUWVpvbGtoRkgtYS05cXpvMGltWHlBaEhMeGpzV3RUbzljZzNzWE5yZHlfMy1EeWs1UFN0bUE?oc=5",
+   "when": "2026-12-15T03:03:00+00:00",
    "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "lagoa-gavea"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n88cd57f5d",
-   "title": "Sesc RJ Flamengo wins the Beach and is 10 out of 10 in the Superliga",
-   "summary": "",
-   "original": "Sesc RJ Flamengo vence o Praia e é 10 de 10 na Superliga",
-   "source": "Terra",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2F3QnJkdFdCNkhCUnRNaUhGTk1VZnM0SFJvcGsxcjJ5Z3UwV1F0Vy1TeWtySlBOdTM5bVpTYXNXRlhhT2xsdW4xRFQ4bTMzMmdubG5Kd1Y5R0xWQmd3LTFqbGpFaGxyalhXT2RmWk9KbnloQkpwS1R2VzdEb3p0eUllLW9ZM2FYVTZqZVdUUDY0a0tTQXctbFpmeS04WTRkSS03cWpiQmtJVjh4U3M2Yzc4OW5VbXdVeng5Z3JlTmRBeG5BM0pkdHR0alp0ZlVDTE14b1BwaWxFUQ?oc=5",
-   "when": "2026-12-15T03:20:00+00:00",
-   "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 5
+   "also": 1
   },
   {
    "id": "n17eb36886",
@@ -98,6 +145,21 @@
    ],
    "translated": true,
    "also": 0
+  },
+  {
+   "id": "n88cd57f5d",
+   "title": "Sesc RJ Flamengo wins the Beach and is 10 out of 10 in the Superliga",
+   "summary": "",
+   "original": "Sesc RJ Flamengo vence o Praia e é 10 de 10 na Superliga",
+   "source": "Web Vôlei",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVDI0bE80MXZIMUFkcmxBcF93dG8zLVVmVDQ2cVlGTy1OQjk5aWUzY1gxMi1zbmFoV1JDZFJzU0oyWnRaQV80LThQQUlCLXNvc29XaUpvOEN0UENralRnV3ZCN2M0SGV0cTJrRlAyaUl0dHBPeEYwZWY0NzZJYk8tRHBMRTF2QktJ0gGOAUFVX3lxTE9jOVctQ0xWazdVMnpTZmFvTEVpeEFzV2k0NWdyUm5TVm9pdm5ST2RuN18xYWp4aVJjMTNQa1pXQm5yTUR1UTJXaXpSNHg2ZW5yRnpSMEZXWkdZekpKZzZJdmMtR2pkMU55dnR2Tzh3UWVxaERMZzZXZDdERlhMMHUzVWU4ZEhGT3p6TU9XNkE?oc=5",
+   "when": "2026-12-15T02:14:53+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 4
   },
   {
    "id": "n419234f35",
@@ -128,21 +190,6 @@
    "areas": [],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "n6e3a7d520",
-   "title": "Rio receives about 2.2 million foreigners in 2026 and beats new record",
-   "summary": "",
-   "original": "Rio recebe cerca de 2,2 milhões de estrangeiros em 2026 e bate novo recorde",
-   "source": "Campos Informa",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWduck4wV2ZwQnJpXy1XTjhmUEozd1k2TGpuSGZDSTYxVmxSNWNXSW93U0hhVkY4ZjZqdE1rM3o0cGxZN0xaaW43cTdRWU9YU3duTGVGamY5cGlveFlyb05XR3RMcm40ZU1jQV9TQ3pmNnZfZVFHdEpuZE56WWxZY3JhYktBS3JrNndLcUtxSzA3MmJRMTJMTm9YZmdwYy05em9ZaUR2N1I0Y2psQlZkYWQzVXdERDlGMnk0OTF4cFc?oc=5",
-   "when": "2026-12-15T00:22:41+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n989044fed",
@@ -228,21 +275,6 @@
    "also": 0
   },
   {
-   "id": "n97fe76fc4",
-   "title": "Rio sanctions law that recognizes Samba Museum as an institution of public utility",
-   "summary": "",
-   "original": "Rio sanciona lei que reconhece Museu do Samba como instituição de utilidade pública",
-   "source": "bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS01ucDd2eC0teHl5d19qT3dmdUZoenFIaFQ5UU0xVFg0S29GS2NJWGFPM3ZsNlpTMV9VZ0dfSXVXeGx2RXB5MWhDeEpwbHFid1lXeXNtaGpwS0g4NFZ0SjctazVJZXZ0eXk3bmgyQ0JjREMtUDZDdjhmaHNOUjF4bG5yYXAzQ3I1WHF4dmQ1cFdtSDhGUHEwaDRxWDhGazJ3NmczandIZ0k5TkxuMVZnMXZyUGs0cUxFbnozSXlKTE0?oc=5",
-   "when": "2026-12-14T22:00:43+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n8f75baae5",
    "title": "New Year’s party Carlota’s Beach House – Barra da Tijuca",
    "summary": "",
@@ -256,6 +288,21 @@
    "areas": [
     "barra"
    ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n22757f864",
+   "title": "Rio de Janeiro receives almost 2.2 million foreign tourists and concentrates 26.4% of arrivals in Brazil",
+   "summary": "",
+   "original": "Rio de Janeiro recebe quase 2,2 milhões de turistas estrangeiros e concentra 26,4% das chegadas ao Brasil",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ0NGZGxRNWlrMDd1MUpDT1ZNVGF0X2pQX1hVbVNkMDZReFNkX281cE9YaXZUdlVIS1RqZ1dTeTRDMllWTlFXRlFaZTQ1dHNLMzJlN2pTRVFiaFVnSDNHeGlMd0tOMHFzRWszbFhzQkMzVFljRHlONFRSdFM3VlE2blpBM29IM3A1TjVXaXo4RFUtODV0b0M0VHVzMzlHcjlFa0JIR1N5S09waTBkYzNfam1qMGdvaUdPOWNYcWxoeDB6aU1PTHBoVmhhc3E4SGZjbnh3Y0xaRUlNUUpHZEx6Z25fZzhzOURiTHVpaGNIU0s?oc=5",
+   "when": "2026-12-14T21:41:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
    "translated": true,
    "also": 0
   },
@@ -292,19 +339,34 @@
    "also": 0
   },
   {
-   "id": "n5cac2ec9d",
-   "title": "Beaches of Rio de Janeiro now have access control and tourist magazine – see how it works",
+   "id": "n9e3513c22",
+   "title": "Tour rates in Brazil: know how much it costs to visit Rio, Noronha and other destinations",
    "summary": "",
-   "original": "Praias do Rio de Janeiro passam a ter controle de acesso e revista de turistas – veja como funciona",
-   "source": "Melhores Destinos",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUDFCcmdsVlRGeWlGUHBYTzdOYkQ1U01mcmpaVGJ4ZzBUN1ZGMFRjNGc1cmg3WHlxRUpEWmFwMzBRWXoxNDJRVlhFb3JPcVB3Rmxja0pmT1l0eHR2LUpqQk5pc213dHUtN29RSzQ1Yy1tNTRSUGx5YlJyYmRIQ0xwNg?oc=5",
-   "when": "2026-12-14T21:08:00+00:00",
+   "original": "Taxas de turismo no Brasil: saiba quanto custa visitar Rio, Noronha e outros destinos",
+   "source": "Gazeta do Povo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGZBZlRyTUwwOFMyZ1V3d2VEM2tOa1VmZmJDMG9COWJfNjVGZjI2TXZRUGxNTjBNTzFwajgtaExjODR4T25IaEFlTTBGd3RDaHg3dGh2bGZLU3J3OEFzU1JFeVJZRTNOTk80bzlxWEpwWE4tcjR1enRaR0xWTWtnei1PYTlnWFYyWS1UVks1RzlSWnM2dG1mMVowQWcxS0Z1VGsxcWMtcjVZcEZVNlBGMXI5ZWU?oc=5",
+   "when": "2026-12-14T21:14:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
+  },
+  {
+   "id": "n619957154",
+   "title": "New Year's Eve party 2027 at Windsor Network in Rio: parties in 4 neighborhoods with open bar",
+   "summary": "",
+   "original": "Réveillon 2027 na Rede Windsor, no Rio: festas em 4 bairros com open bar",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzlNdWFlTmNNMUtzNC1WcFBfVTVUeE1zTmRDMzdtV1pib0xHa29ScEJ6b2ZORGxYR3diLWJ6ZUhZcm1OZVpjZzRJb3Z1S1JGdFBwRXc1czRJNnh1cVpyZVcwQ09VYVItSDRZODU4c2c2V1oyU3UtdVdZWGNOdXhhSmJ5a2JHdVMyQUxqcjlPY0VpZw?oc=5",
+   "when": "2026-12-14T20:34:39+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n61bee5119",
@@ -324,70 +386,6 @@
    "also": 1
   },
   {
-   "id": "n39320adbb",
-   "title": "Rio: We want to! Festival 2027 will be at the MAM Gardens on April 10; pre-sale is open",
-   "summary": "",
-   "original": "Rio: Queremos! Festival 2027 será nos Jardins do MAM em 10 de abril; pré-venda está aberta",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmxEMVhmZnp0V19tTUJTbmNFel8zTXNISWRoZFQ0UEEyTzEwRzhmeS1hVm9ydVVJQ0hqYy1hTTFUUVFFdEp1SEk1Wlo3X0NOdVJ6QmhCc2FxLXFUOEJ1YXlwb3dhVFlqUW1TTmQ5T0R2QWVRamlLd2ZRNExVTHpROExVZjBheUJRT1Rr?oc=5",
-   "when": "2026-12-14T20:24:10+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n8c692039d",
-   "title": "Best Beach Destination in South America: Rio wins the World Travel Awards 2026",
-   "summary": "",
-   "original": "Melhor destino de praia da América do Sul: Rio vence o World Travel Awards 2026",
-   "source": "Diário da Guanabara",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ0ZaRFV0QXNJdDEtZ2hoaXRhUjFUeGhhMlZJTU1CR1lFN3VDMURvUEVyWm55cjNzYklJcERPbEtQdkVPRFAzcjFwSmJRcjM2ZE1mTmlXUWJGcU56S0pKTDZRbGFmdDE5c2VUSmZPTVpOWWcxWmdnVHFtNTlvNDh5MzBuOWE2UXEtUDViYzVuS3E4YUEz?oc=5",
-   "when": "2026-12-14T20:20:23+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 13
-  },
-  {
-   "id": "n7b535d1ed",
-   "title": "Galeão (Rio's international airport) Terminal 1 wins more shipments with passenger increase",
-   "summary": "",
-   "original": "Terminal 1 do Galeão ganha mais embarques com aumento de passageiros",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWlIRFNvTXByQzBpTjhfMzAtMEM5emdKbUJQWUdsMGhNU2tlYTlPcUlTQ2FuVjdTVkVhZWxXaG1henZCOG5FNWJnM1U4ajNBbUFrRWlFeXl2bEVWcFhWOWwzVGtUMmk5bVNOLU8xLXVHSzM4TDhxaFhkX1FJVy0teml0QURwMjZKdjhHalRfRHRGVGg5VURKcmdnTnpzWkRST0lRaS1fWnhoSTJ6Q3lzWjVuS0lFRWtNX1NONzV0SdIBzgFBVV95cUxOelREbEtwSkVGT3hhZTVrSlZxVW1wWWEyeEhRNEsyREdYTUdoWUV3dFlYT3NZLVlSdWRWNXd3OGwxaUlhZEZEOElhVGtpNXZBMWFEWHdtSTZ1UVlBRzFtc3k1YVdGWVVFX3czOHlCdVpidEdGUlVtRnNaMWNaX3JLdGNPOHpERXN3RmxMR3BaRFd5Z1NrX25Vd0VBS3l6dC1XZEs5dGd6UDBkOTVybDZQVW1zTkx5NkxqSzhweDhZSnVFNkY1QUlheGVvT0F0UQ?oc=5",
-   "when": "2026-12-14T20:18:47+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nd2733cb92",
-   "title": "Barra da Tijuca Beach has sand covered by jellyfish that scare bathers",
-   "summary": "",
-   "original": "Praia da Barra da Tijuca tem areia coberta por águas-vivas que assustam banhistas",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmN4VTU5OC1LZHRGS2xJcW5URXRPUFVueUFyZU1sU3FzM3FIN2ZVVXpDNmVZWVVlOVFreWdKamhKTTlvdExhcVA3ZWsxVzZCQzFQZ1JybExwUzYydFEyN0RkNU8xWW1NZEhyblJtUnRCcF95cUxkVGdreWhxUEFPaEpNYnpOQ3V4cUJPLUVtUHBDbjhOZkY3eHNCTzBfZzZTYWRPc3k1QnE4cWc3WEZwT19kbHpVbDJvSmtlRkE0clF5cGZDaGttdVdoNGQwaDhC?oc=5",
-   "when": "2026-12-14T20:13:54+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "barra"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "nb231ea0c6",
    "title": "Tourists from 22 countries are victims of coup of the machine in Rio and damage reaches R $ 72.6 thousand in less than two weeks",
    "summary": "",
@@ -400,7 +398,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "n4c37719fc",
@@ -420,12 +418,27 @@
    "also": 0
   },
   {
-   "id": "n222dd0f42",
-   "title": "Three men are arrested after holding 20 monks and a nun hostage during the monastery robbery in the Gávea",
+   "id": "na19298f34",
+   "title": "Drink of R $ 20 per R $ 44 thousand in Rio; coup da maquininha lesa 42 foreign tourists",
    "summary": "",
-   "original": "Três homens são presos após manterem 20 monges e uma freira reféns durante assalto a mosteiro na Gávea",
+   "original": "Bebida de R$ 20 por R$ 44 mil no Rio; golpe da maquininha lesa 42 turistas estrangeiros",
+   "source": "Bem Paraná",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDl4ZlRoZGprSlRRWTN5STZzblkydERGYUNkbkJSX2xBS3dtY3c4Z2IzSXpJX1BNcXNqZmRCYzQ0MFRndS15UlRFUkVKNWRBaFVYMWZ3WnNlUUNyWnZ5WS00VHhMZzJJblFteDR0YVhob25Kcm9TTG9VbzJQOGVrLTFjQjhXZEt6MkhJeTAtdl9Bb1ZxOXdEdjZzb0s3Ui04Q19Uai10NWw0bXVZZlRqcnk0bXUxSjNSLS1WUnUxc3Y1c0VuanJnODhB0gHPAUFVX3lxTE15RVJ3RVJJT1JWel9qTTFSS3hoRVNROEItTkpSOUg4VS1yUUVDcnpvRjA0TEttM3dRZ1JvR3k4NHJhaEc1TmRIUG1nVHRCMGpwVEJGUThFS3A2eFVyaV9fSHctdjFZeklqbWVOVGNiWnJ2cDVvSVRyOEtVVEcxODlBWVFoMVJGdXdxNjZhWWlWMHZpSXJnVXY0Vm9mUlZUX3hlUVVmaHNqeUNPRVlod29TeHpWVVZPeUJIaDU2T1lmeVRRaVNwaml0WTM5aEVFMA?oc=5",
+   "when": "2026-12-14T10:55:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ne21336ea0",
+   "title": "Twenty monks and a nun are taken hostage during the monastery assault in the Gávea; religious reacts and kicks thief",
+   "summary": "",
+   "original": "Vinte monges e uma freira são feitos reféns durante assalto a mosteiro na Gávea; religioso reage e chuta ladrão",
    "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNU0JNQjJBUm1QZHdkSkZtZHdsS0J6VTBldTctRWxHUi1pRHU1QzY0aUVscFF5NlQ2Q1dOdmF4cjVub0JLeWE5T2txVXVUMl9TVUs5QUY2UXhaVktwZ1lRM044bEQwSXJtdGgzWURWcTd2Vzl4bHQzTXRZc2hfdXNHMGRsZXI2RWhEbDBreEVIUWRPdWIyclhaX3VLRHZPNnoyUVdGM0VxamJGdnpBRzBJZGplX204TnVtVFhqNlZGclBGdGFUQlllVzVzYWx0ei1jXzFrZEJhR2tOOEdnQzBmNEZmV2J2R3l0OUFfQy02Ym45N1NZQnEwNnNUUdIB-wFBVV95cUxNU0JNQjJBUm1QZHdkSkZtZHdsS0J6VTBldTctRWxHUi1pRHU1QzY0aUVscFF5NlQ2Q1dOdmF4cjVub0JLeWE5T2txVXVUMl9TVUs5QUY2UXhaVktwZ1lRM044bEQwSXJtdGgzWURWcTd2Vzl4bHQzTXRZc2hfdXNHMGRsZXI2RWhEbDBreEVIUWRPdWIyclhaX3VLRHZPNnoyUVdGM0VxamJGdnpBRzBJZGplX204TnVtVFhqNlZGclBGdGFUQlllVzVzYWx0ei1jXzFrZEJhR2tOOEdnQzBmNEZmV2J2R3l0OUFfQy02Ym45N1NZQnEwNnNUUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQkVqOUxzNksxTFVVbkd1NE9UZVpObEVXbUdBdzlzLVFhOGRNQVVmR0ozdUxfRnljNGhSelZnT2c4SThmNWNTUkhmXzJMOG9KNFoxNjVTMXFGMFpNTGxiRi10U01hUHMtaEk4QUYwanZDMzJFM0dFckJXbmhaUWRMSTh4c0JHM2JnNWtsREQ4UW9pYkxMX0NDekMxTHM0VjI1Z0F5RXE4aHNJdkNqVW9Ib1VyWlVwLXpRNFVyTmZyZlJaa1RNendBVjdoYTZCNl9HNmIxMkNhNjdEX1hWMXhvVm8zajgtQW52cW9GNNIB-wFBVV95cUxNU0JNQjJBUm1QZHdkSkZtZHdsS0J6VTBldTctRWxHUi1pRHU1QzY0aUVscFF5NlQ2Q1dOdmF4cjVub0JLeWE5T2txVXVUMl9TVUs5QUY2UXhaVktwZ1lRM044bEQwSXJtdGgzWURWcTd2Vzl4bHQzTXRZc2hfdXNHMGRsZXI2RWhEbDBreEVIUWRPdWIyclhaX3VLRHZPNnoyUVdGM0VxamJGdnpBRzBJZGplX204TnVtVFhqNlZGclBGdGFUQlllVzVzYWx0ei1jXzFrZEJhR2tOOEdnQzBmNEZmV2J2R3l0OUFfQy02Ym45N1NZQnEwNnNUUQ?oc=5",
    "when": "2026-12-14T09:54:03+00:00",
    "tone": "bad",
    "grave": false,
@@ -437,45 +450,13 @@
    "also": 0
   },
   {
-   "id": "n49ce606ef",
-   "title": "Carioca tourist gets stabbed on Augusta Street and suspect ends up in jail",
+   "id": "nbe040b378",
+   "title": "Copacabana is the beach with the most robberies and thefts of Rio: see the ranking of the neighborhoods",
    "summary": "",
-   "original": "Turista carioca é esfaqueado na rua Augusta e suspeito acaba preso",
-   "source": "Agora Litoral",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSUloR1VtdEhyajAtR2V5QXQ2Qm5XbWkyMDlRYThnU2NvNC03dkx3aGtqQndWOVN3dUxLZnNfMXFJazdtOThiUG9yNktGMDlaQlhrQl9mc1N2TEFoeEpFTjNFaF9yVzFTcTBPZXdVNm9xUGpVTV9EZHBUcmRJSy1HVGpPV2p1N2YtQ1RBRE9fQXFQcjVjNXM4QnQzSzY4NUt4UGdaLWg2VUY?oc=5",
-   "when": "2026-12-13T01:01:31+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nbdc553491",
-   "title": "Tourist of Rio is stabbed by street dweller in downtown São Paulo",
-   "summary": "",
-   "original": "Turista do Rio é esfaqueado por morador de rua no Centro de São Paulo",
-   "source": "Aliados Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnlqak5EaXhORmszSEM2SDVQTjFhYjNKaXlTV2RVUE5oUnZ1SHJEV1VQdXVxa2RXa3FCZHQ0cFZBYUVrc2dydGVtdFRWaXNlZTlSMTNDM2VsaHIyNm81RkZZRFU4c1NfSHIwMFNGUW9PM1JxUDJtQUc5UU9ueW5JTllfSUFYMWxkSWtpVnRrTkVqbk9MQ3h4ODU0TWc4RUFWUUhpbUN2Ri0xT2ViM2hLWHprQUlZNFBh?oc=5",
-   "when": "2026-12-12T15:01:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nad169ac35",
-   "title": "Copacabana is the most visited beach by foreign tourists and also leads robberies and thefts on the edge",
-   "summary": "",
-   "original": "Copacabana é a praia mais visitada por turistas estrangeiros e também lidera roubos e furtos na orla",
-   "source": "Super Rádio Tupi",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSk52SC02cmpmOEdhSmM4VkVnX290SkduYzRMT2pBRlh3LUhnYm00Q3lreTFkMjNtT3hxYnMxaXRHSFlCRVB4Q3BxclJSZlJhZDBjakd2NVJONFVTa3ZDVkE3RjR4T1E2T29tTUYyQ3ZURVJQRFVHZVhrY2Y1Z2FBdk0xMDA0dzV3b2o2a2xxWDZ4S1hzYTdaQzlrdkZxcUcyQXhQNTJ3MWNOU0t0ZkFVRzZ3TkZQUUQ2V1hpWTVrZ1BMZ0hseWRoa3YxX3M?oc=5",
-   "when": "2026-12-12T11:46:46+00:00",
+   "original": "Copacabana é a praia com mais roubos e furtos do Rio: veja o ranking dos bairros",
+   "source": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakR5V1hnLXhiOWNnN3doQkVnQVI4YzNiRnFIQ0xQZTgwSDhVQ2lGZGZwRlFwYm8xSUNxaWtMZjNWVjZLZkdkay1RemFzNjdLVl9jbWpFbjFvSTBPcW5ENTRNLTlCeGdzb2U4S2RGdlVnMEtKNVRXUWQteDlELUs5eEVLYmNmU1FKOFF1LXM0bVM5Mm1ZTm1EM0RRdVhJQ3JPWjVNNjFSMUc?oc=5",
+   "when": "2026-12-12T11:17:35+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
@@ -483,7 +464,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 1
+   "also": 0
   }
  ],
  "untranslatable": 0,
