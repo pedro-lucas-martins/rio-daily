@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T10:54:16.354163+00:00",
+ "updated": "2026-12-15T08:14:29.598039+00:00",
  "official_until": "2026-10",
  "has_shootings": true,
- "shootings_at": "2026-12-14T10:54:16.352286+00:00",
+ "shootings_at": "2026-12-15T08:14:29.596219+00:00",
  "areas": [
   {
    "id": "barra",
@@ -13,7 +13,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 80,
+   "score": 79,
    "computed": "red",
    "trend": "up",
    "why": [
@@ -27,13 +27,36 @@
    "previous": "red"
   },
   {
+   "id": "centro-lapa",
+   "name": "Centro, Lapa & Port",
+   "bairros": [
+    "Centro",
+    "Lapa",
+    "Saúde",
+    "Gamboa",
+    "Santo Cristo"
+   ],
+   "score": 67,
+   "computed": "orange",
+   "trend": "flat",
+   "why": [
+    "3,756 street robberies and 9,294 phone or pocket thefts reported in 12 months",
+    "2% fewer (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "4 crime reports in the news in 14 days"
+   ],
+   "robbery": 3756,
+   "theft": 9294,
+   "previous": "orange"
+  },
+  {
    "id": "copacabana",
    "name": "Copacabana & Leme",
    "bairros": [
     "Copacabana",
     "Leme"
    ],
-   "score": 65,
+   "score": 64,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -44,29 +67,6 @@
    ],
    "robbery": 553,
    "theft": 4358,
-   "previous": "orange"
-  },
-  {
-   "id": "centro-lapa",
-   "name": "Centro, Lapa & Port",
-   "bairros": [
-    "Centro",
-    "Lapa",
-    "Saúde",
-    "Gamboa",
-    "Santo Cristo"
-   ],
-   "score": 63,
-   "computed": "orange",
-   "trend": "flat",
-   "why": [
-    "3,756 street robberies and 9,294 phone or pocket thefts reported in 12 months",
-    "2% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
-   ],
-   "robbery": 3756,
-   "theft": 9294,
    "previous": "orange"
   },
   {
@@ -121,7 +121,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 39,
+   "score": 37,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -227,8 +227,8 @@
     "Portuguesa",
     "Tauá"
    ],
-   "score": 25,
-   "computed": "yellow",
+   "score": 24,
+   "computed": "green",
    "trend": "down",
    "why": [
     "119 street robberies and 383 phone or pocket thefts reported in 12 months",
@@ -239,27 +239,6 @@
    "robbery": 119,
    "theft": 383,
    "previous": "yellow"
-  },
-  {
-   "id": "botafogo-urca",
-   "name": "Botafogo & Urca",
-   "bairros": [
-    "Botafogo",
-    "Urca",
-    "Humaitá"
-   ],
-   "score": 17,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "534 street robberies and 1,509 phone or pocket thefts reported in 12 months",
-    "42% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
-   ],
-   "robbery": 534,
-   "theft": 1509,
-   "previous": "green"
   },
   {
    "id": "lagoa-gavea",
@@ -282,6 +261,27 @@
    ],
    "robbery": 303,
    "theft": 993,
+   "previous": "green"
+  },
+  {
+   "id": "botafogo-urca",
+   "name": "Botafogo & Urca",
+   "bairros": [
+    "Botafogo",
+    "Urca",
+    "Humaitá"
+   ],
+   "score": 16,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "534 street robberies and 1,509 phone or pocket thefts reported in 12 months",
+    "42% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "1 crime report in the news in 14 days"
+   ],
+   "robbery": 534,
+   "theft": 1509,
    "previous": "green"
   },
   {

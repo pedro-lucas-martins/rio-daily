@@ -1,17 +1,17 @@
 {
  "airport-road": "red",
  "barra": "orange",
- "copacabana": "orange",
  "centro-lapa": "orange",
+ "copacabana": "orange",
  "flamengo-catete": "yellow",
  "ipanema-leblon": "yellow",
  "sao-cristovao": "yellow",
  "recreio": "yellow",
  "maracana": "yellow",
  "tijuca": "yellow",
- "galeao": "yellow",
- "botafogo-urca": "green",
+ "galeao": "green",
  "lagoa-gavea": "green",
+ "botafogo-urca": "green",
  "santa-teresa": "green",
  "rocinha": "unknown"
 }
