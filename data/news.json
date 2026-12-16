@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-16T04:56:16.606872+00:00",
+ "updated": "2026-12-16T06:43:10.125662+00:00",
  "items": [
+  {
+   "id": "n77021f34b",
+   "title": "Hotels in Rio have 79.93% occupation to 15 days of New Year's party",
+   "summary": "",
+   "original": "Hotéis do Rio têm 79,93% de ocupação a 15 dias do Réveillon",
+   "source": "TV Prefeito",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbmhzYXpvNlEweFhYaFRPaHJVYUpmMzZab1FfSFZZY0dwV19QWEY5LUIwU0VERTdoSFk2MURVSzNRUFRzV19jME1OVmpMU1VoamxuN2QzcU9WT0N1UXpKXzJ0T256UU5oWlRwMGNqYmhtYUJleDAtZmVkYXNHUnpJY1ZySEY1V2tf?oc=5",
+   "when": "2026-12-16T05:56:54+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nef9e51927",
+   "title": "Weather forecast today for Rio Bonito (RJ): Sun with many clouds and periods of cloudy sky; night with showers",
+   "summary": "",
+   "original": "Previsão do tempo hoje para Rio Bonito (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOOUJsbmpKYV9nZnYxZGxVQVp6YnRlcGgwRWRTc2xQTUljT3dVWjdqeUZySWZNVlhTYk1hWFZPN3JxYzNiZGc2LU9Hbmx5b3VRcFVDX2V4eHdYSDJPeF92dnVwX3ZSY042Z240TEtkTUhzSEhuQUhPbjJuNTB1V3NEN1Z0UDBWOC1MaFZuLUFUNlZqWW9wWG13cXhqbFU1YUdheXo4dlFFTmFxNnFfOGpKUGlzbnpGWHYwRVhIVzYyTkRMTUJOVGhHN0xHdFZseWF6U19LaUdJNDF6ZjRMQXk1bmQtc01tYVJrQlh2VWYtWkZsQXhjNEhpMEYtLW92T184UEFJS2FIdjhubDN2S29GSXNPUWU0dGJCZURJamtZMTljVmpMd1ByYtIBtwJBVV95cUxNNFRBM3Q5Y2hNZjg5YTBRRXFXYWJnWWdxU2tRVXFYSHVYT1hYREVibm9TTV9RT1FKOFdXVXd2alViZ2IzQjNYb3ZKTzJKQXFYVUIwNUtLUGtjMDB6ZFFzblZfdFgxd3B3eGphQWNIMDBtZkpfc2NVWHZ2OEx3UElIOHQzV3p2NHBoZW5NZGw1NXc1eW4xRkk2Q0ppWFUtbnJHSlp1d2tOLUtPVUtDUU5nblZOaDl3THVWaU5zQnB2b0ZDVnNzYUxlUTI1eTZIRW1RUTRULXltYW9SYUZNUDFlNTd0OWZkNnNnQmlydkxSeVRndlQxaFphZDlhNzB3NTM2MDkyODJWbVhHZHRUaWE5U3RIVGVPYXhmZDZMMGc4NHd4ZUJfUklQSFZnUzRzYmJpUEJUZE5SSQ?oc=5",
+   "when": "2026-12-16T04:55:04+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 7
+  },
+  {
+   "id": "n22d5a9706",
+   "title": "Passports for the New Year's party in Copacabana are already for sale",
+   "summary": "",
+   "original": "Passaportes para o Réveillon em Copacabana já estão à venda",
+   "source": "Correio da Manhã",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYU9POHhqemNtYnQyYXRzd0FzbTV4VnBiSUY1c3ltMmdDUkgySkp5TzZvaUhRVjAxZE9CQ3plQnBIMkN5Uk5PbG9PLVZ6NzZOVUF0S0RBTGs5ekhEUkFDSkZJQ1dFMXl4U1NNWEFwUGVybkN3OXdtMXhoQVlFei0talBZZFZuak5oODA2UGZKRUJiNTdTX29nYWExaVgyTl9CLWdrSFYyNi1NNDdVek1BOTczVHVjMi1GSktuZmdKWVV0enZuTExJ?oc=5",
+   "when": "2026-12-16T03:01:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 9
+  },
   {
    "id": "n0fd13dcbd",
    "title": "Tourist fee does not prevent anyone from knowing Rio de Janeiro, says author of the proposal",
@@ -9,21 +56,6 @@
    "source": "Folha de S.Paulo",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPczhOMmFRUkJBWjVSVTllbklGQzJ3M0dmYi1fbTRZSkIycFhpSTdiVDdPLUExcGdmR2ctcFVUZDFNd2M1aFpFaWYyZ29XTFZMUmlseDhuYW9HNkxOM0pId25adUNvTG5FUWFvS2hvRUVhbWpqWXZOUVhRV2lxRVZFcy1QbkhVc3hpTm5DWHdEaUJBTnFFalZ1LWVNQXJFYjl1eXJtazFxRHgtVlFFMFBJZ3FYeXdmUHo3XzZJLVhJMERNeWs0V2ttNVpRSFRYRTZtQllRQXZ1d0tYZmNiRm9Pd3lWVQ?oc=5",
    "when": "2026-12-16T02:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nb6cac36f0",
-   "title": "After 40°C heat, Rio has rain strokes and change of time",
-   "summary": "",
-   "original": "Após calor de 40°C, Rio tem pancadas de chuva e mudança de tempo",
-   "source": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWxGUE1zVGltbHIwMms1c1M3dzJCUU93Z2FyTGszRmNPeEk2MlRSdVhDTEQ5TTNIc1lWRzFLeTVfSmtNbU1SVEd1OXg3N0ZYMXMtNVJ3X291R1BGcVlUVXdraGtPaUlYT2J4TUxRemVsd3BPbFc5ckJTaDFkUEN0QUVueEh4Q2oxc0xMdzktZjRXeVZjYVctNUR1MUx3ZGFYYnlET0Q5WVhXT2J0ZExiZjdR?oc=5",
-   "when": "2026-12-16T01:16:33+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -44,7 +76,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
+   "also": 1
   },
   {
    "id": "n9034affcc",
@@ -74,22 +106,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
-  },
-  {
-   "id": "nc34436266",
-   "title": "Weather forecast today for Rio de Janeiro (RJ): Sun and rising clouds in the morning; rain showers in the afternoon and at night",
-   "summary": "",
-   "original": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbS1BYWdwLWVzTi12c05BcEtkWXkwMEFzMFdtYzNQeDF6NlcxYndDZExJb2ZiSE5zYnB1MFh2RG5BWGVwemdWYlF5Q0R3aUF2c1JocC1mNjJZdHRSRDlPbC1xVkZ6WE5GRkdfOWtlbFAzY0doeFBZX2tCcV9UTTdxaGRqTlJkcDR3bWZSa1dKSlIzUHVVQm5KNGFqOFlqVElXSEQ5eG9JZ2huWDYzTS1TdUkxUDdJalcxVG8tU1lJcGhXMDBYMW93QVRNWmtZTnpyc0FjSXY3cTFqMXJ3SzAwRHFKcTFPUDJyQ0pIeG9tRG8yV0NVR0ROak1LX0Jwdy1LaTcwZHhMTjBvVnJXenVHOVNieWRLR2Zid0ZyOFFaWG1VVUlo0gGzAkFVX3lxTFBmQ2dqMkp0NTVISEdEMVRyUkNPbEkyZElkR2RpRVoxZ0V1Tkg2d1Bma1dodURJZ0xFUjYzNHQ2RzdhRlpvZnlvaVF6a2pWSU96aG5VSDdWODVhMlJhYWx3MTlwOWxIbU5xMG1FeGRDNmFwNERwWXB3VEVETGxKVUpTUnRWZmhBNnVtSzFnZGZIRkZWbUcxdEtjOFdDNjEtWHVPcjd3bVJmYm53Q3NRSUd6ckVsR1lzek81dnItVkNVZ0dqcnBxUW1qeHJCMTlGY1JqVFo4V09Mek12RVBoNlRWVnVkOXJiLW5DaldlLVZrNlo3X0FtV19qOWllY0twSjlpeTBwM1NLMW9IcnZlVDU5djZHWGtaMy1mQjd4RmFWaTNrQlVGc3FiSElWWWRvU1NXb0E?oc=5",
-   "when": "2026-12-16T00:32:24+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 6
+   "also": 3
   },
   {
    "id": "n029b3b457",
@@ -169,6 +186,21 @@
    "also": 0
   },
   {
+   "id": "n50a1fdd44",
+   "title": "Chinese are arrested with 6,5 kg of gold before boarding to Dubai at Rio Airport",
+   "summary": "",
+   "original": "Chinesas são presas com 6,5 kg de ouro antes de embarque para Dubai em aeroporto do Rio",
+   "source": "Enfoco",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb3JWeFJoQmN0NkFrOWZRRzZRRUdxVjQ1em5PdDk1RjNQZEg1LXp0cEVJRExoWjJ3aHh4bjFGOFVpYXVvQ1M2MEhjRU82RzBKT21VR180eXRXdG5jUzBWcFdya2RoZUlLTFdxalR6RUgwSUYyRjhxbG9VX2JrNHRfUE5Fb01nQVp2bF9Tcw?oc=5",
+   "when": "2026-12-15T23:26:14+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "n569e11e4d",
    "title": "PF arrests three Chinese for smuggling gold at Galeão (Rio's international airport) Airport — Federal Police",
    "summary": "",
@@ -186,14 +218,14 @@
    "also": 0
   },
   {
-   "id": "nfd640231b",
-   "title": "Video shows flash and smoke after tile falls on subway track in Rio; Line 2 is affected",
+   "id": "n203476c1d",
+   "title": "Video shows flames and smoke after tile drop in the subway of Rio",
    "summary": "",
-   "original": "Vídeo mostra clarão e fumaça após telha cair em trilho do metrô no Rio; Linha 2 é afetada",
+   "original": "Vídeo mostra chamas e fumaça após queda de telha no metrô do Rio",
    "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNGlES1R1Q3pMTTZ3N1V6cTJyd2RYemgwbXNhM2ZyQmNmeVdZaFU3djA0d0dRTmdiaHNqZWZ3OEV5Q2tPaHQ5a1BzMjc3OVRXdURMa3M0ajBGLWZiUlB1aUdocmRNQm02amZaamtidXFrQ05PNkl4Z1BNZGNwMnhETnpmdVpFaklaeVJ0T05FU0V6c3E1cG5zVHNCUXV5a3NCM1V6UENFN1dwRno0ZG05Rnk2cVZtbWNhQ1BsWHZsUTJzTzV0OUNJejRwSXJoTXctbi1va1J6LU1vd9IB6AFBVV95cUxOb0FsMjRvMGh0ano5b0VBQUstbGNNMEJVMmRNZmdCYXdSY0FEMDNWUkIyQm13R3dpVG01U3MzY3IwaklqcHd2cFNvQl9aNmlNUy15UVkwRENHQnBfMjA3VFNFQ2pWOVdtZzJ3MHZPRUhJWFFkNnFEQlBReF9YT3RRUGY0SW9IZjZKWF9JU0FMVGlxb1FMd25hWnh6NVY5R3VSZTBRRWFxSEZQcm1KU2Yxai1LdVRvNWczbUlzZ0xQeHJnOHpyRnVuRlJqOFNpa1hlMHEwM3Z6QnA0d3NEVG51TlBjNm40U3Bf?oc=5",
-   "when": "2026-12-15T22:10:57+00:00",
-   "tone": "caution",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ3QyUjI2ZnRWcl9lbk9ZMXc1Ui10Tl9qWWY0S0szV1VRUWdQWlFEOWJSREIxVmpyXzNvbnpVVnQtcHBFOTdSTU44MEZ3eUJvNE1OYm9JMGFpSFFQbkVUSkJVa3JSM0oxUWQ2bXZBcTVsUXdTa1dXMC0zcGVnaTduQkdpTDQ3Z2FQSUpGOGZBbFVBS3FhOWFOMXAwN0RXWW9UY19nNGNGMDdBRnIySkNxSDB2Q3UyRWpnVFVtS3BEZWlUZ9IB0AFBVV95cUxPTUNiSkFLdUZZUlozcTExa2szdkZ6ZjFlVlJtT3I2b0VCb3lrSG52MGx0YXhDa0QtM0JjWWx5cnZHN3h4bG4zaExINS1Xd1N3SWVxSVVkUnRMQWF6MHRBYUhMakNzM3ZkRk45SGNJZEFhaXEzdmVrei15Ui1EV08tM2FEOHlzeFA3NXNqZVk4OFd1Z1dlcmNkSV82QWxDemM0c2otTFFmVUVqMUxRQ29oTXNvV2F0MHc5RExYck1yMHJvdkJ4Y1VGcExFMTAxbXlI?oc=5",
+   "when": "2026-12-15T22:47:53+00:00",
+   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -231,19 +263,19 @@
    "also": 0
   },
   {
-   "id": "nc7aa453d2",
-   "title": "Blow of the machine in Rio de Janeiro causes damage of R $ 572.6 thousand to foreign tourists",
+   "id": "n5c18cbc48",
+   "title": "Samba Museum becomes a public utility institute in Rio",
    "summary": "",
-   "original": "Golpe da maquininha no Rio de Janeiro causa prejuízo de R$ 572,6 mil a turistas estrangeiros",
-   "source": "Gazeta Mercantil",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2U2Szh5Qmt2aFR2TktrMjFIUE9BZ2RXUkZISmhyaHh1Znp4Z0dyUWExRzRLd3owY3hPaDM4Rl9wWHduRHpreTJDSW53TWVVVXRIcGhTOWwyNzhFU1d4c2JhZy1LbWNDVmFfcjVkQ1FuTVZwV3E1ZWxKZG1PVHl0Wjh4aVQ?oc=5",
-   "when": "2026-12-15T20:49:29+00:00",
-   "tone": "bad",
+   "original": "Museu do Samba se torna instituto de utilidade pública do Rio",
+   "source": "VEJA",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGZRNTlZZUlXTnBkRXVtY2tCSnE2NjZtcjVrQ0ZaMl84cFdXN25aUkRpOUR5M1JIMm5zNldFX2JyOEdLRk9YNDZBOHNsVDFwaDRjZkVXYnRRUE1Lck5zZ0pka2x0WG90VEJGekJwaVlxNVlHelpXd1ptRnlac2pPSUpOdVJwajJSX3NFMkJTWTJGMW9EcjZzTU1ZQ0pRZw?oc=5",
+   "when": "2026-12-15T21:30:14+00:00",
+   "tone": "caution",
    "grave": false,
-   "crime": true,
+   "crime": false,
    "areas": [],
    "translated": true,
-   "also": 4
+   "also": 1
   },
   {
    "id": "nfa7d2fffc",
@@ -342,53 +374,6 @@
    "also": 0
   },
   {
-   "id": "n867b394c4",
-   "title": "MetroRio starts sale of passport to Rio New Year's party 2027 in Copacabana",
-   "summary": "",
-   "original": "MetrôRio inicia venda de passaporte para o Rio Réveillon 2027 em Copacabana",
-   "source": "Riotur.Rio",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGFQaVIzZU83dWRpSjNOYXQwc1pqcF9vZExWTDlOdWN6R05VM2xlbW5kNWhRRkJFZ1FJT0U3YVE5YUNES21wcWtGVVYyQW9Yc1lQQWYzOWMtQmhzdUFldDB2Z2tvdlozdG1VbTFqZGFsRjI1TFZFaF9WMUFjY0EwaFUwYzN3YTNfQjZJYlYwQUxOMnRXTnRubzkzMDZ6M3ZWVXd0SmRQTXU?oc=5",
-   "when": "2026-12-15T18:51:45+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 8
-  },
-  {
-   "id": "n7db7af212",
-   "title": "Hotels in Rio reach 80% of occupation to 15 days of New Year's party",
-   "summary": "",
-   "original": "Hotéis do Rio chegam a 80% de ocupação a 15 dias do Réveillon",
-   "source": "Panrotas",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzE2RmRmZDM1bXpVRWMxNjN1NmhIVEpHQVUxaXRtbGY1bllqWllPRmUyZXNtN1RfeUJveVpLWDRSMk1fMF9XQ2dXeUJ4QVlDY1lFVUpIWUlMWFIxQ2FEN1c1VzBwTllndmtsdUJUMy1iLTlTcjZLd3VaS1p0c2RBT0ZZWTFzUHhGVjAtZTc5bzNkTmZCR242RHpRYnNOaFlDVWZ1RXV3WEhpMDh2eFhZb3FuNHFFYVpEMGJHZm9LSHNaV3R0?oc=5",
-   "when": "2026-12-15T18:04:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nf8655b67a",
-   "title": "Jesus Luz realizes dream and promises to mark Carnival 2027 with premiere in Grande Rio",
-   "summary": "",
-   "original": "Jesus Luz realiza sonho e promete marcar o Carnaval 2027 com estreia na Grande Rio",
-   "source": "www.portalviu.com.br",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVQ4N0J5bmtWM2VmQ1I0Y3BLd29BcWlPSHBwbm1uZFBmcWY0dkhQcG9MQWR6WGZCMDc4V0lnR1o4aFRIY2FPRldhWGhLbENxMWt0T0hOQXlObWEtaEVjczBCUW13WFp4cGItY3NLLTNqSkZpNjd2bmFWc1pWR2Z5dEotUnRiZw?oc=5",
-   "when": "2026-12-15T17:45:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "nb63f0312b",
    "title": "GCM recovers wheelchair from UPA Leblon stolen by man",
    "summary": "",
@@ -406,19 +391,21 @@
    "also": 1
   },
   {
-   "id": "ne176f4185",
-   "title": "Tourist pays R $ 44.3 thousand per drink of R $ 20 in coup in Rio de Janeiro",
+   "id": "nce1e32fee",
+   "title": "Socorrorist found dead in Copacabana suffered from epileptic seizures, says family",
    "summary": "",
-   "original": "Turista paga R$ 44,3 mil por bebida de R$ 20 em golpe no Rio de Janeiro",
-   "source": "Por Dentro de Tudo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjgtQUQzcEwyUzcxMGFPQlhJT3RMMFBHZ1NRdmp0eE1ZNkFVYzczZ2ZER2JKcUFpQ1dRU2h5dFZBMnpjWWNVTXlsbGlydHluWWx5ZlFKa3pGd0k0dHJ0eml6U3BiNkZaRFZoYVc1QTFoQTJJZk5DUi1DRThmN2JvOFl3VDZjZ24yRU5pUnpSUWhkZGpta1d2ajVQSm01OHJpRGc?oc=5",
-   "when": "2026-12-15T14:00:00+00:00",
+   "original": "Socorrista encontrado morto em Copacabana sofria de crises epilépticas, diz família",
+   "source": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGdIb0dHSGpmSS1Ud3Q2UWtib0RUa1FMcHRUSGNiNFBvY2dNR01UNUNEUElrOUtVV1dXX3hLdWhXVkZscXFyR0wtNzJ4OFZyZnplYTZtYlJtLWZVRFMyZkJOSlh6QzEyamUyc3lYNVNGOWEtWXI4TWxhNEtyQnBHbHI1U09SNUc4RE5pYTFaM2VvVldENEhFNGZxY3ZpZ2ZPOHYxWXJkX0NFNkhyekZNcmJ3SllZMnlVM1BNZUY5MmZHX3h3dzM1Vw?oc=5",
+   "when": "2026-12-15T11:35:15+00:00",
    "tone": "bad",
-   "grave": false,
+   "grave": true,
    "crime": true,
-   "areas": [],
+   "areas": [
+    "copacabana"
+   ],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "n6102f406d",
@@ -436,6 +423,36 @@
    ],
    "translated": true,
    "also": 0
+  },
+  {
+   "id": "nb231ea0c6",
+   "title": "Tourists from 22 countries are victims of coup of the machine in Rio and damage reaches R $ 72.6 thousand in less than two weeks",
+   "summary": "",
+   "original": "Turistas de 22 países são vítimas de golpe da maquininha no Rio e prejuízo chega a R$ 72,6 mil em menos de duas semanas",
+   "source": "Gazeta de São Paulo",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWRZYjM0enV0TzdHSGlMRHpwZGN2SXBjeHNCakJmYm1xaGFDd1NfcjZyZ1lkNGJIUzJkZ05OM05mOVpqSFRDTWMzWnpGR3J3R3F4b0xFdWNIUkRzbUlUcjl5cmtldjRpNWU4UHNoc0FtVlpIUnFpUU5XNnd1TFVPNFRja1dnbGdOY2lDcnMwam9sOHQ4UjYzQ2kycEdqZGphdXVndzA3dXFpLUpPYjVMNjNOaXA3SkpjUngxcHhRcFByb2J3M3lYMVRsM1RwZTZVeWNiN0RsU0gwVF9ISUJYc2tFMXNiOUh5?oc=5",
+   "when": "2026-12-14T17:30:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "na19298f34",
+   "title": "Drink of R $ 20 per R $ 44 thousand in Rio; coup da maquininha lesa 42 foreign tourists",
+   "summary": "",
+   "original": "Bebida de R$ 20 por R$ 44 mil no Rio; golpe da maquininha lesa 42 turistas estrangeiros",
+   "source": "Bem Paraná",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDl4ZlRoZGprSlRRWTN5STZzblkydERGYUNkbkJSX2xBS3dtY3c4Z2IzSXpJX1BNcXNqZmRCYzQ0MFRndS15UlRFUkVKNWRBaFVYMWZ3WnNlUUNyWnZ5WS00VHhMZzJJblFteDR0YVhob25Kcm9TTG9VbzJQOGVrLTFjQjhXZEt6MkhJeTAtdl9Bb1ZxOXdEdjZzb0s3Ui04Q19Uai10NWw0bXVZZlRqcnk0bXUxSjNSLS1WUnUxc3Y1c0VuanJnODhB0gHPAUFVX3lxTE15RVJ3RVJJT1JWel9qTTFSS3hoRVNROEItTkpSOUg4VS1yUUVDcnpvRjA0TEttM3dRZ1JvR3k4NHJhaEc1TmRIUG1nVHRCMGpwVEJGUThFS3A2eFVyaV9fSHctdjFZeklqbWVOVGNiWnJ2cDVvSVRyOEtVVEcxODlBWVFoMVJGdXdxNjZhWWlWMHZpSXJnVXY0Vm9mUlZUX3hlUVVmaHNqeUNPRVlod29TeHpWVVZPeUJIaDU2T1lmeVRRaVNwaml0WTM5aEVFMA?oc=5",
+   "when": "2026-12-14T10:55:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 1
   },
   {
    "id": "n222dd0f42",

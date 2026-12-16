@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:56:26.305195+00:00",
+ "updated": "2026-12-16T06:43:17.037244+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2026-12-16T04:56:26.303741+00:00",
@@ -27,6 +27,26 @@
    "previous": "red"
   },
   {
+   "id": "copacabana",
+   "name": "Copacabana & Leme",
+   "bairros": [
+    "Copacabana",
+    "Leme"
+   ],
+   "score": 67,
+   "computed": "orange",
+   "trend": "up",
+   "why": [
+    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
+    "16% more (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "4 crime reports in the news in 14 days"
+   ],
+   "robbery": 539,
+   "theft": 4302,
+   "previous": "orange"
+  },
+  {
    "id": "centro-lapa",
    "name": "Centro, Lapa & Port",
    "bairros": [
@@ -47,26 +67,6 @@
    ],
    "robbery": 3699,
    "theft": 9140,
-   "previous": "orange"
-  },
-  {
-   "id": "copacabana",
-   "name": "Copacabana & Leme",
-   "bairros": [
-    "Copacabana",
-    "Leme"
-   ],
-   "score": 62,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
-    "16% more (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
-   ],
-   "robbery": 539,
-   "theft": 4302,
    "previous": "orange"
   },
   {
@@ -112,7 +112,7 @@
    ],
    "robbery": 954,
    "theft": 2416,
-   "previous": "yellow"
+   "previous": "orange"
   },
   {
    "id": "ipanema-leblon",
