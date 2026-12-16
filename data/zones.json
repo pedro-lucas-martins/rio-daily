@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T06:43:17.037244+00:00",
+ "updated": "2026-12-16T18:11:23.835627+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-16T04:56:26.303741+00:00",
+ "shootings_at": "2026-12-16T18:11:23.834193+00:00",
  "areas": [
   {
    "id": "barra",
@@ -13,7 +13,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 77,
+   "score": 76,
    "computed": "red",
    "trend": "up",
    "why": [
@@ -33,7 +33,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 67,
+   "score": 66,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -56,7 +56,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 64,
+   "score": 63,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -101,7 +101,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 52,
+   "score": 51,
    "computed": "orange",
    "trend": "down",
    "why": [
@@ -121,7 +121,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 40,
+   "score": 39,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -290,14 +290,14 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 13,
+   "score": 12,
    "computed": "green",
    "trend": "down",
    "why": [
     "270 street robberies and 900 phone or pocket thefts reported in 12 months",
     "50% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 270,
    "theft": 900,
