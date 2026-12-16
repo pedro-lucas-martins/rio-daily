@@ -1,18 +1,4 @@
 {
- "b24f7c19dc": {
-  "when": "2026-12-01T13:47:00+00:00",
-  "areas": [
-   "ipanema-leblon"
-  ],
-  "title": "suspeito de furtar celular e localizado com ajuda de cameras em santana do ipanema"
- },
- "e88959dbda": {
-  "when": "2026-12-01T13:57:47+00:00",
-  "areas": [
-   "copacabana"
-  ],
-  "title": "adolescentes sao apreendidos apos furto em farmacias de copacabana"
- },
  "20cbb45b6f": {
   "when": "2026-12-02T10:44:09+00:00",
   "areas": [
@@ -152,5 +138,19 @@
    "centro-lapa"
   ],
   "title": "funcionario de autoescola e atingido por bala perdida no centro de duque de caxias"
+ },
+ "6102f406df": {
+  "when": "2026-12-15T11:16:00+00:00",
+  "areas": [
+   "flamengo-catete"
+  ],
+  "title": "clube de tiros e invadido e roubado em laranjeiras"
+ },
+ "b63f0312bb": {
+  "when": "2026-12-15T16:11:00+00:00",
+  "areas": [
+   "ipanema-leblon"
+  ],
+  "title": "gcm recupera cadeira de rodas do upa leblon furtada por homem"
  }
 }

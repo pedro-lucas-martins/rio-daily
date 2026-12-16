@@ -3,15 +3,15 @@
  "barra": "orange",
  "centro-lapa": "orange",
  "copacabana": "orange",
- "flamengo-catete": "yellow",
+ "flamengo-catete": "orange",
  "ipanema-leblon": "yellow",
  "sao-cristovao": "yellow",
  "recreio": "yellow",
  "maracana": "yellow",
  "tijuca": "yellow",
  "galeao": "green",
- "lagoa-gavea": "green",
  "botafogo-urca": "green",
+ "lagoa-gavea": "green",
  "santa-teresa": "green",
  "rocinha": "unknown"
 }
