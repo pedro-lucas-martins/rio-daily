@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T20:08:54.136592+00:00",
+ "updated": "2026-12-17T00:59:36.544193+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-16T18:11:23.834193+00:00",
+ "shootings_at": "2026-12-17T00:59:36.542678+00:00",
  "areas": [
   {
    "id": "barra",
@@ -84,7 +84,7 @@
    "why": [
     "1,345 street robberies and 1,403 phone or pocket thefts reported in 12 months",
     "11% fewer (weighted) in the last 3 months than a year earlier",
-    "14 shootings recorded in 30 days",
+    "13 shootings recorded in 30 days",
     "1 crime report in the news in 14 days"
    ],
    "robbery": 1345,

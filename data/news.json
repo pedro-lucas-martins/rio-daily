@@ -1,13 +1,203 @@
 {
- "updated": "2026-12-16T20:08:47.401301+00:00",
+ "updated": "2026-12-17T00:59:27.277103+00:00",
  "items": [
   {
-   "id": "n3d139a81b",
-   "title": "Copacabana New Year's party: pyrotechnic show will have 12 minutes, with 24,000 fires fired",
+   "id": "n7eaf88cf0",
+   "title": "Rain and strong winds cause disturbances in municipalities of Rio",
+   "summary": "The State Secretary of Civil Defense (Sedec-RJ) and the State Centro for Monitoring and Warning of Natural Disasters (Cemaden-RJ), are following the situation of the cities fluminense hit by the storm that began on the afternoon of Wednesday (16), with storm, wind and falls of trees in various municipalities",
+   "original": "Chuva e ventos fortes provocam transtornos em municípios do Rio",
+   "source": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio",
+   "when": "2026-12-17T00:22:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n2721021e8",
+   "title": "TO LIVE: Act 50 years of the Lapa Massacre",
    "summary": "",
-   "original": "Réveillon de Copacabana: show pirotécnico terá 12 minutos, com 24 mil disparos de fogos",
+   "original": "AO VIVO: Ato 50 anos do Massacre da Lapa",
+   "source": "Viomundo",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2tZTmoyS2pQdndvcVRmOHRSSk05azdwQWIyRWtQQzBSbERVejA4ODNnTXBaQ2FRVGc0Tm0wSmxEN3RnVVl5N3d3Wkt2MlpUSGtxa0FpcnJnZ2pudlN3Q0EydTMxY0JRbFRTOTd5NTRlT0RRb1Vub0haZlhYOVJEME02QnJQcTJU?oc=5",
+   "when": "2026-12-16T22:36:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n9979a47c1",
+   "title": "New Museum of Image and Sound in Copacabana receives international certification of sustainability",
+   "summary": "",
+   "original": "Novo Museu da Imagem e do Som, em Copacabana, recebe certificação internacional de sustentabilidade",
    "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX016SHd1M1ViQzNsOENTZjdMN1VxQnFXWWxkVFpORkFXZk10aEdaZzJLUHI0MjFzS0lmN3EyZndsdWNISTZ0RE1xX0E3RVNyZnd6N1J2Wl9uVVBYQWswY0RtbDhYZWdEUzNBSUJldldEcUdtZkVrRW1HTUR3a0hQSTNmb1JIQXBNSFhkdjRtOGFWNUFhcWw5T2pEOVVac1NwQTFQQjhVOTU4TWNEUXNLOGN3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObXNFT25RUldjQTVtaEhZMGV4elp2ZXJzRDZBVUdreXROdTVJR3pEeElIdXlpckJSSTJ3cEQxWUZIbTRfLXVlTkh4c1hjdk1hZF81eFpBcWlOV05WTXRVNzN0M0Q1R0RJZEc1RFZ5QnVRTEhLVFMtYWVDa3dlcjU4VkowSU01Qm5nYnp6QnJWcEVaVU1LZ3lqOS1raWRVVVE1ckt3T0VJTGJzYS05YlI2REY5QWlfb3pxVWJEWVlVdUtmT21XcnR1dXUxOUpRSmZ0MUkybDJNekxhVXVwXzV4NGloNjRPeXNVaXdlNFpmOVkyMW_SAYICQVVfeXFMUE5IVXk0Z25jb0U4SGlEZDRMOF8tclhJTlNVTHh3djIwSGdfXzFfUXh4QUg2SmdaUkhHLXRZcXlxMDNWUndPWVFVT29rRWM5TzRudHUyN291bnExc1MtWUxsRVc2UFBwN1U3Tmdhdld0Nl95WGU0ckcwLV91QTN1N3ZRYllTcnpxaEVNTEsxekhNaWVfN21Xb2xBaDczeF9GVzk4T0tZbmRGNEkyX0FCcG4wYVhobERTeS14cHVuck1FZFVqUVNZNGRWZDEwU1ZYVGxYbjhWWVBxY19ZTVZQS0xQS0hqcHZtVm5LckhoMkIwSHVOM3h1RF9Eb3dQX2RlN1ln?oc=5",
+   "when": "2026-12-16T22:33:55+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ndc5c3bd49",
+   "title": "Rio received 2 million foreign tourists by October",
+   "summary": "",
+   "original": "Rio recebeu 2 milhões de turistas estrangeiros até outubro",
+   "source": "O Repórter Regional",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2hldVNYTHRLZUljeTFEejRkTTJKbnZ2Wk9DSmNiRzJ5Y3JScENMRlA1T2twdDBXY2VudmhFdWlCVzNuMkZQLXdzX1N4b29NejhhV183OVp1Vm9CWXY4LWVkdGZ6OW5wcHZ2OGxKTC1ET2hhLUg2azBGNnpiMktKMFc5V09hLXV0OHlqRGltOGZpcnRMZEtSeGJfYkE2NUIwQUY4UFJ6MHFXS0MwSGhj?oc=5",
+   "when": "2026-12-16T22:26:41+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 7
+  },
+  {
+   "id": "n969b88048",
+   "title": "Casarão de Afonso Arinos will be transformed into a museum in Rio",
+   "summary": "",
+   "original": "Casarão de Afonso Arinos será transformado em museu no Rio",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOE1QQ3g4SV94QWhKMnA2WUdLVFYyYXVNQjdkcnoxdnFxZXdJOHA3bzBFa0kwSFhXTXFVOGlTeGJuRm90UmJETDJZQ3JBd0ZxZGVkcTdTX25icWQtTkpOS19YbHZ5NXVYR0NzakhjS3R6OXdmYjhvUXVlWHdOLUdQanlwOVhjUjN5dXExOUw2ZDRHQ2FsVTRuUG5ZYU9DRzdqRnFrYTR3UFlfazRRWGJ4X2YwWW82UDY4Q1VUTmFOQzVTT1QtOGtNb0diZ1lWeXBi?oc=5",
+   "when": "2026-12-16T21:31:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n907e0a737",
+   "title": "Heavy rain hits RJ cities, and Civil Defense issues warning for storms",
+   "summary": "",
+   "original": "Chuva forte atinge cidades do RJ, e Defesa Civil emite alerta para temporais",
+   "source": "oreporter.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVd2Z2YWp2ZFE2YVNBV2pKSjNZa1paY3pYY1VOTXZrNjkySDFWUVNwXzhiZXNoVml2ZmpnOHhHU3g1S2JPcWVJM0RPMGlxbTVPbzVfLVMyekEtN1JheE5ZWFhZNWs5djNmLXhFVjFfTmlrZXdtZy1r?oc=5",
+   "when": "2026-12-16T21:27:24+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "n8913c45fb",
+   "title": "Video: storm hits Rio and leaves flooded streets at various points",
+   "summary": "",
+   "original": "Vídeo: temporal atinge o Rio e deixa ruas alagadas em vários pontos",
+   "source": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejdNdGVWRW95WVhySUxzbkg2OWdFcjMxNGhEMHgxNFRoa3BhZ1NjTlMwUGlRd19Mc3V6dXJMN1cxbWs3UElPWXRfUURFVXJwLURral92aGxMZm4xR2t2MXFTbzNOanJQZy1KVFpLMHlyd3F2ZlhzQjgwd01OcmxkT0VwaDR3NUNDQ3VYUGJ3WEVQNU1CUW1yaWZtTEM1N2VwNDlQcno3VHk5MjlPak1pYzBsaUhtZWNhMWh4R0ZJVdIBxAFBVV95cUxOMzBrX0pMZ0NZU3ppNS1sWXlNYlRRSTJXcTlFWEE4YkdBYV93WDU4dFJiUi1RcEcwN0JGVWZPQlJCX1dXUFFfNUFDU0tKTVlHTU9GY1BTV1ZkQjNzcS1jLTdJM29ZelRMMjdDSl9NUHpjeG5ramVna0p1dUtLN2d2R0VtbTdDX015ZUhyZk1WZzFBMUNYT05iS2FOUURDcS1RMk5UVUJfRVlra0hNNDZxSy1yWXd3OHlLeURXMTZxY0VxQy1l?oc=5",
+   "when": "2026-12-16T21:08:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n300793e42",
+   "title": "PF seizes about 6.5 kg of gold in Galeão (Rio's international airport)",
+   "summary": "",
+   "original": "PF apreende cerca de 6,5 kg de ouro no Galeão",
+   "source": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mM2dzS1NlZVp3RUwzNkRWbHJyODBfWDNVbHk0cnEwdnB6SGlGZ2ljVFFKaXdBdHBFbU9nNHhvcTJaUTgweXNRVUZMdFdCVm9iRjNOeWY5cUJ3V1ZZcDE5SnpwU0hOSVBlNnVYdEVDdUxTS09vd1QxSXBfdnk?oc=5",
+   "when": "2026-12-16T21:01:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n96e8ab079",
+   "title": "Rio: Simone brings the show “What Woman Is That?!” to the Flying Circus on January 22",
+   "summary": "",
+   "original": "Rio: Simone traz o show “Que Mulher É Essa?!” ao Circo Voador em 22 de janeiro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYklTNVc3NFc2TUJETHRMSzczU09EaXplMWVFdWdRU04ycmZHWFNHSEJ0NnJHS2VOTDVXTzJDMDBqZFl3MWdyc2p1dkQwaUhaLXpaM1VpUC15LWpsNXFTUXZXclJPblZXSDVPSGc2SmNZNjIzYVV5UGh0a2Z6dDc1dWdaSHVZeVBBaUhydDdxRUFrQQ?oc=5",
+   "when": "2026-12-16T20:53:45+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ncd6eec33c",
+   "title": "Brazil: Federal Police holds three Chinese women with almost 6.5 kg of gold in Galeão (Rio's international airport)",
+   "summary": "",
+   "original": "Brasil: Polícia Federal detém três mulheres chinesas com quase 6,5 kg de ouro no Galeão",
+   "source": "Prensa Mercosur",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNkRUb3oyZk1vb21Ja2FPSXNkNFFnNTkzbjkzZUplNGNWaGNoQWdZcHlkWVo3Wm9qRnI1czMwRXdRMHdEajlVZDFWdGxPZndLLVN6QzBkU2ZmRm5EcmJERzJPdmstcTNLWG40NXpjMUpqcGtPcHJlSHZzdHhnM2NuZ1pIR29XYjhuZmNWZ05sSERGd3pBQmNPWTVYaG1nZmt4Y1ZzeXdHVTl5NmdVTXduS0phckxDZXZNQTVRM1NYV21JQQ?oc=5",
+   "when": "2026-12-16T20:47:36+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 8
+  },
+  {
+   "id": "n518091ec5",
+   "title": "Capital of Rio de Janeiro reaches 39°C and maintains heat alert level 3",
+   "summary": "",
+   "original": "Capital do Rio de Janeiro chega a 39°C e mantém alerta de calor nível 3",
+   "source": "www.meteored.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnl4N2pURHgxNmpYN0REOHNnU3ZlTkFsWjVycDQyNTJncWZ3M1JSU0JEMlhzNmhQLU0wQkJRTjhXZWE3VkszWmhJcHB1SjVVS3NGLWwxQ044SUVxTmFIOTE5Y21YUVBpc2dTb0EzSVNTME5rY3NsVWdsT29kaHJyN0I2NmRhNnNaTE5WeUxseXd1Ny05Tkd0Z3BrRl8wUk1nM19IN0RjRTNXMl9UNmVYQW0tOTBSZ1ZjdVM0ZlduNUY?oc=5",
+   "when": "2026-12-16T20:46:03+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "naf7d694ef",
+   "title": "HBO Max reveals details of the drone show inspired by ‘Harry Potter and the Philosopher’s Stone’ at the New Year’s party in Copacabana",
+   "summary": "",
+   "original": "HBO Max revela detalhes do espetáculo de drones inspirado em ‘Harry Potter e a Pedra Filosofal’ no Réveillon de Copacabana",
+   "source": "EP Grupo",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNGg3RXNDdV9NZkFjNlYxRjhOOE1vSFk1QlRhYk9jN1RfQjdRT3ZaX01xOHBlX3M3ejhCYzNsdHNYUjdlVEhlSUFfUHVxWmt5WTc4RkFzeGNKVVBpeVlFdHlWaDdTdXViVmVpN2Z4YWRzeU42Vl9KS3pvRnplYUVlUlZyV1RoSzFWVlNmOGVsQW85NFo1ay1rTTJ2NW9JR1piRFd4WVYzTlZKUF9pd1BFLWtKMzBOYktiQmNTc254ZUJBQ1JuT1Bza3NQWm05LWx1OEtnU0NvMkpCY014?oc=5",
+   "when": "2026-12-16T20:35:44+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "ndbf81a058",
+   "title": "Copacabana New Year's party: pyrotechnic show will have 12 minutes, with burning of 24 thousand fires",
+   "summary": "",
+   "original": "Réveillon de Copacabana: show pirotécnico terá 12 minutos, com queima de 24 mil fogos",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX016SHd1M1ViQzNsOENTZjdMN1VxQnFXWWxkVFpORkFXZk10aEdaZzJLUHI0MjFzS0lmN3EyZndsdWNISTZ0RE1xX0E3RVNyZnd6N1J2Wl9uVVBYQWswY0RtbDhYZWdEUzNBSUJldldEcUdtZkVrRW1HTUR3a0hQSTNmb1JIQXBNSFhkdjRtOGFWNUFhcWw5T2pEOVVac1NwQTFQQjhVOTU4TWNEUXNLOGN30gHAAUFVX3lxTFBsaFIzSU5YVVVKdWtGSndaZnFkQVZxcnFxM3VYeG9fVG0zRDlabFByMHd2QU9NMFItckgwRjl1aFFldFpLMnBqS1dpcVo4VmFBYmJNRG5rNnhLd2h0clBDLUFlSnJjMUxXOGt4MTBzUTF4cXNzVGJmZHRaNjliUnp2eEozZXE3Q1JjbG9wX3Ribkpnb3NlT0dvbDhQSjNEdkZ4dGg5VmZldkE2YlNQNTZFcVJQcVlFekJJNmdyWFNQWg?oc=5",
    "when": "2026-12-16T19:16:34+00:00",
    "tone": "good",
    "grave": false,
@@ -16,37 +206,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nb293e5f5a",
-   "title": "Heavy rain hits Rio neighborhoods and Civil Defense issues alert",
-   "summary": "",
-   "original": "Chuva forte atinge bairros do Rio e Defesa Civil emite alerta",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXV5Q25md2NMQ1hsMVBtRDFjeWI3emR6bTM1SFRxcEhtbUpGYXh3VXFMZ0pjZjhCZ1RIalFKLXVWTG0zMlRlWmpuQzNxUkprM3lvLVBVVkgtOW5UOHlZcUFMMHlMZWhjYjRBVkhSWk9YS2htcm14LVVSaTRiTGFFT2ZBelBRUUs5amZQbWZmLWZJLWI3TXZlSGk4U2xVLWZ6ajdwcVBmT1N6dThPZVFiTDQ1ZEtBQQ?oc=5",
-   "when": "2026-12-16T19:13:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nfe0201708",
-   "title": "Rio has intense rain alert and lightning in the next few hours",
-   "summary": "",
-   "original": "Rio tem alerta de chuva intensa e raios nas próximas horas",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeElaTGdyUnlMWGdiZU5oZGhZeGZ6N2NZdkt1OE1ONEh5M3JRcS13djNIVjJUZzJhUEVTdFljYzdtUEtxdVRwYmEyb0xLa05fdzBPMXdfYVhWSC1YMDNxZ19sVHMya3Q4d1ZoTUhiMHZIbnd2S2ZLNzF0T0loeE1Fb2ZYbXpqeGR1VmE2VmItZmxmMGRXZkpSek1nalJxSkQ4WXFxYldvRllNaE95WS1GSnJR0gHAAUFVX3lxTE4ySWRYZ3gyeFl1ajBtemNHWGRKYTVfY3l0ZkFwa1NjRjI2WmdqWW9jZGNwR1JKYWZRaGVQZ1ZYc1JLS0lhdnhXVDY4Mm9mSG5YRE5mVndTLURHU2c2RFJxVzFiYWdpc0FtSHRDMVhud003RGZlVFlGdXpVSFdXTVgtcmxjWEJzWTBzcExOSWVZVGNkWlVyMk16M2oxYXRGWkhIdWVtZ0tlU3pnVjlwODZCRnRUMGFJcFdTUWd0U2FyMQ?oc=5",
-   "when": "2026-12-16T19:11:49+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
+   "also": 2
   },
   {
    "id": "na0bd0e6c0",
@@ -79,36 +239,36 @@
    "also": 0
   },
   {
-   "id": "n9feb6112c",
-   "title": "Heavy rain with strong rays and winds hits cities of RJ; Civil Defense guides residents to seek shelter",
+   "id": "nae4504c7b",
+   "title": "National Library opens exhibition Brazil-Sweden in Centro of Rio from December 18",
    "summary": "",
-   "original": "Chuva intensa com raios e ventos fortes atinge cidades do RJ; Defesa Civil orienta moradores a buscar abrigo",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejJSVlRVeUpUdnNONmNxaDc1X1dHUERZQTdMQjJJdDhuM1dleUFKb1NFOHBXRHdENDVwWThIakNTYnBrN0VCY3ZoZmtRT3luenFMeVotNVdZOTdGX0plR2hNMzEwSGhJMjBLb1o2MGxKUndwZlQ0ZzlDSktXdDJLTnlMNUFtQW5ScERnNlFZVV9KYmw5cXJSWDFjRHhaZGx4cVZBNHY2RHR0eVJK0gG7AUFVX3lxTE9NbWdvRk1OR3NxZXZPOGVoUEp6T1h3VldMc0Naem9VTVlYc3VWMThvTUZlalFSU0F1NGN6U29CQzVrRURtTUE4YkxTekVHQ0NkV1doQnZRaVNKUS1JMHB5MC1EVHRXZ3RKT1NqUXZyQTQ4NkhuTG1wQkdLOHVGaUNzcmdseklEQWZzN0IxREpwcFdFSXJYOXFWOWJQWXNWbWtVd29PclpiUzVjLUJ5MWVQSHlJdjZ2X3FCU0E?oc=5",
-   "when": "2026-12-16T18:34:30+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n42bdfc730",
-   "title": "Copacabana New Year's party will have drone show inspired by Harry Potter",
-   "summary": "",
-   "original": "Réveillon de Copacabana terá show de drones inspirado em Harry Potter",
-   "source": "tmc.com.br",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnk3bW5yQjF0RDRfcnlEUEdnWnZ2ZmRvQm96OXlKVkEyMng0NUp6azYxZVZlSlh4cUh6bms0OWlDTEtqMHd4bzNzYThfaVp0WHNaODFNZWRwSVBFdFZFb29neEtid3gtVXNxcTZlLVJGZlpKeWN5VUZoMjctRVhRUnR0eGtSNmItbE9CQmtIOWoxbmVmcThxd1ZsOExEM2xVbk01eW5tRQ?oc=5",
-   "when": "2026-12-16T18:27:04+00:00",
+   "original": "Biblioteca Nacional abre exposição Brasil-Suécia no Centro do Rio a partir de 18 de dezembro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaU5UWG1SYnJROUJhUVU1UWhtRzM4cmRMY29zZXpsX243dV9Ka3c4RWRaVXJYUjN4XzAzWHRaSlhvVVNKM2MxLUt5UE5GVmJXQ1BfSFl1bXlTa1l4VE1yeU1PeWxGS2JBenJBU1pUbkpJaExnMzVDa0lWQ0ZRaWhhaXMtMC0zVTdrTUloWlVQQWU0U1J4aDJpZ3JHRWQzVllVWTkzZWRTUDdnZW9SOUYzTjlhUzdRVWhL?oc=5",
+   "when": "2026-12-16T18:39:05+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [
-    "copacabana"
+    "centro-lapa"
    ],
    "translated": true,
    "also": 0
+  },
+  {
+   "id": "n1b94d690b",
+   "title": "Rio: Bloco do Silva in Funding Progress opens the Carnival climate on January 9",
+   "summary": "",
+   "original": "Rio: Bloco do Silva na Fundição Progresso abre o clima de Carnaval em 9 de janeiro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzVWQ1RBVnU5bkw5Q0lvNkNJeURkLW5pU0RUMjNwSzEzcDFSanlBX0RPQmNjMWRnMlZYcVJNYnRIYWNGeHRXTHBzMkdHclptZ2pESUNFc003Z0k3M0l2dXFQOC1wazdXU1R0bUJudWJJMFhJeWJwTEhkOXh6cWVXTnJILXF6M0N1U0hj?oc=5",
+   "when": "2026-12-16T18:24:57+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
   },
   {
    "id": "n0c3401bee",
@@ -143,28 +303,13 @@
    "also": 0
   },
   {
-   "id": "n6c1e2ec91",
-   "title": "Photographer depicts indigenous resistance in the Museum of Tomorrow",
-   "summary": "",
-   "original": "Fotógrafo retrata resistência indígena no Museu do Amanhã",
-   "source": "Jornal Brasília Capital",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkJVbjZNX18yT3VtX01iLTFJSlRNbDVaZC1oa29tLU1NNWNQRXlueENzUnlQSnQ3Q29ENkV6S3pqcWQ1N080R2dFQjNsMHBXUmlwdmdzdkxhQy1jNmNuMFUxUk93VDgtTk50TFI1SEItNnhWRnZuVkxzSnV4czAtVkNTY091dzkzX3lZbG5CN2RQazdYckNkMw?oc=5",
-   "when": "2026-12-16T18:05:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n81c8a2967",
    "title": "Rio Metro opens sale of special tickets for Copacabana New Year's party",
    "summary": "",
    "original": "Metrô do Rio abre venda de bilhetes especiais para o réveillon de Copacabana",
    "source": "Portal Tela",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTJnNFdTZjlRQlAyZ0tNb0JlM2tFcXY0ZDdsbFp5M2MwZEszOVczcWtVQ1RWYnFFQ0tkRzRQM2tnTmUxREVRTjBpUkM4M1Fvd1FHMVVZcFBxY2o0SDFEMi1pUE90d290ZUR3N1lNLUNHdWZQNEI3amJMUVNmVkctWlFSaEdqUFNYYWh2NQ?oc=5",
-   "when": "2026-12-16T17:58:40+00:00",
+   "when": "2026-12-16T17:57:46+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -172,7 +317,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 20
+   "also": 21
   },
   {
    "id": "n79e88ca08",
@@ -190,66 +335,6 @@
    "also": 0
   },
   {
-   "id": "n623c659c5",
-   "title": "Ten buses are vandalized on the back of the beach in the south of Rio; loss is R $ 20 thousand",
-   "summary": "",
-   "original": "Dez ônibus são vandalizados na volta da praia na zona sul do Rio; prejuízo é de R$ 20 mil",
-   "source": "R7",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWVkMVRKVm15R09USXJ1eThpRjQwZmQ1QVA1cDBYWXFxUmlKSWRiM0s4a3F2SFVFZ1h0LXVmVHd6UEpCU2NJTVRIaFU4WUdqR2FYOUhJRWw1UFhPbV81a3djWC1qeDlXcDYyck0tZEdLZlhxNm9EQmZ3VlE1RkxxTHc4alhyaUNKY2pKc3J2WE00TlBtNFAwcmJGdW8xTWF4ZklIaTVFU29zeUliZ0dtYnliSjNnQU4ta0Yya2pMdndoS1VxLThTN1dKNA?oc=5",
-   "when": "2026-12-16T17:12:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n9b56b71a7",
-   "title": "Bruna Marquezine and Shawn Mendes enjoy beach in Rio",
-   "summary": "",
-   "original": "Bruna Marquezine e Shawn Mendes curtem praia no Rio",
-   "source": "VEJA",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVBkbDZIb3FtYk1pa215RFJGNmsySnFGTWZXejdJT182NVh4WVdrYXRnTHJLdXRIWEdocEY4NHFldVZlOElHMVVnTXQzc0tjZjBtU0M1Z19GLVIwNUJ1S1ZlaGd1bmswYXd4WkRZVVFvVXA2cFpHQUJKb3F1MnZpTkM4djh1UjJlZXBjYXBGRQ?oc=5",
-   "when": "2026-12-16T17:07:02+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
-  },
-  {
-   "id": "nd15b1be56",
-   "title": "Tourist fee does not prevent anyone from meeting RJ, says author of the proposal",
-   "summary": "",
-   "original": "Taxa para turistas não impossibilita ninguém de conhecer o RJ, diz autor da proposta",
-   "source": "A Gazeta",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWk4UE5Ea1Rmbmx3aDk4cFNPZVpQM2gyazFRN0pid2hZbktzTE4ycF9JUFhFZzRxRDJ0d0tPem1WMVVsVTY2RzFaUWJiRlNDZHZkaTFGUGxEdEViX3NZWmU0YU5XT1JMMGxFQjhEd0p4ci1OMkNVTDhPREZ2eXpuSFpiM3NPeFR4ZTFKS3RsYUNDdFVxaS1HQnZGVEFuU25jR3JWMEhacGlOeDZBb0pLNy1iRU5UeDVLMGY2R2ZsYw?oc=5",
-   "when": "2026-12-16T16:43:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n1b94d690b",
-   "title": "Rio: Bloco do Silva in Funding Progress opens the Carnival climate on January 9",
-   "summary": "",
-   "original": "Rio: Bloco do Silva na Fundição Progresso abre o clima de Carnaval em 9 de janeiro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzVWQ1RBVnU5bkw5Q0lvNkNJeURkLW5pU0RUMjNwSzEzcDFSanlBX0RPQmNjMWRnMlZYcVJNYnRIYWNGeHRXTHBzMkdHclptZ2pESUNFc003Z0k3M0l2dXFQOC1wazdXU1R0bUJudWJJMFhJeWJwTEhkOXh6cWVXTnJILXF6M0N1U0hj?oc=5",
-   "when": "2026-12-16T16:34:16+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n347d602c4",
    "title": "Free exhibition Arandu Ybyrá stays until April 18th at the National Museum of Indigenous Peoples in Rio",
    "summary": "",
@@ -261,38 +346,6 @@
    "grave": false,
    "crime": false,
    "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nea5f0652d",
-   "title": "Vincent Cassel and Brazilian model Narah Baptista enjoy beach in Rio with their son",
-   "summary": "",
-   "original": "Vincent Cassel e modelo brasileira Narah Baptista curtem praia no Rio com o filho",
-   "source": "Globo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWEx4UV9fdTQ4TWhvbXd2ZEJIVjFJalVaZVlHMUk3ZmsxVjRqSWI2V3R4Rkh2bDVtV0tmbXVBZFloYWhyb2t6OEQ1aTFROERpLTdBTDgwWC1nUkRFUlVDUS1OdVNZNTc2Vy1UTlJ0ZWxJclRBU1FxV2tHMFRBYTdrNFU2c0JNU0FoTHpBcE1aQlBHQ21vN1ljbnhhQTI4Wm12UnZoVmo4VWtXY3Q0STNfRUQ5dW00RGk0LVIxeV96Vk9RVWJXQkI5WjVpNFFwbTdTbEJsdV9TWFHSAecBQVVfeXFMTUIwX2QtOHRWczR2dTBDU18xelktV0trd3pNaVk1ajhUN0J1RFA3RWo1b0V1VEc3cEw3WVdPMGNlNmtfWW9ncjZ1NmYzWXlOR2w4T0k5dXFBZE1tb1V5bW1KZ1ppemRsT1lDdGNXVGFpMzR3czF2d1Ayd1AzMklxamxENzQ4X3VTdEphUlQ0elh5akZGVm85eng2bTRFVnFiRk01ZEN3TWZiWjI1ODdiQUlwYnZTaHlYN052d0o1N21RNmY2SmN1TEFMSzJxUTRKS3VIWWlWel9wdGRsd0U3TnJhdEF6ZU5N?oc=5",
-   "when": "2026-12-16T16:10:28+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nb41ec9f35",
-   "title": "PF seizes 6.5 kg of gold in Galeão (Rio's international airport)",
-   "summary": "",
-   "original": "PF apreende 6,5 kg de ouro no Galeão",
-   "source": "Real News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVk1pUTBpd1dPeGc2c3FYRzFJUFh6WUFYVFBmTUtSb1pQMTVzUHQ2RHNpR0M3T1RIMG9wLUlsQy1oeUdZNWlqSnFfaXFoZ1o4MU9CYXI0NHEtRDI5NGxpcWdHaGJkYlNQVzF0b2MzY3dTY2JMQVhGcUVobHZuYnM0QlhSR1J5c2lVVzhCM0hpS3JSaE40eHFaM04ySQ?oc=5",
-   "when": "2026-12-16T15:57:35+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
    "translated": true,
    "also": 0
   },
@@ -331,70 +384,6 @@
    "also": 1
   },
   {
-   "id": "n4bab8da24",
-   "title": "Rio: New Year's party Smile Beach 2027 has Vitinho and Farias in Barra da Tijuca on December 31",
-   "summary": "",
-   "original": "Rio: Réveillon Sorria Beach 2027 tem Vitinho e Farias na Barra da Tijuca em 31 de dezembro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN09MUFdLaHliam9wcmFlSkctQklRbS1zd3IzZk9jM0VtcWNkSnV1N2tMdkl2T29NekxsTjNzVlh0clFkTnZYcUp1UTJPZjkzVmtnYjRtbEhOWEY3dkVER1NORjVhR1NJcXphMW9zcHJVTi1wTjFJajlfUzlLaVZyZGdhdkowRjJJeGR5OTFOSTc2S1JGc0duVFBBM01fMzRvR01OWi05NmY?oc=5",
-   "when": "2026-12-16T14:03:39+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "barra"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n803f8b2ef",
-   "title": "MetroRio starts sale of passport for New Year's party 2027 in Copacabana",
-   "summary": "",
-   "original": "MetrôRio inicia venda de passaporte para o réveillon 2027 em Copacabana",
-   "source": "OREPORTER.COM",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVpQN2l5V003T3R4TlhNNXZ0QUxLWHB2QXpHOXdlU01meGZsMFNabF9xUFMxY3dYXzBlOTFrTVBtN1FmMVQ0cVJRU1dtWTF2X1k5aDZqMEpoT2dYRHlqRHlnMDhLYVpzOGFWZXlEVEwzaUFlYURYa3NpLXR1QllFMjdsUQ?oc=5",
-   "when": "2026-12-16T13:15:38+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 5
-  },
-  {
-   "id": "nc38e81f7e",
-   "title": "New Year's party of Rio de Janeiro will put 100,000 people in gospel with Maria Marçal",
-   "summary": "",
-   "original": "Réveillon do Rio de Janeiro vai botar 100 mil pessoas no gospel com Maria Marçal",
-   "source": "Jornal de Brasília",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXhld3dUTGZ3ZzFGOXhWMEw3aEtiMklfTk1VTlVUUG9BR1ZETjFWVkdfejRHaEtDVlhEUHZsdVNNOHZtN0tuSGEyQWdveU5OUXl4eUp4ZlFRemNSa2FLWi0wZ0t2REtrSDJjazlJTzhHY3A4V01kTTU3VUFFeEM5VjA1OHM3NTAxcFdYYkp6WHVyZjR5eG5sSnZLVVh6MUNTdlNSRHR1R1d1U3lTQWM1VFVqNFNyQWFLMlZ4WU5FbGFhQmxReWxEcHR2UF9JMGQ5SUdoVzBuMU8?oc=5",
-   "when": "2026-12-16T11:34:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nc7aa453d2",
-   "title": "Blow of the machine in Rio de Janeiro causes damage of R $ 572.6 thousand to foreign tourists",
-   "summary": "",
-   "original": "Golpe da maquininha no Rio de Janeiro causa prejuízo de R$ 572,6 mil a turistas estrangeiros",
-   "source": "Gazeta Mercantil",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2U2Szh5Qmt2aFR2TktrMjFIUE9BZ2RXUkZISmhyaHh1Znp4Z0dyUWExRzRLd3owY3hPaDM4Rl9wWHduRHpreTJDSW53TWVVVXRIcGhTOWwyNzhFU1d4c2JhZy1LbWNDVmFfcjVkQ1FuTVZwV3E1ZWxKZG1PVHl0Wjh4aVQ?oc=5",
-   "when": "2026-12-15T20:49:29+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 5
-  },
-  {
    "id": "nb63f0312b",
    "title": "GCM recovers wheelchair from UPA Leblon stolen by man",
    "summary": "",
@@ -412,19 +401,21 @@
    "also": 0
   },
   {
-   "id": "ne176f4185",
-   "title": "Tourist pays R $ 44.3 thousand per drink of R $ 20 in coup in Rio de Janeiro",
+   "id": "nce1e32fee",
+   "title": "Socorrorist found dead in Copacabana suffered from epileptic seizures, says family",
    "summary": "",
-   "original": "Turista paga R$ 44,3 mil por bebida de R$ 20 em golpe no Rio de Janeiro",
-   "source": "Por Dentro de Tudo",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjgtQUQzcEwyUzcxMGFPQlhJT3RMMFBHZ1NRdmp0eE1ZNkFVYzczZ2ZER2JKcUFpQ1dRU2h5dFZBMnpjWWNVTXlsbGlydHluWWx5ZlFKa3pGd0k0dHJ0eml6U3BiNkZaRFZoYVc1QTFoQTJJZk5DUi1DRThmN2JvOFl3VDZjZ24yRU5pUnpSUWhkZGpta1d2ajVQSm01OHJpRGc?oc=5",
-   "when": "2026-12-15T14:00:00+00:00",
+   "original": "Socorrista encontrado morto em Copacabana sofria de crises epilépticas, diz família",
+   "source": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGdIb0dHSGpmSS1Ud3Q2UWtib0RUa1FMcHRUSGNiNFBvY2dNR01UNUNEUElrOUtVV1dXX3hLdWhXVkZscXFyR0wtNzJ4OFZyZnplYTZtYlJtLWZVRFMyZkJOSlh6QzEyamUyc3lYNVNGOWEtWXI4TWxhNEtyQnBHbHI1U09SNUc4RE5pYTFaM2VvVldENEhFNGZxY3ZpZ2ZPOHYxWXJkX0NFNkhyekZNcmJ3SllZMnlVM1BNZUY5MmZHX3h3dzM1Vw?oc=5",
+   "when": "2026-12-15T11:35:15+00:00",
    "tone": "bad",
-   "grave": false,
+   "grave": true,
    "crime": true,
-   "areas": [],
+   "areas": [
+    "copacabana"
+   ],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "n6102f406d",
@@ -442,6 +433,36 @@
    ],
    "translated": true,
    "also": 0
+  },
+  {
+   "id": "nb231ea0c6",
+   "title": "Tourists from 22 countries are victims of coup of the machine in Rio and damage reaches R $ 72.6 thousand in less than two weeks",
+   "summary": "",
+   "original": "Turistas de 22 países são vítimas de golpe da maquininha no Rio e prejuízo chega a R$ 72,6 mil em menos de duas semanas",
+   "source": "Gazeta de São Paulo",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWRZYjM0enV0TzdHSGlMRHpwZGN2SXBjeHNCakJmYm1xaGFDd1NfcjZyZ1lkNGJIUzJkZ05OM05mOVpqSFRDTWMzWnpGR3J3R3F4b0xFdWNIUkRzbUlUcjl5cmtldjRpNWU4UHNoc0FtVlpIUnFpUU5XNnd1TFVPNFRja1dnbGdOY2lDcnMwam9sOHQ4UjYzQ2kycEdqZGphdXVndzA3dXFpLUpPYjVMNjNOaXA3SkpjUngxcHhRcFByb2J3M3lYMVRsM1RwZTZVeWNiN0RsU0gwVF9ISUJYc2tFMXNiOUh5?oc=5",
+   "when": "2026-12-14T17:30:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "na19298f34",
+   "title": "Drink of R $ 20 per R $ 44 thousand in Rio; coup da maquininha lesa 42 foreign tourists",
+   "summary": "",
+   "original": "Bebida de R$ 20 por R$ 44 mil no Rio; golpe da maquininha lesa 42 turistas estrangeiros",
+   "source": "Bem Paraná",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDl4ZlRoZGprSlRRWTN5STZzblkydERGYUNkbkJSX2xBS3dtY3c4Z2IzSXpJX1BNcXNqZmRCYzQ0MFRndS15UlRFUkVKNWRBaFVYMWZ3WnNlUUNyWnZ5WS00VHhMZzJJblFteDR0YVhob25Kcm9TTG9VbzJQOGVrLTFjQjhXZEt6MkhJeTAtdl9Bb1ZxOXdEdjZzb0s3Ui04Q19Uai10NWw0bXVZZlRqcnk0bXUxSjNSLS1WUnUxc3Y1c0VuanJnODhB0gHPAUFVX3lxTE15RVJ3RVJJT1JWel9qTTFSS3hoRVNROEItTkpSOUg4VS1yUUVDcnpvRjA0TEttM3dRZ1JvR3k4NHJhaEc1TmRIUG1nVHRCMGpwVEJGUThFS3A2eFVyaV9fSHctdjFZeklqbWVOVGNiWnJ2cDVvSVRyOEtVVEcxODlBWVFoMVJGdXdxNjZhWWlWMHZpSXJnVXY0Vm9mUlZUX3hlUVVmaHNqeUNPRVlod29TeHpWVVZPeUJIaDU2T1lmeVRRaVNwaml0WTM5aEVFMA?oc=5",
+   "when": "2026-12-14T10:55:00+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 1
   },
   {
    "id": "n222dd0f42",
