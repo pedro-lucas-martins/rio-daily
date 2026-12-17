@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-17T00:59:27.277103+00:00",
+ "updated": "2026-12-17T07:29:53.865308+00:00",
  "items": [
+  {
+   "id": "nb421c75c5",
+   "title": "Weather forecast in Rio de Janeiro today: Intense rain alert of INMET",
+   "summary": "",
+   "original": "Previsão do tempo no Rio de Janeiro hoje: alerta de chuvas intensas do INMET",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pS0tha1pKUVJJZ0phRlN0LWxHVHdVcUJOcnF5eWhWaWlBcWRXZ1ZVc2M5T1B4Rk9yVHVhd0ZKM1JWZVF1aE5oaUxMbzF4UmFrV0NkTFA0RmVHdzZka0xYRjFzX1RYNmFWazYyZmpaR3NLemg0TW5na1pB?oc=5",
+   "when": "2026-12-17T07:09:28+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nb895ab2fb",
+   "title": "Picasso, Joaquín Torres-García, Museum of Tomorrow for free with novelty and more exhibitions in Rio",
+   "summary": "",
+   "original": "Picasso, Joaquín Torres-García, Museu do Amanhã de graça com novidade e mais exposições no Rio",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSk9XYUdBNks4a3Rua3hESF91OXZzZ3kwYkFCVURyNnIzMWdjc0RrRzV3Tm5BeFhZMXpMNmd1MC10QlVyZU5mYlpMenFkVUtGaTg0TzlwbU9mY05iU24yWFlFcXdNRDA4TGxSdVc1LURhWEtMaEFfVy1EOFFfQktKN3pOSFdtVkVsRnVsME1GamxPaFBfdVAwWjJQV0o3MnVfR2ZWdHpnemhfTk1RMmxBcUtIUFUtREJIcnNMbENWSnRjQ3gxMnlIS2tMc3BWREQyRUhwUlVfeUlrcHRrZWRWaA?oc=5",
+   "when": "2026-12-17T06:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n86e434009",
+   "title": "Weather forecast today for Pires do Rio (GO): Sun with rising clouds and showers in the late morning and afternoon; at night, storm",
+   "summary": "",
+   "original": "Previsão do tempo hoje para Pires do Rio (GO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPZTc2Y1B6ekFzOERuMWlxaXM4VUxTeVUtaEZ5UXJwekdQc2dIMHN3QmlkdjhiRlRtSENSTFQ3XzVyQ2lVYXNHVzlLSURMNFd5dWRwNmNGS1RiQjhNYkR1Y3ZxcGFiYTVFVDRCZ2hHcEtZMVBUS1pVOXl3UGkwRVVsLW95TzlOb1llUWRxcGozSUxmYXotdGJzaUw1U3dTWnVydmV0N1g1VlJBNG9JMHpON3ZnV19VQ1h2Y09qNXBNLUdQdVZRNUg1N1d6LXZpYl9QbU1uR29wU1RSVXIzd3Nyd0JzbWc4bHV3c1hnWjRwOWpKZkpyeldQQWJZbjhSMDBZaVo3RHUtbEV5dzB4YkIyOWdKYVczc2NpalBNRUIySjNXVUtMU0JzaEYzbnNZd9IBvAJBVV95cUxPSGNIS3JXazdiQ2pQU0VTc1pyUjBsU1Zxd1J5UWhhOWp4ZzZxZ2FOLUhKQl9HZ2Z5dVExZUVEYUV5SU1yT2l5Vzh3YWF6T3pxUDAxY1RyMUlGbERfcmtaTG13b1pFUVpXN0UzNl9TZTNjeXpRcnExU3ZCNXdYV1VNaG9Ob3l2ZkU3b1FTWnFBQy1IVHBFb1RGWmVmcXlnemVZd0RZOGpPaV80OVlWQm9Qd0VaMEFyN1N6d2JtZDdXYVBOSVNwaHE3dlRwcjZKaEF4X3N2dmtkOU9MQm80RDVWNUNveDJVTk9QS3JTaWt4NVk3cWFrTkRlT0lMUXVfQkpiMm1pTHVydThCMWpTU0ZnZHRXSVFENmpFUVpnWmRBWkctVV9zM0t4cmg3TGc5eEFtbEp1Nk54TUlLUDQx?oc=5",
+   "when": "2026-12-17T05:33:49+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 12
+  },
+  {
+   "id": "n03053c97c",
+   "title": "Weather forecast today for Mangaratiba (RJ): Cloudy weather with heavy rain during the day; at night, rain decreases intensity, but does not stop",
+   "summary": "",
+   "original": "Previsão do tempo hoje para Mangaratiba (RJ): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNdUdRelNiZm0zenRKSVJwc0NvUzE3d29MVTU1dVpKYWlWbGU1NmJXWHVWdmRVY1RmVVpsekczUjlhZ3ZEeGJvNGkxNzQtdHR4N1Bya2RLSjRWRFM5Y01vYWM3VnBwNGJHZnZSU3lzeFFuMTQxQndNbFBIcXlHMm5fNGh2MU5EanhweDY0TWtCWWhPdEJGUmlhZ3BOSWJOclNWb0pLLWhONzNtb09sQmZObkNkZ2FfUk1xaGdoS0dJX1hhVVZHSUlpXzlTdWI2bk00eXQ2WTFLNVRrSHd3eEtPazRQVjJvTmduMThXYnJFb2JlMUlVbkRVVi0wQXJFX2x5ejhzQjIxd0pXZTQzQlp0bEhWUzlCZzhmel9jRWpYTTdVeXVCNEdYVDJ4NFJ2N3pXRFZxZTRkbjFkQWl4Qmlj0gHOAkFVX3lxTE9NMTY2M2dwa2FfNzFKaUFCVGVsaDA4bWUxRHZkaFJNYXdyN1J5QlJ3VkVBTXA0S1JlMXpDWlQyRE5PSnNJdC1GN2wwSThhSDdDNFI1WjVjcWVwb2xITWlrNHNsMk16eGlCRV9nZGV0ekZ2SFQ4aVhVZEtEUUtaOEZoLXlZbmt2ZUt5RTN6NWZCaVJmMGFtNGlVZTVNQU5XazV4eUdNQlA2cmlnWEVLLTFmeEJ4b2RjMTVob0YtTW95MVFOdkI5MVUyWTIyU3ppMGJYa0hNS2FzOHFpWGxkanBxUmFSOUNIdFYwSFZVc0tCVDhnNW4xelItRDNOTDF1bVlCeWZkMkwxZHJIUjJGY2tKVjNlNkRkZ2YxT0g0SXBvNllyX29sZGFuN18ybndtdHRnMEVjZE84Z2lBTXNGU05tTHg3WHB6RWpFVW1oeGc?oc=5",
+   "when": "2026-12-17T04:55:14+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nf06bdcce2",
+   "title": "Brazil: Rio defines Carnival cuts 2027 on two nights of free shows",
+   "summary": "",
+   "original": "Brasil: Rio define cortes do Carnaval 2027 em duas noites de shows gratuitos",
+   "source": "Prensa Mercosur",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGp1SnVlRkFrcFVCYWVrcWN0LXB2VUptMWpmZUJyNk9wOUV5dDMwRFZCNmRtdWlpWl9WTHR0b081cjhBQVBwNHNXaU53RVo1dnFUT1pKUWFoNzljR1dvMC1KbjVkUnpKVG96QXN1Q3R5NnBOV2JkTkxWbTlJSU9DWnQ3c05vZFZMWVhfS2FnZEtnazlRdTZqbG1neXBhU2RDUExWNlhKa05Xc0s1RllKeGdkbzU?oc=5",
+   "when": "2026-12-17T03:33:06+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "na89352584",
+   "title": "HBO Max reveals what Harry Potter's drone show will be like at the Copacabana New Year's party",
+   "summary": "",
+   "original": "HBO Max revela como será o espetáculo de drones de Harry Potter no Réveillon de Copacabana",
+   "source": "O Universo da TV",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVB1Y1YyYnBRQU5wWmFLdzlKUGRfam0tYll2aTc3X1BCLXZBaDBaVUotTUM4REhUSDhMT1hjWF9WUVdJbTNIMm1ZR2xTbW54cjBDUi1heWtkQU11dFJZVVRFbXdyRlVrMFpEQTJ6Rm5oeEkzaHdRSE9TcE14TWdVdDdwZlRHWlE?oc=5",
+   "when": "2026-12-17T02:25:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nbb008b957",
+   "title": "New Year's party 2027 in Rio: beaches and options to escape from the crowd of Copacabana",
+   "summary": "",
+   "original": "Réveillon 2027 no Rio: praias e opções para fugir da multidão de Copacabana",
+   "source": "Orla Rio",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVJKTWlNVEd4MlZmNkIyTmoyXzhxYnllMlJUV3dNSnRVRVZtc1hVaDFDcnJrUTFCX1FSX2Y2RXFreXdYT3pXbXhqLTBXOEE5cWU2RmxwZXh3MXdsRnhSM2N6YWdOaTJwWGEtajA3ck9BTFluMzluRmV5clhna1RGVDNyRHpidGN0eGVNYjZJaHRXQVFNc0pJUHN1eFg5YnZCX0tFOEdnWE50ZTdISG91bDl3?oc=5",
+   "when": "2026-12-17T01:18:50+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nae4504c7b",
+   "title": "National Library opens exhibition Brazil-Sweden in Centro of Rio from December 18",
+   "summary": "",
+   "original": "Biblioteca Nacional abre exposição Brasil-Suécia no Centro do Rio a partir de 18 de dezembro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaU5UWG1SYnJROUJhUVU1UWhtRzM4cmRMY29zZXpsX243dV9Ka3c4RWRaVXJYUjN4XzAzWHRaSlhvVVNKM2MxLUt5UE5GVmJXQ1BfSFl1bXlTa1l4VE1yeU1PeWxGS2JBenJBU1pUbkpJaExnMzVDa0lWQ0ZRaWhhaXMtMC0zVTdrTUloWlVQQWU0U1J4aDJpZ3JHRWQzVllVWTkzZWRTUDdnZW9SOUYzTjlhUzdRVWhL?oc=5",
+   "when": "2026-12-17T00:39:05+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "n7eaf88cf0",
    "title": "Rain and strong winds cause disturbances in municipalities of Rio",
@@ -55,21 +181,38 @@
    "title": "Rio received 2 million foreign tourists by October",
    "summary": "",
    "original": "Rio recebeu 2 milhões de turistas estrangeiros até outubro",
-   "source": "O Repórter Regional",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2hldVNYTHRLZUljeTFEejRkTTJKbnZ2Wk9DSmNiRzJ5Y3JScENMRlA1T2twdDBXY2VudmhFdWlCVzNuMkZQLXdzX1N4b29NejhhV183OVp1Vm9CWXY4LWVkdGZ6OW5wcHZ2OGxKTC1ET2hhLUg2azBGNnpiMktKMFc5V09hLXV0OHlqRGltOGZpcnRMZEtSeGJfYkE2NUIwQUY4UFJ6MHFXS0MwSGhj?oc=5",
-   "when": "2026-12-16T22:26:41+00:00",
+   "source": "edestaquebrasilia.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVnBwQTNma0ZhQWdPc01aaFA3NVBPU0lYNVZNRGs5LXFUYTdBN1Bla3hlUklTaVRlMmZjZUI1Vm1VVkROQmxXajZIdWNoZURoMy0zdkdndUY3LU9zaEJDSU1CZ21taUV1cXZQb1o5YnZMZ195TDUxeWN4V1RPLUo3Tm9MeUxSeWdIaUxXcklPMklQaWU0XzRxTGlncldabm9nYjVqcmpfZ0pLZw?oc=5",
+   "when": "2026-12-16T22:27:22+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 7
+   "also": 6
   },
   {
-   "id": "n969b88048",
+   "id": "n60c8815fe",
+   "title": "Carnival Fan Fest: samba and music on the edge of Copacabana",
+   "summary": "",
+   "original": "Carnaval Fan Fest: samba e música na orla de Copacabana",
+   "source": "Agenda Bafafá",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONUM3Yk9rVG1rVU9NLU1kQTZpa1lsZnk2c3VvVXN6bmptTDFtMENTRHFKSHQ1aG1LR3NHZnQ2b0FUTVpxc19MaTNZeVduQUYtUlVkb3JDTXUxT0hCQ2FacHhfRGdLUEFuLW5mVVA1My0wOGZ5VFV2UkZaX0ZmOEQxQUMxVnBySzRTdnhjaF9EX3I3LWYtWEVPNXZkMEdEUkYxTXc?oc=5",
+   "when": "2026-12-16T22:13:03+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n1b3655c36",
    "title": "Casarão de Afonso Arinos will be transformed into a museum in Rio",
    "summary": "",
-   "original": "Casarão de Afonso Arinos será transformado em museu no Rio",
+   "original": "Casarão de Afonso Arinos será transformado em museu no Rio | Radioagência Nacional",
    "source": "Agência Brasil",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOE1QQ3g4SV94QWhKMnA2WUdLVFYyYXVNQjdkcnoxdnFxZXdJOHA3bzBFa0kwSFhXTXFVOGlTeGJuRm90UmJETDJZQ3JBd0ZxZGVkcTdTX25icWQtTkpOS19YbHZ5NXVYR0NzakhjS3R6OXdmYjhvUXVlWHdOLUdQanlwOVhjUjN5dXExOUw2ZDRHQ2FsVTRuUG5ZYU9DRzdqRnFrYTR3UFlfazRRWGJ4X2YwWW82UDY4Q1VUTmFOQzVTT1QtOGtNb0diZ1lWeXBi?oc=5",
    "when": "2026-12-16T21:31:00+00:00",
@@ -79,21 +222,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n907e0a737",
-   "title": "Heavy rain hits RJ cities, and Civil Defense issues warning for storms",
-   "summary": "",
-   "original": "Chuva forte atinge cidades do RJ, e Defesa Civil emite alerta para temporais",
-   "source": "oreporter.com",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVd2Z2YWp2ZFE2YVNBV2pKSjNZa1paY3pYY1VOTXZrNjkySDFWUVNwXzhiZXNoVml2ZmpnOHhHU3g1S2JPcWVJM0RPMGlxbTVPbzVfLVMyekEtN1JheE5ZWFhZNWs5djNmLXhFVjFfTmlrZXdtZy1r?oc=5",
-   "when": "2026-12-16T21:27:24+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
   },
   {
    "id": "n8913c45fb",
@@ -149,7 +277,7 @@
    "original": "Brasil: Polícia Federal detém três mulheres chinesas com quase 6,5 kg de ouro no Galeão",
    "source": "Prensa Mercosur",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNkRUb3oyZk1vb21Ja2FPSXNkNFFnNTkzbjkzZUplNGNWaGNoQWdZcHlkWVo3Wm9qRnI1czMwRXdRMHdEajlVZDFWdGxPZndLLVN6QzBkU2ZmRm5EcmJERzJPdmstcTNLWG40NXpjMUpqcGtPcHJlSHZzdHhnM2NuZ1pIR29XYjhuZmNWZ05sSERGd3pBQmNPWTVYaG1nZmt4Y1ZzeXdHVTl5NmdVTXduS0phckxDZXZNQTVRM1NYV21JQQ?oc=5",
-   "when": "2026-12-16T20:47:36+00:00",
+   "when": "2026-12-16T20:46:47+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -160,36 +288,19 @@
    "also": 8
   },
   {
-   "id": "n518091ec5",
-   "title": "Capital of Rio de Janeiro reaches 39°C and maintains heat alert level 3",
+   "id": "n3cc04dba5",
+   "title": "VIDEOS: storm leaves Rio in 'alerta' and flood streets",
    "summary": "",
-   "original": "Capital do Rio de Janeiro chega a 39°C e mantém alerta de calor nível 3",
-   "source": "www.meteored.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnl4N2pURHgxNmpYN0REOHNnU3ZlTkFsWjVycDQyNTJncWZ3M1JSU0JEMlhzNmhQLU0wQkJRTjhXZWE3VkszWmhJcHB1SjVVS3NGLWwxQ044SUVxTmFIOTE5Y21YUVBpc2dTb0EzSVNTME5rY3NsVWdsT29kaHJyN0I2NmRhNnNaTE5WeUxseXd1Ny05Tkd0Z3BrRl8wUk1nM19IN0RjRTNXMl9UNmVYQW0tOTBSZ1ZjdVM0ZlduNUY?oc=5",
-   "when": "2026-12-16T20:46:03+00:00",
+   "original": "VÍDEOS: temporal deixa Rio em 'alerta' e alaga ruas | Rio de Janeiro",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSklkaUo1V1ZkSF9nYTdDb054RC0tblQ2RGNHVGY3ZzVDUzJZaWM4MW5LTC1KN0pGNHRhaDZjWTBJQVJpYVN2dFBmeGFBTG50eEx6ZFdZNjdwYjhqMEg3SWNIMkI1eDExOUdMTlpsYTltNHl1QWpfSG16VGVOUzU2ZVRhY3hPdmpheHlVZTFscTNSczQ?oc=5",
+   "when": "2026-12-16T20:12:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "naf7d694ef",
-   "title": "HBO Max reveals details of the drone show inspired by ‘Harry Potter and the Philosopher’s Stone’ at the New Year’s party in Copacabana",
-   "summary": "",
-   "original": "HBO Max revela detalhes do espetáculo de drones inspirado em ‘Harry Potter e a Pedra Filosofal’ no Réveillon de Copacabana",
-   "source": "EP Grupo",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNGg3RXNDdV9NZkFjNlYxRjhOOE1vSFk1QlRhYk9jN1RfQjdRT3ZaX01xOHBlX3M3ejhCYzNsdHNYUjdlVEhlSUFfUHVxWmt5WTc4RkFzeGNKVVBpeVlFdHlWaDdTdXViVmVpN2Z4YWRzeU42Vl9KS3pvRnplYUVlUlZyV1RoSzFWVlNmOGVsQW85NFo1ay1rTTJ2NW9JR1piRFd4WVYzTlZKUF9pd1BFLWtKMzBOYktiQmNTc254ZUJBQ1JuT1Bza3NQWm05LWx1OEtnU0NvMkpCY014?oc=5",
-   "when": "2026-12-16T20:35:44+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 2
   },
   {
    "id": "ndbf81a058",
@@ -209,53 +320,6 @@
    "also": 2
   },
   {
-   "id": "na0bd0e6c0",
-   "title": "Beaches of Rio de Janeiro will have bathers magazines during the summer",
-   "summary": "",
-   "original": "Praias do Rio de Janeiro terão revistas de banhistas durante o verão",
-   "source": "Viagem e Turismo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTFweVNuU0dmNng1OGpMdkJWSVhKYXp3ell1QkRDWTRSZ3ZlNmJmb1hzYVRqSzBNSC1EUS1KZFVnZVlNWG9nc3VVNXdWQklEbWpNdXlEZUFDMF93ajFsd1h4QUdrYUJuNWJWZExnMk9vblFWQW56YnZyLU04YjB5b0dMRkwzV1JhdEpBaWlfVUprM3FPVWxzczZwcVE3cjVrVFphVTZpczAxQ0R2Q1dERnBR?oc=5",
-   "when": "2026-12-16T19:08:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n6a79a3c57",
-   "title": "Heavy rains are expected between Minas Gerais, Rio de Janeiro and Espírito Santo in the coming days",
-   "summary": "",
-   "original": "Fortes chuvas estão previstas entre Minas Gerais, Rio de Janeiro e Espírito Santo nos próximos dias",
-   "source": "Notícias Agrícolas",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMlhaVkxsT3BhVGVMY1hmUWdLMU4xb0RuU3R2NGkxTklXUVh4d0RfM0VmRFFQQWpFZ0Z1ZkhwbXFVQ08tTFNIUi1mQXpLNnlDb2xXdjBFUUxDbUF6amJxQ2pTNHNubEVQLXVNSjF1SC1JY01GUkFqVEZxMklLcnc1V2VLRUllQXo3c1EwTFFZSWRJR3NDOW1PNHJJcTYtcjlQRlZicjI5TXZ1NVA2SkJWbWJvSHo2dHlSS2hMS1hyZnhEVDloMkR2Zl9BR3ZUcmRYcTUzNnBjd3hrM2dCY3RhWThva2VEREVKMlIzS2tUUmVMeXZyR0hEd2VJZFUwdXfSAYQCQVVfeXFMUEU3U2ktVDJsRGFTaGhWYVp2R2RNTWhOUURGVng5Sk9vX2pVOE1mNmtaZktDdGJmeTZ1WW5DT1psWkU5Z1YtNGdpNE5fRlJ2alYxdl9sblpqZWpCZXdUSXJJQW94c0pWR3l6OURCSmlzWDhDS2kyWlN5OHZIMEZvb0ZzdmNGeGtZWnlQSWNzT3lPLTNEZjZRVlZXbzdwSlY4OXk4QnFQVjYyM0ZFOWR2QTBTYjJqRm02OWU1b25TSkplSEU1N0h0dkJIV3RkTVh1aG5iMW9DUVFHaklfMm5va21iSFFieENBUEVPWkc0TkRKMGk4eXpBVzNtMXREbGRXR21oR0I?oc=5",
-   "when": "2026-12-16T18:40:21+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nae4504c7b",
-   "title": "National Library opens exhibition Brazil-Sweden in Centro of Rio from December 18",
-   "summary": "",
-   "original": "Biblioteca Nacional abre exposição Brasil-Suécia no Centro do Rio a partir de 18 de dezembro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaU5UWG1SYnJROUJhUVU1UWhtRzM4cmRMY29zZXpsX243dV9Ka3c4RWRaVXJYUjN4XzAzWHRaSlhvVVNKM2MxLUt5UE5GVmJXQ1BfSFl1bXlTa1l4VE1yeU1PeWxGS2JBenJBU1pUbkpJaExnMzVDa0lWQ0ZRaWhhaXMtMC0zVTdrTUloWlVQQWU0U1J4aDJpZ3JHRWQzVllVWTkzZWRTUDdnZW9SOUYzTjlhUzdRVWhL?oc=5",
-   "when": "2026-12-16T18:39:05+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n1b94d690b",
    "title": "Rio: Bloco do Silva in Funding Progress opens the Carnival climate on January 9",
    "summary": "",
@@ -271,23 +335,6 @@
    "also": 1
   },
   {
-   "id": "n0c3401bee",
-   "title": "Influenciadora paraense sells half liter of açaí for R $ 300 the tourist in Copacabana and receives reviews",
-   "summary": "",
-   "original": "Influenciadora paraense vende meio litro de açaí por R$ 300 a turista em Copacabana e recebe críticas",
-   "source": "RomaNews.com.br",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1yWWJ4bml0T1FTM000TG5YOS1manNhS1RsVkxFcEx1eXg1a2xHaVpmblc3TXV0SlNHTGJYa2JuYlU2QUZxaEZVZDZEMFh3bk1ieWpaeG54ZWJCUEpmWlVENTVaeXVNUFRSY0JoN2Q5eXFrMjZXZ19Od2JNN3V2bERIYjZCRlB1RjZJMjRCRUY5LXhrQ0pMSFJWTl9lalgwejFPUGN2cXRMUDN3bUxNMmQ5bGxBMzZqVnBaUXFKQVE3T0F6bXJBQmFfNzJGZklqWjU4dC0xeUg?oc=5",
-   "when": "2026-12-16T18:11:49+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n373261fc9",
    "title": "Sesc Summer Festival will have sport, shows and activities for free in more than 50 locations in Rio de Janeiro",
    "summary": "",
@@ -299,6 +346,23 @@
    "grave": false,
    "crime": false,
    "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "na789a8b89",
+   "title": "New Year's party of Rio will have gospel shows on Stage Leme with expectation of more than 100,000 people",
+   "summary": "",
+   "original": "Réveillon do Rio terá shows gospel no Palco Leme com expectativa de mais de 100 mil pessoas",
+   "source": "Goiás 246",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2dkQk53eXBwTjROcVBsU2p3dDJ0a1hZbVBINVgxeFRRQXJHZVJJVDZzMXhFWDByaTFya1FZZWZIeWZxeHNRSlJzS2VqMnk2bFVqU0VGS0hqVmpPTDFOUWV6MWNZUEVCT2JWTGIydnpfbXlUbFNTbEFhNnd1U1o1dHIySExlc0ZlcE9DalJndjIzRGowUGs5bWRYMmZLTHdGRUVTcWZmTHVrUjFPMThBNkVOenJSY2RjRDhvSnlfSWlqTF9hX21VLWdyZnNpSFZKWXBvMHJKSmFZZEFoNmdjZ1NMRXJzd0pUOF9tOWt6ZkQ5dw?oc=5",
+   "when": "2026-12-16T18:06:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
    "translated": true,
    "also": 0
   },
@@ -317,71 +381,22 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 21
+   "also": 20
   },
   {
-   "id": "n79e88ca08",
-   "title": "Ambev bets on the independent blocks of Rio de Janeiro with Carnival notice and support of R $ 4 million",
+   "id": "nc7aa453d2",
+   "title": "Blow of the machine in Rio de Janeiro causes damage of R $ 572.6 thousand to foreign tourists",
    "summary": "",
-   "original": "Ambev aposta nos blocos independentes do Rio de Janeiro com edital de Carnaval e apoio de R$ 4 milhões",
-   "source": "Janela Publicitária",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTF2OWljdWplMmZNOXJxRkxxR05Od3lyWHFhSFZNLXpfRllQZ1NWMWNvR2JrcWRPa3ZicTJmNWRObTVCTlAxTDN1ejVTQWdSVS1LdGhZOEZDanlyS18tZEVrOVlFYXFsaFBuWURJd3BhdjhzQTF3M1V4VTl5cHlIMl9VZzBxZGxLTkVjdVBTSjJKTmR3WkNHcjRnekRGbVpYVVI3cklCbTM2dWQtUjVhZDAxXzctR2VSdjM0aHBvQ1ZXWTZOUXVNWWQ1U1pkU2Ro?oc=5",
-   "when": "2026-12-16T17:12:13+00:00",
-   "tone": "good",
+   "original": "Golpe da maquininha no Rio de Janeiro causa prejuízo de R$ 572,6 mil a turistas estrangeiros",
+   "source": "Gazeta Mercantil",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2U2Szh5Qmt2aFR2TktrMjFIUE9BZ2RXUkZISmhyaHh1Znp4Z0dyUWExRzRLd3owY3hPaDM4Rl9wWHduRHpreTJDSW53TWVVVXRIcGhTOWwyNzhFU1d4c2JhZy1LbWNDVmFfcjVkQ1FuTVZwV3E1ZWxKZG1PVHl0Wjh4aVQ?oc=5",
+   "when": "2026-12-15T20:49:29+00:00",
+   "tone": "bad",
    "grave": false,
-   "crime": false,
+   "crime": true,
    "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n347d602c4",
-   "title": "Free exhibition Arandu Ybyrá stays until April 18th at the National Museum of Indigenous Peoples in Rio",
-   "summary": "",
-   "original": "Exposição grátis Arandu Ybyrá fica até 18 de abril no Museu Nacional dos Povos Indígenas, no Rio",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSWVaWVB3TXNSM1lFbVNzZkJOUzdWZVV5QjQtMFhkNHd5Nm5rOUpDZmZPdlpWY1ZRZUdNeEpnQjA4LXNrYWRhdXZLbjZXLXNaU2tfWmhraVNHc2I5bHBsY3ZzeGoyVElURTd3RWs5MFkzcU1aQ25vNkNFelFFdllmRjNtS3Nzcm9uMHZBWXZNLTZrMFJSS3k1eXVuMEhfclhXZjlBOURVWkRXcVdGYWowSFYtTWFEQQ?oc=5",
-   "when": "2026-12-16T16:13:41+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n2152cefc6",
-   "title": "Carnival 2027 in Rio: Fan Fest will have 10 free days in Copacabana from January 20",
-   "summary": "",
-   "original": "Carnaval 2027 no Rio: Fan Fest terá 10 dias grátis em Copacabana a partir de 20 de janeiro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMWQyNnJ1Q2xIZnBnY3psbF8wWkpxTjdwdDF4WkowbGZjYk5EN1JtU0N6WWtCNENYMVJSX3ZEN2FDZ2RkbFBqVVlrdDhCNTJHQmp1ZmtfWEZITy1mRnR2NXlHeDdDNkkzOGpLU0tIYUQxMERDcktXcjhfeHZiRU9fYXVybi0yT0FMQ1BZc0RFSFAyOEhPaGIyUXJXZFE4dw?oc=5",
-   "when": "2026-12-16T14:28:41+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
    "translated": true,
    "also": 4
-  },
-  {
-   "id": "n7e2262a7b",
-   "title": "Galeão (Rio's international airport) Jobim Airport will offer about 880,000 seats for Christmas and New Year's party",
-   "summary": "",
-   "original": "Aeroporto Galeão Jobim terá oferta de cerca de 880 mil assentos para o Natal e o réveillon",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYi1LaDFXeGF2VVVKMWxYYWhDWVdKTXhuQlBpRG94SlVEdXpabVh5M2Q3ZS1sNlM4SWM4Q0NGN0J6ZVBOdnIyakloeDNPSEx3Q0tYXzA2Q0hTNEFqWUg3VkxvSmRUQjlEU0hhcndXSXREczRlSTlaaThUcnRuTU5CTG03Vm9KbGJId2FQS2NRSlZlU245RUpmYWtlMGpQTkVGMGVLbjIweEZFamotblFfVFBEb1pqSk5jTE5LTUVHV0t3ZTIwLWluUmFwdXZXSWFCOFFrQno3T0t6MTRSTjUtSzFvbE5mUmxp0gH3AUFVX3lxTE5leWpqTXJkUk1PUDVHX2haMnBnYzVGVHdrSDIyTkhJZFpaX09MQTFYXzVTQ1FEaVdlNi1DZWZOTzVNNHk4M0ExT0JZVndpOW1zWVEzT2MzZGxyZ3luOU9FandfRHM3cDFGdzdnNG4xdktxSGx4djJvOEZINmdoV2RjWWpSUXU4RkFmWjAyYnpISDlvU0lIWnBVY2pZcWFBdEM1NUtuay1QeUNZRnNyVGtMenBDemNVMzlxREgtM3F5cGZ6NHJTQTl5cFVfT3JfRDZDMjlxQzNYUmx2VHhCYk5OaHp1ZUFiY2o4TTR0NkdILVh6TVZDb1k?oc=5",
-   "when": "2026-12-16T14:13:43+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "nb63f0312b",
@@ -435,36 +450,6 @@
    "also": 0
   },
   {
-   "id": "nb231ea0c6",
-   "title": "Tourists from 22 countries are victims of coup of the machine in Rio and damage reaches R $ 72.6 thousand in less than two weeks",
-   "summary": "",
-   "original": "Turistas de 22 países são vítimas de golpe da maquininha no Rio e prejuízo chega a R$ 72,6 mil em menos de duas semanas",
-   "source": "Gazeta de São Paulo",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWRZYjM0enV0TzdHSGlMRHpwZGN2SXBjeHNCakJmYm1xaGFDd1NfcjZyZ1lkNGJIUzJkZ05OM05mOVpqSFRDTWMzWnpGR3J3R3F4b0xFdWNIUkRzbUlUcjl5cmtldjRpNWU4UHNoc0FtVlpIUnFpUU5XNnd1TFVPNFRja1dnbGdOY2lDcnMwam9sOHQ4UjYzQ2kycEdqZGphdXVndzA3dXFpLUpPYjVMNjNOaXA3SkpjUngxcHhRcFByb2J3M3lYMVRsM1RwZTZVeWNiN0RsU0gwVF9ISUJYc2tFMXNiOUh5?oc=5",
-   "when": "2026-12-14T17:30:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "na19298f34",
-   "title": "Drink of R $ 20 per R $ 44 thousand in Rio; coup da maquininha lesa 42 foreign tourists",
-   "summary": "",
-   "original": "Bebida de R$ 20 por R$ 44 mil no Rio; golpe da maquininha lesa 42 turistas estrangeiros",
-   "source": "Bem Paraná",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDl4ZlRoZGprSlRRWTN5STZzblkydERGYUNkbkJSX2xBS3dtY3c4Z2IzSXpJX1BNcXNqZmRCYzQ0MFRndS15UlRFUkVKNWRBaFVYMWZ3WnNlUUNyWnZ5WS00VHhMZzJJblFteDR0YVhob25Kcm9TTG9VbzJQOGVrLTFjQjhXZEt6MkhJeTAtdl9Bb1ZxOXdEdjZzb0s3Ui04Q19Uai10NWw0bXVZZlRqcnk0bXUxSjNSLS1WUnUxc3Y1c0VuanJnODhB0gHPAUFVX3lxTE15RVJ3RVJJT1JWel9qTTFSS3hoRVNROEItTkpSOUg4VS1yUUVDcnpvRjA0TEttM3dRZ1JvR3k4NHJhaEc1TmRIUG1nVHRCMGpwVEJGUThFS3A2eFVyaV9fSHctdjFZeklqbWVOVGNiWnJ2cDVvSVRyOEtVVEcxODlBWVFoMVJGdXdxNjZhWWlWMHZpSXJnVXY0Vm9mUlZUX3hlUVVmaHNqeUNPRVlod29TeHpWVVZPeUJIaDU2T1lmeVRRaVNwaml0WTM5aEVFMA?oc=5",
-   "when": "2026-12-14T10:55:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n222dd0f42",
    "title": "Three men are arrested after holding 20 monks and a nun hostage during the monastery assault in the Gávea",
    "summary": "",
@@ -482,6 +467,6 @@
    "also": 0
   }
  ],
- "untranslatable": 1,
+ "untranslatable": 0,
  "errors": []
 }
