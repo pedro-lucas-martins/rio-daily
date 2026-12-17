@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:33:28.472064+00:00",
+ "updated": "2026-12-17T17:03:05.591398+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2026-12-17T14:33:28.470187+00:00",
@@ -13,7 +13,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 76,
+   "score": 75,
    "computed": "red",
    "trend": "up",
    "why": [
@@ -36,7 +36,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 68,
+   "score": 67,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -121,7 +121,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 37,
+   "score": 36,
    "computed": "yellow",
    "trend": "down",
    "why": [
