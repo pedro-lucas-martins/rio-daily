@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T00:59:36.544193+00:00",
+ "updated": "2026-12-17T14:33:28.472064+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-17T00:59:36.542678+00:00",
+ "shootings_at": "2026-12-17T14:33:28.470187+00:00",
  "areas": [
   {
    "id": "barra",
@@ -27,26 +27,6 @@
    "previous": "red"
   },
   {
-   "id": "copacabana",
-   "name": "Copacabana & Leme",
-   "bairros": [
-    "Copacabana",
-    "Leme"
-   ],
-   "score": 66,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
-    "16% more (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "4 crime reports in the news in 14 days"
-   ],
-   "robbery": 539,
-   "theft": 4302,
-   "previous": "orange"
-  },
-  {
    "id": "centro-lapa",
    "name": "Centro, Lapa & Port",
    "bairros": [
@@ -56,17 +36,37 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 63,
+   "score": 68,
    "computed": "orange",
    "trend": "flat",
    "why": [
     "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
     "8% fewer (weighted) in the last 3 months than a year earlier",
     "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
+    "4 crime reports in the news in 14 days"
    ],
    "robbery": 3699,
    "theft": 9140,
+   "previous": "orange"
+  },
+  {
+   "id": "copacabana",
+   "name": "Copacabana & Leme",
+   "bairros": [
+    "Copacabana",
+    "Leme"
+   ],
+   "score": 64,
+   "computed": "orange",
+   "trend": "up",
+   "why": [
+    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
+    "16% more (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "3 crime reports in the news in 14 days"
+   ],
+   "robbery": 539,
+   "theft": 4302,
    "previous": "orange"
   },
   {
@@ -101,7 +101,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 51,
+   "score": 50,
    "computed": "orange",
    "trend": "down",
    "why": [
@@ -121,14 +121,14 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 39,
+   "score": 37,
    "computed": "yellow",
    "trend": "down",
    "why": [
     "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
     "17% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "5 crime reports in the news in 14 days"
+    "4 crime reports in the news in 14 days"
    ],
    "robbery": 594,
    "theft": 3124,
@@ -290,7 +290,7 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 12,
+   "score": 11,
    "computed": "green",
    "trend": "down",
    "why": [
