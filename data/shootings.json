@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T00:52:58.912175+00:00",
+ "at": "2026-12-18T06:53:35.448244+00:00",
  "data": {
   "taquara": {
    "count": 11,
@@ -7,7 +7,7 @@
   },
   "mare": {
    "count": 8,
-   "weight": 1.3960224987605996
+   "weight": 1.3656822183695423
   },
   "guadalupe": {
    "count": 2,
@@ -15,7 +15,7 @@
   },
   "itanhanga": {
    "count": 2,
-   "weight": 0.9462240791732722
+   "weight": 0.8918299660722356
   },
   "costa barros": {
    "count": 5,
@@ -27,11 +27,11 @@
   },
   "andarai": {
    "count": 4,
-   "weight": 0.984313474493141
+   "weight": 0.9486240718608874
   },
   "centro": {
    "count": 1,
-   "weight": 0.1538930516681145
+   "weight": 0.1435872943746294
   },
   "pilares": {
    "count": 1,
@@ -47,11 +47,11 @@
   },
   "jacarepagua": {
    "count": 7,
-   "weight": 2.3138264585161417
+   "weight": 2.3019882520661166
   },
   "taua": {
    "count": 1,
-   "weight": 0.16493848884661177
+   "weight": 0.1538930516681145
   },
   "laranjeiras": {
    "count": 1,
@@ -63,7 +63,7 @@
   },
   "cidade de deus": {
    "count": 8,
-   "weight": 5.041645944999186
+   "weight": 4.940550911067275
   },
   "acari": {
    "count": 2,
@@ -171,7 +171,7 @@
   },
   "turiacu": {
    "count": 1,
-   "weight": 0.4665164957684037
+   "weight": 0.43527528164806206
   },
   "campo grande": {
    "count": 1,
@@ -191,7 +191,7 @@
   },
   "barra olimpica": {
    "count": 1,
-   "weight": 0.5743491774985174
+   "weight": 0.5358867312681466
   },
   "sao francisco xavier": {
    "count": 1,
@@ -207,15 +207,15 @@
   },
   "copacabana": {
    "count": 1,
-   "weight": 0.6597539553864471
+   "weight": 0.6155722066724582
   },
   "vargem grande": {
    "count": 1,
-   "weight": 0.6597539553864471
+   "weight": 0.6155722066724582
   },
   "mangueira": {
    "count": 1,
-   "weight": 0.6597539553864471
+   "weight": 0.6155722066724582
   },
   "del castilho": {
    "count": 1,
@@ -223,7 +223,7 @@
   },
   "vigario geral": {
    "count": 1,
-   "weight": 0.7071067811865476
+   "weight": 0.6597539553864471
   },
   "tomas coelho": {
    "count": 2,
@@ -235,7 +235,7 @@
   },
   "coelho neto": {
    "count": 1,
-   "weight": 0.757858283255199
+   "weight": 0.7071067811865476
   },
   "osvaldo cruz": {
    "count": 1,
@@ -254,6 +254,10 @@
    "weight": 0.9330329915368074
   },
   "penha circular": {
+   "count": 1,
+   "weight": 1.0
+  },
+  "pitangueiras": {
    "count": 1,
    "weight": 1.0
   }

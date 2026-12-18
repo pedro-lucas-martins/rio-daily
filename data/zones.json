@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T00:52:58.913650+00:00",
+ "updated": "2026-12-18T06:53:35.449516+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-18T00:52:58.912175+00:00",
+ "shootings_at": "2026-12-18T06:53:35.448244+00:00",
  "areas": [
   {
    "id": "barra",
@@ -238,7 +238,7 @@
    ],
    "robbery": 1018,
    "theft": 1290,
-   "previous": "yellow"
+   "previous": "green"
   },
   {
    "id": "botafogo-urca",
