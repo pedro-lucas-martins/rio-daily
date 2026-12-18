@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T06:53:35.449516+00:00",
+ "updated": "2026-12-18T14:11:23.492575+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-18T06:53:35.448244+00:00",
+ "shootings_at": "2026-12-18T14:11:23.491168+00:00",
  "areas": [
   {
    "id": "barra",
@@ -56,7 +56,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 64,
+   "score": 63,
    "computed": "orange",
    "trend": "up",
    "why": [
