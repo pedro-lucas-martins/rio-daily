@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:11:23.492575+00:00",
+ "updated": "2026-12-18T16:36:38.861045+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2026-12-18T14:11:23.491168+00:00",
@@ -13,8 +13,8 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 75,
-   "computed": "red",
+   "score": 74,
+   "computed": "orange",
    "trend": "up",
    "why": [
     "1,241 street robberies and 3,477 phone or pocket thefts reported in 12 months",
@@ -36,7 +36,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 67,
+   "score": 66,
    "computed": "orange",
    "trend": "flat",
    "why": [
@@ -78,7 +78,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 59,
+   "score": 58,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -113,26 +113,6 @@
    "robbery": 954,
    "theft": 2416,
    "previous": "orange"
-  },
-  {
-   "id": "ipanema-leblon",
-   "name": "Ipanema & Leblon",
-   "bairros": [
-    "Ipanema",
-    "Leblon"
-   ],
-   "score": 36,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
-    "17% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "4 crime reports in the news in 14 days"
-   ],
-   "robbery": 594,
-   "theft": 3124,
-   "previous": "yellow"
   },
   {
    "id": "sao-cristovao",
@@ -175,6 +155,26 @@
    ],
    "robbery": 675,
    "theft": 898,
+   "previous": "yellow"
+  },
+  {
+   "id": "ipanema-leblon",
+   "name": "Ipanema & Leblon",
+   "bairros": [
+    "Ipanema",
+    "Leblon"
+   ],
+   "score": 35,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
+    "17% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "4 crime reports in the news in 14 days"
+   ],
+   "robbery": 594,
+   "theft": 3124,
    "previous": "yellow"
   },
   {
