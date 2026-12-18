@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:36:38.861045+00:00",
+ "updated": "2026-12-18T19:55:36.275807+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2026-12-18T14:11:23.491168+00:00",
@@ -24,7 +24,7 @@
    ],
    "robbery": 1241,
    "theft": 3477,
-   "previous": "red"
+   "previous": "orange"
   },
   {
    "id": "centro-lapa",
