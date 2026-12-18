@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T19:52:01.438483+00:00",
+ "updated": "2026-12-18T00:52:58.913650+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-17T14:33:28.470187+00:00",
+ "shootings_at": "2026-12-18T00:52:58.912175+00:00",
  "areas": [
   {
    "id": "barra",
@@ -84,7 +84,7 @@
    "why": [
     "1,345 street robberies and 1,403 phone or pocket thefts reported in 12 months",
     "11% fewer (weighted) in the last 3 months than a year earlier",
-    "13 shootings recorded in 30 days",
+    "12 shootings recorded in 30 days",
     "1 crime report in the news in 14 days"
    ],
    "robbery": 1345,
@@ -148,7 +148,7 @@
    "why": [
     "773 street robberies and 1,572 phone or pocket thefts reported in 12 months",
     "41% fewer (weighted) in the last 3 months than a year earlier",
-    "3 shootings recorded in 30 days",
+    "2 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 773,
@@ -170,7 +170,7 @@
    "why": [
     "675 street robberies and 898 phone or pocket thefts reported in 12 months",
     "21% fewer (weighted) in the last 3 months than a year earlier",
-    "5 shootings recorded in 30 days",
+    "6 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 675,
@@ -198,26 +198,6 @@
    "previous": "yellow"
   },
   {
-   "id": "tijuca",
-   "name": "Tijuca",
-   "bairros": [
-    "Tijuca",
-    "Alto da Boa Vista"
-   ],
-   "score": 32,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "1,018 street robberies and 1,290 phone or pocket thefts reported in 12 months",
-    "25% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 1018,
-   "theft": 1290,
-   "previous": "yellow"
-  },
-  {
    "id": "galeao",
    "name": "Galeão & Ilha do Governador",
    "bairros": [
@@ -239,6 +219,26 @@
    "robbery": 115,
    "theft": 374,
    "previous": "green"
+  },
+  {
+   "id": "tijuca",
+   "name": "Tijuca",
+   "bairros": [
+    "Tijuca",
+    "Alto da Boa Vista"
+   ],
+   "score": 21,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "1,018 street robberies and 1,290 phone or pocket thefts reported in 12 months",
+    "25% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 1018,
+   "theft": 1290,
+   "previous": "yellow"
   },
   {
    "id": "botafogo-urca",
