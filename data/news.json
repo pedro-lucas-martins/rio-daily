@@ -1,14 +1,46 @@
 {
- "updated": "2026-12-19T00:46:45.939782+00:00",
+ "updated": "2026-12-19T06:37:50.257812+00:00",
  "items": [
   {
-   "id": "n0ba0188f8",
-   "title": "2027 Polyphony Festival brings together Fresno, Rodox, Braza and Dead Fish in Rio",
+   "id": "n05c53a5cd",
+   "title": "Is it raining or is it sunny? See the weather forecast for the weekend in Rio",
    "summary": "",
-   "original": "Festival Polifonia 2027 reúne Fresno, Rodox, Braza e Dead Fish no Rio",
-   "source": "Moodgate",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSzg0T1FjR0t2a2NkRkJnT3Z4RDJMYkt3NVdza1hHbDk0YjI4UjhDTTRxelFPRHc0aDlJNVhMX3JQbDRkZXVDREZGUU5HTjFCVFgxSDc2M3VueUk4emRnTkhiZ21hN0NfdGZzZVVLYVpBMGRKd1pHVm4wY0YxSDlmcURVTWVhUndYekprMDJyUEs4dllQUndja19GVk1sRkI4eDMzdktn?oc=5",
-   "when": "2026-12-18T23:21:11+00:00",
+   "original": "Faz chuva ou faz sol? Veja a previsão do tempo para o fim de semana no Rio",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVE0zSUZtbk9TdE1zVzJuUlhFTTFHM0N3TG5ESW1IcUxpNDJHYmZua1RQUU5lNjA5VjVLdHVITVdXR0lmWHVOaUZBY01lWUxYVEc2OWswemRwQlpuRmhyWU1Odm94ZDlHZk5qSWxYYmFyMjVlcXhPNkJCSUFWV1lwUHEzbjBNbk1SZ2dGNkVrcWVlT3NKM25zQ1MxWHBPeVhHelM5aHdFeExhTUhFMWtqU0o0cDNYbUx3UThNNUxiR2g3NUhpYmfSAdQBQVVfeXFMTUJpMUJLaDM0OXQ0bW10eUszbVZxbXR0aGtYeHc4elE2ZW1PbElDNVdqcDEtOG1jZWZQNUxIdEl6SkJ2TVFOQ2psUW42bm51al8zV1MwX3g5STlUU2d1bWR0UjFENFFxNlgzQ19DNk1jMzZ2V2R3Q0FuM1MzQndaMGlMT2Mxd0pYN1JhQUh3V3ZSZWxuTGJiRVdrZGxmV3JZbWtfU3YxVzJHSndSVXhLUlpNQlI4VlgydHFGU3dodGFjaWIwbGJTdmdhVEdnMUczX09SeUE?oc=5",
+   "when": "2026-12-19T05:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 22
+  },
+  {
+   "id": "n86b8d77a6",
+   "title": "Weather forecast today for Santana do Ipanema (AL): Sun with some clouds; no rain",
+   "summary": "",
+   "original": "Previsão do tempo hoje para Santana do Ipanema (AL): Sol com algumas nuvens; não chove",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTVpiZ2p2d1ZLMlFTcjgyUjdwMlJ2Qkx0ZzhqNDJ1RzlpbjZKd3J6QTV3UThHZG03Tm5ncHR5c2l5MVN0TkhTdXFYZkNtWGlWNGJfaU5yNFdFaTlNS2d2OVpqeW5UWHdhalk3bi1NMkNGaDBoMnRtdzBqaGhnZFV6LURIWXRoUmtoWmJOOURRb3RqWl9TV1RHRExKQ3k5ek9fSXNqNld6LVlxcFROUktlbGNZcVozXzZpck1TQm5Wby1zSjRzY1IzTXpLdzhEUjhJYUxjdE9QWmYwTzhRR0dWMGdrS3Y3Tk1xNkR1b3lR0gH8AUFVX3lxTE8tY0dUSUxhSkU4VVBNaC04YVVIdjRjcDlVcGNjeU5BaFdBd3Y1YWhsVGpYdldiNHViTjAxV25hY3hqX0ZybTExNjZIUjhlT1VyRFhSME8wOUs5TVRZaEJVVFZWTW9QY0FNRnROS2UweVl4VXoyTDhlektkeEk3OHVyQ3dvbDdtZEZrcGZkMjQ4YXQyaExaZFBMZ1VjVldJLU5vMnNoQlQ3bGhXdzdQanE5Z3NZMU1fTUZyVk5JOE0tdnhfRzV0cjZqSHNYaUR4Z2tKRUNyaW1OT2ZpTTRvWFV6eXp2M2YwR29mUzhfYmRUMG0tbjJJdnBKdTlxZA?oc=5",
+   "when": "2026-12-19T04:30:21+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "ipanema-leblon"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "nf31e9c98d",
+   "title": "Windsor Network offers exclusive parties and dinners with special menu for New Year's party in Rio de Janeiro",
+   "summary": "",
+   "original": "Rede Windsor oferece festas exclusivas e ceias com cardápio especial para o Réveillon no Rio de Janeiro",
+   "source": "Portal Revista Kdea 360",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOanJmc0hIaG1LbWxGZVlNZHd1UzA3bmdBU1AxRTFNUXZmUjNReENGSTZnYnoxSTdONWo5V2Z4NkhCR01HOFdSeFFLTmxPMUJKNDVTQjFPUkMwaDdtQkJSLUxqUENtaFlkUDNCU2lZSmQ5V09CSk1iVkhGRm8tc2pMQnZUYUtXTWpwWDdNLW9seUJKcF9hSnVLbnJQNWhGZ2h5M3BiRWtuYk1nTUQxU3haendnUWY5RTU2a2liQ1dENkhkcXhnMHFlSVdsQVktT092Mi1YRlQyQTJaQXEwOFlzZUN3?oc=5",
+   "when": "2026-12-19T03:56:30+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -17,19 +49,66 @@
    "also": 0
   },
   {
+   "id": "n4c9432498",
+   "title": "Rio: Polyphony Festival 2027 takes Fresno, Rodox, Dead Fish and Braza to Qualistage on March 14",
+   "summary": "",
+   "original": "Rio: Festival Polifonia 2027 leva Fresno, Rodox, Dead Fish e Braza ao Qualistage em 14 de março",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3NZUkJCVFUxejdNa3BOVUZ3aU5ETFhvMkVnMmROT3JBR29CbXdCYUh6eERoYkp2UF9FYUcxS2hWQ282V0dSaTZtMy1EbUoza1FoTHhnZGxCUUNSYlo4LWNzcVVOdUVvZjlRdGxpcTFtbGtxaWIzWWg4ZFp2VE9kUDNJOFJLZ2pxeXZZ?oc=5",
+   "when": "2026-12-19T01:36:50+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "na7440801c",
+   "title": "Human leg is found on the sand of São Conrado Beach in Rio",
+   "summary": "",
+   "original": "Perna humana é encontrada na areia da Praia de São Conrado, no Rio",
+   "source": "Portal Cantagalo",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSy11US1iWkRuaDRLelZYNUVZQmViczk2bEVkSkp6Rm5kLWNEM0F0b2o1aGZPVnZRcXl3TnBmVldjYXh6eVctRTJQSHFra3Q3MXpUc25WSTZMZUtLWE0xLTVyV0g0RFp5dFNTdjhQUEptNWtIeDVaWWY4T2h3S1FwS0hvdmFpanYxYkJiZ29kbEx3MkVXSURXUTNvVHpJV3ZHRXRubnppNA?oc=5",
+   "when": "2026-12-19T00:56:02+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "lagoa-gavea"
+   ],
+   "translated": true,
+   "also": 6
+  },
+  {
+   "id": "n6fddd32ee",
+   "title": "Japanese tourist suffers fall near Jacuzzi on cruise ship and dies after six days in RJ",
+   "summary": "",
+   "original": "Turista japonês sofre queda perto de jacuzzi em navio de cruzeiro e morre após seis dias no RJ",
+   "source": "Cidade de Niterói",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1hvWkpEVFZqV1RubmZQdjdKZlZOMWxaTC1zeXVpUnA2YlotekUtTEx6eGxzd3JNY1hKWWJSVUprWk5pTmUxSXQzamFod2dPTGNJcV94dUg0R2dLLTJRTFc4Y1IwS0pGNmxkMVJnWjJnaGlBSTdPdW5UMDNsVWZ3dlJTeWk5ZVJlTmYxb19HQkRpU25zREpON1RuT1VadFVPMHpWcHV4cHFtM2NVZGlwdUhiVFBMQkl2QnZXM1loOC1VVDhtYzZIRVNDVlR5WjNv?oc=5",
+   "when": "2026-12-19T00:32:17+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
    "id": "nb1256bb71",
    "title": "Claudia Raia parades again at Rio de Janeiro Carnival",
    "summary": "",
    "original": "Claudia Raia volta a desfilar no Carnaval do Rio de Janeiro",
    "source": "Portal Mazé Mourão",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkpyUDVsTDVDS0x0c01GMTd3bWswaEZTWFQzUkJYa3lDaDVGNlEzQXQ4YWQwZzY3TWVCR2czbjlrMVE4VEt2YlNublRsdFpYN2U1TEszU1hfaGNkRndyaEs1SUpGR1ZWTFpsWmxEMW9fRXVZVENqRXZkSlQxQUotR291cUVqemRnRWRQSU5mYkRKbzlSRDFURzkwaTBQOXFiUkMw?oc=5",
-   "when": "2026-12-18T23:09:06+00:00",
+   "when": "2026-12-18T23:08:32+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 2
   },
   {
    "id": "ndbaf06083",
@@ -46,7 +125,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 6
+   "also": 5
   },
   {
    "id": "nefb360468",
@@ -61,7 +140,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
+   "also": 3
   },
   {
    "id": "n309f407a0",
@@ -69,7 +148,7 @@
    "summary": "",
    "original": "Réveillon 2027: veja a programação de shows e eventos nas cidades da Região dos Lagos do RJ",
    "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMkVLQnk0ZDJveThTb2JwTHhwci1aY0RsaW5lSHNJc1ItVEswcDlHZ3FhYTZZcTExMWVKZGZ3RGJqamVzSnk4dEd0cEYzT1NEX251cUJCSUhRRWJfLXJ5R2JtOE1Wb3VVWHh2aUllWHpGRVVoSlNhU1NBd0dkd3JvTV9ZMExfZko4aVBlaG1KczRjYklEekNxZWhHRHdDWFh1VEptVmZicjktdHVsaEwtbm5KOFJRTVBpazJYU0ZjUk43eFZtTXNIcW1LS3BZbk15TEhua1NpUnJoWW9ic1RYOTJQUDMwMUg3aWs3ZQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMkVLQnk0ZDJveThTb2JwTHhwci1aY0RsaW5lSHNJc1ItVEswcDlHZ3FhYTZZcTExMWVKZGZ3RGJqamVzSnk4dEd0cEYzT1NEX251cUJCSUhRRWJfLXJ5R2JtOE1Wb3VVWHh2aUllWHpGRVVoSlNhU1NBd0dkd3JvTV9ZMExfZko4aVBlaG1KczRjYklEekNxZWhHRHdDWFh1VEptVmZicjktdHVsaEwtbm5KOFJRTVBpazJYU0ZjUk43eFZtTXNIcW1LS3BZbk15TEhua1NpUnJoWW9ic1RYOTJQUDMwMUg3aWs3ZdIB-wFBVV95cUxNWGlRdVRfbGlqQzBGZzNRamVJV1Fsb3hCOFlLTlQweFRfWUZ4WUZ1TzktdGNtdDJiT2pSOEoxZVBsZ183ajhWM0JEV2JmUVVpTThQQzZhT25jQkIxZVdrZ0k5c3Vmd2RNR1JycUhka0tOSU1PcHdkQkVmLWsxZzVEYmRqLThYeTNTNUpLUUtSaHdwT0NNNk95cGlyR0Q1ampDUUJ1YmdwZmVnRjhfN254alRWOWRfUE8zd280SGhwQlRoZkVqTDJNNm9Mc1RSblRTbi1QcTZHZUVfbXVIN2tCWDU3S3hFVUs2WUVqYlp3Vlhocnd4N24xNnlpWQ?oc=5",
    "when": "2026-12-18T20:49:06+00:00",
    "tone": "good",
    "grave": false,
@@ -115,8 +194,8 @@
    "title": "Ipanema Beach receives free festival in honor of the 100 years of Tom Jobim",
    "summary": "",
    "original": "Praia de Ipanema recebe festival gratuito em homenagem aos 100 anos de Tom Jobim",
-   "source": "Rede MRio",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWF9rQXVRT2xNb0JhWGVab25mOXMxOTFjaGgtb0VzVHNkZzhLel9OMWhvUVVKSnBxYVA4NnNMWmVPaW1Sck1jaV9oOW51dThkVExGU3oxOVBlQnFFUkV4ZzZSem14dmNiX2NtQjIxVFNRUzY1ZWhTNjFKYTdWWkRWTlpCekZNWV94LXZsVW41VXVGSTJuZW9MelNZOWFrSGNXQjdZdkN0RWo?oc=5",
+   "source": "Rádio Manchete Rio",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeURidGRhWGFub0REVUZ4bG5iQTNFcVNPakdzNUhVQTQ5aGd6T19seW03X1Q2UmJ2ZFZqN2lUay02bWJYSG11QlF0OFlXRldNemhILTJ2Y1lOUjZsYTRUY0xXT1JtdnVyX0lMX3lnTVRFNVFRQlpfV1NEakY1d1pFbmxEaDQ2eWpReTRQWEVwQlBSOUtVM2cxcFBicXJBYktFYm9CTDNQLTRBaVct?oc=5",
    "when": "2026-12-18T19:53:00+00:00",
    "tone": "good",
    "grave": false,
@@ -125,7 +204,7 @@
     "ipanema-leblon"
    ],
    "translated": true,
-   "also": 3
+   "also": 4
   },
   {
    "id": "n2be416344",
@@ -141,38 +220,6 @@
    "areas": [],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "n03e13818e",
-   "title": "Japanese tourist dies in RJ after drop on cruise ship",
-   "summary": "",
-   "original": "Turista japonês morre no RJ após queda em navio de cruzeiro",
-   "source": "portalfluminense.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHI0T1ZqYktNaDJsQVEzVFhDejJZa3V1SzNRc1gyNEhxMUN0eGI1VHNaVWVYRXo1UFBzR3FCZ01HckZQMmdkS2FQTXZsMUZJcUoxZklzREhyakEtb1puazctdWNOc3ExOS13ckhGNVljMGNjVmFLaWRHMjVPWVUyODJrTzJseWtkR1VCa0swOWIwQzZLZlVsUENqd1p1WkZlNmN0blF1VDJxa2ZvMXBCYUc1UWdvT2sxSHc?oc=5",
-   "when": "2026-12-18T19:22:24+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nc45ca59a9",
-   "title": "Human leg is found on beach sand in São Conrado, Rio",
-   "summary": "",
-   "original": "Perna humana é achada na areia de praia em São Conrado, no Rio",
-   "source": "Povo na Rua",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HSTlFemt5MzJ0ejIzbjI4NkF3aEZtaks1MlhUQjFrU3RmQ3BuUkpvM0ZvamZrYXZWajBHOUFJNnFjTHdpYzJFZEYtU2RVQTE1STVzV2pjNThjNVVRYTNUTy1VcUcwWVhLSXY3ZQ?oc=5",
-   "when": "2026-12-18T19:17:59+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "lagoa-gavea"
-   ],
-   "translated": true,
-   "also": 4
   },
   {
    "id": "n262f78871",
@@ -202,16 +249,16 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 1
   },
   {
-   "id": "nac8b245c6",
-   "title": "Human leg is found on noble neighborhood beach of Rio de Janeiro",
+   "id": "nb895ab2fb",
+   "title": "Picasso, Joaquín Torres-García, Museum of Tomorrow for free with novelty and more exhibitions in Rio",
    "summary": "",
-   "original": "Perna humana é encontrada em praia de bairro nobre do Rio de Janeiro",
-   "source": "Metrópoles",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObU81cy1yc3pueHExRG5nMkhiQ25qSk04bXlrQ3FHOGlfUl80SXRjTkZ3emp6LTN1RXFOWC12Y1lWN1NkXy1YSUd4TnVlbTVpYmFSSjVDZTRiYU9jbmFZVmVJUzRnd0hLdDBKOUE2RFRoTlZ2VFJpREdBdzNUMDZ0aE9FeWdlbEdNX3BlVnE0OWlBQ2NnMTVudTBkYUMtZU5Kd1d0RDdCdml3Tkdockl5VEMzc1VvTTdPZVo2WQ?oc=5",
-   "when": "2026-12-18T18:40:00+00:00",
+   "original": "Picasso, Joaquín Torres-García, Museu do Amanhã de graça com novidade e mais exposições no Rio",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSk9XYUdBNks4a3Rua3hESF91OXZzZ3kwYkFCVURyNnIzMWdjc0RrRzV3Tm5BeFhZMXpMNmd1MC10QlVyZU5mYlpMenFkVUtGaTg0TzlwbU9mY05iU24yWFlFcXdNRDA4TGxSdVc1LURhWEtMaEFfVy1EOFFfQktKN3pOSFdtVkVsRnVsME1GamxPaFBfdVAwWjJQV0o3MnVfR2ZWdHpnemhfTk1RMmxBcUtIUFUtREJIcnNMbENWSnRjQ3gxMnlIS2tMc3BWREQyRUhwUlVfeUlrcHRrZWRWaNIB7wFBVV95cUxNNFVmNERsdl9sV1BkM3daa1B2VVEwRWltQlNVWTlCdmtXRXUwSlNpLUR5OXdmNGhSdTVac21LdTIxaDBCaVVGVjIwRkhyc3RfWm9UVDdIMGtuYjVycWdjdFFQMHlWVHVaV3dRSkMyckJ5V2ZLV2NRcDJPcDByVjNoOE5QbTQtT0VzcVdzVXI2TzlmNk9IdW5Ob1JDdVdHbHpBSDV4ZkFfeTFYVlpWbHJMaHI4dkhUSWllaGt1Mld1NVN0bjlUSkpSV1RUWkFHTWl0R3J1SGRGRHNTYmM4LUtmZlV2Qmx4bWhMd1R1bGVLVQ?oc=5",
+   "when": "2026-12-18T18:52:02+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -252,34 +299,19 @@
    "also": 2
   },
   {
-   "id": "n31d63d1f2",
-   "title": "Weather in Rio de Janeiro: 86% of rain today with thunder and hail tomorrow",
+   "id": "nfdfecd90c",
+   "title": "Climate for tomorrow in Rio de Janeiro: turn from wind to south announces heavy rain at night",
    "summary": "",
-   "original": "Previsão do tempo em Rio de Janeiro: 86% de chuva hoje com trovoada e granizo amanhã",
-   "source": "www.bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0xENUpRQjhhei02eE1Zc1FsODhHZzR2eWpzYWdWamQ1TmhYTmtxeU9vVXZ2YmMta2ctX0t3bXRma3MyVHdwYnhYNGpYd0xhSjFTdGdBWjBMMXZfRkRsTHFrbExDaVd5VWNvblFvR3VkVzJOZEt5SlVocF83ODBKLTFOZG91MlV6T2UxME9sdTV6QTJXY2Z6SVVxNTAtd1NSbEVVNUtOdXRIM3JXZFE?oc=5",
-   "when": "2026-12-18T18:21:01+00:00",
+   "original": "Clima para amanhã no Rio de Janeiro: virada do vento para o sul anuncia chuva forte à noite",
+   "source": "Portal do Holanda",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcGtmMFFITFBBcy0zWXh1X2xiMXlSX3F2YU9yU1dNVjV4cm9kV0dqVnhvNmhRZTZoWGhpcHI3Um9FMmN4Qnh2ZEgtQWdHVmxCcl9lNklia0djbnVqNHNIeXo1eWwwLUdBRWZoclc0VGhlbzhhQ0VSakQ0UHVkRkFGcE96c292UDFLQ1FEOHowdHM4VDljR1BfWFBGOHJfMV9fR29FOWtSRjY3NnBWWHE0TG1HZ29KTHBRYTllQy1nNllHYS1SZ1ozWlNBMjFrVGZOOEMxSm85RnBHUXpOekE?oc=5",
+   "when": "2026-12-18T18:23:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 4
-  },
-  {
-   "id": "ne1bbc844c",
-   "title": "Check out the time of trade at Christmas and New Year's Eve in the six largest cities in the South of Rio and Costa Verde",
-   "summary": "",
-   "original": "Confira o horário do comércio no Natal e no Réveillon nas seis maiores cidades do Sul do Rio e Costa Verde",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRUsyeEQ1Rjh5VlhZenZreEl0UTZaOW9nY0xCZkNyTTY5eEpBc05LMnd6SGZxVjc3R2dxRVFoXzI5RFV1SmUweVk5Z3l2blByYlhqa1JEV3ZNbDRWV2xKakdTdWpKTDVEQm1xUnlVeGd4a1JhWWlpM2FLUV9OOHA4MWNLMFo2UGJtMXVpSG9paF9SZ1NZY3AwcUw4eWFaaGE0Ulpka3VIQkZuNVFnS0lDMEVGUFVRNzdKVkdxbFpFNW9IT3pHM0JSUXEzdGdaeUdXV3g3d09Hc05RSDl0NTI5MWNvSEJTaEtBMEpwZGp6XzRvYUNOa2Nwa3JnVk1zT1BFdjA0eTFTTGcxUdIBmAJBVV95cUxQMHEzYmhVTjlvYk9OdWVkTW5XTDZrRlV5aXY4c0cwMl80U3lIaFFXSHEwcWQxOW1vMkEzSUllUWxSczU0bXFfei16Y3VQZkh3RDZQbEYyV2x3M3dLZWg0ZHBLdTZMSE9GNC12Um5oUURkUDZQU2pIQThnUmdoLU1DRUt2TWIxaV9NY3JXUS1WVFNmSWFuOWdxYVlocXdQa0dLNHphSEI3bEE2bFV6T2s5NFNiZ0dQU1phQzVmckR1ekFYYzREcGVHZllkS1JZWFpCY192bzUwaThYNERlYVl0dW5KQWt2S08xU3FSZGYwdTZuU0ZvZWxOckJ0Rkg4aHJQblBRMDlyUUctNW43ZGNlbzMxRV9LSVJV?oc=5",
-   "when": "2026-12-18T18:17:33+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
+   "also": 2
   },
   {
    "id": "n27ebf9ebb",
@@ -297,36 +329,6 @@
    ],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "na408538cf",
-   "title": "Rio de Janeiro continues on alert for heavy rain and southern ES has instabilities",
-   "summary": "",
-   "original": "Rio de Janeiro segue em alerta para chuva forte e sul do ES tem instabilidades",
-   "source": "Clima ao vivo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEQ4VVFURkt4TGZFVUoydERNQ1V0aWtBa1padWc0Z2cxVTU0R1ZCTWxBVWFyem5rUlpaXzBVVWZxRkQxZV9MdFY1blRCX0drZE1ValZzeFdFWXpVTHRzWlFDMEZYQ1hYeS1zZEwxdUNwcGthZlI2ZE1UVnp2MTkwZVRxekg2YkFVS2JvUHB0d3V6eVYtNmdaamJ2b0NRZVpUelpVOXZKZTRFclhOaFNnYXdfMTFvdl9pb3l1Skt5V0lWX1hxYVE?oc=5",
-   "when": "2026-12-18T14:18:23+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
-  },
-  {
-   "id": "n631d4d331",
-   "title": "Rio will have 31°C heat and rain showers on the weekend; check out the forecast",
-   "summary": "",
-   "original": "Rio terá calor de 31°C e pancadas de chuva no fim de semana; confira a previsão",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDNFUHZKOXVjUE1WU2kwcnBVRE03OGtlTnhXc1poQVc5Mzhwd01aWDlYMmtPTGxza0N0VHhCUHB4TXZ2UjVMMWkzemFtSjM1dzl2eENzZXdYMTlfWUltUy1haGJMOFJObjJ4UnNPQ09kU2paM3E1Ymtid183d190SXBpRl9faGJkemc4bGgzc011dFM1UEJjdGRjYWdTakVUbHZUX0gwdkhMaXFzWTVsRC1hQ0pYSFdsblBsZ0Vhd3YtVFQwM2dkTXNlcUdidw?oc=5",
-   "when": "2026-12-18T13:57:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n338150a2a",
@@ -361,19 +363,19 @@
    "also": 0
   },
   {
-   "id": "n8cc407c80",
-   "title": "Weather forecast today for Farm Rio Grande (PR): Sun with many clouds and periods of cloudy sky; night with showers",
+   "id": "n66d15555f",
+   "title": "Rio reaches 31°C today and goes on yellow alert for heavy rain",
    "summary": "",
-   "original": "Previsão do tempo hoje para Fazenda Rio Grande (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOZHgyQ1FEQXJ2c3VFZjA3THZuSzZkUVlmbWZMdkUzcmYwT2hwNEltVlZkVVd0ald2SUpzTEZUY3poOXBPalE1X3FKNGkzMHZKSnJkREMxUHlUTlZmc09EZTZsVjdXZXdDSzB6ZnJlZDlfTEQtVVNDdWwtOXQ3XzlhbWVGdHFIR2o1OVQtSDcwdmpmQ0FWSVhvOXo1M19rYnVzc2RZb3VOdXVCbW8wY3F4V2JpTFAtalJrZWNNTGQtR2tEdFpDdDFzckVWazAxX01qeGxnYzRGSmxmMFRQeThqYTFjLVZQdmYzWUVvRGFDenJQdmstbC1yMjFpMzk5VXhWcENtam5NdS1kNk1aVUV4UmJDbzR5bUFlV3IxUVJVc3FoNUt3clHSAbQCQVVfeXFMTS1aR05LSlZxRU9pZHdNdDZCRDA1YnNLa2VuLVNCcEJFTmNTODh2aVM4a001UXp1VzJKWFlHaWE4aWJUeHktNVVUYXZfUWVxTTNWT2U2QWRPNFdKdExhRzdFa2RPSlFvQU9EcTZoRmVzbjByNXdrd3h4czJQcHZ6WUJCQzJQU1NFNnNpU3c1RnU2RnM5VzNwN21uTWpLOUNWN0RDd1ZleHltVHFBdzA1YVVkY0hUeEFlWjlvd2xPRWgtTjdWVDRRdDU2LW9ta0kzRW1tNTlENXRHb1VYdk0zUTJvRm9qdlZvclNhTlRRWGFNXzZraldxcFNNSlkyZW1WLTRKMlJtUXJfWEI1UXNTcFJQbWtJY0xwVmI5eXNyNTBIQVpaMkVFNWU1dHpQSzVxbVdiUmw?oc=5",
-   "when": "2026-12-18T11:08:11+00:00",
+   "original": "Rio chega a 31°C hoje e entra em alerta amarelo para chuva forte",
+   "source": "iG Último Segundo",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVJOTzBBcWFNMVN3VHZhMGVMVkZYclRabGlZVE16YmM1dDlzbUwyUTVZcWNrNGxoQUdHdS1DQ0hOeHc0Z1pVRjh4TDZqMHMteTk5WDcwcTl1SU5LME9hWUtwaXExUHVwZmI0M2xYQXFQVzB5amJ6QTQ5V0xyd1NHd2htNHp5WE5iN3dIZHNDLTJwZnlqWmxZeUgzU2U5WmVWTG53SGtNWE5HcVBuNFdGazROSks4VXY2XzdCODNR0gHDAUFVX3lxTFAtcDNQb19BQ2UxQ3dIdzJmckxRcmh3NS1jNmw0N2VCZWMyWHU5am5uY29ZdkttVkYyY3puNDYwaUpDVkx2akEzek53bHZ6NndqOUhORWV0aHl1R0J4bmRDVmtFTGVUM2diMTBOZkk0OUFqRUFEYk9xS05JU0N1OUZsLTZpZG43eG90SXo4NDFSclVrQjFnYnNpWTlzTXNadWNPWmQ0OGJlNzdGN1BLZE5QQ3B4SC1acDBLcnVXWHF6SnEyZw?oc=5",
+   "when": "2026-12-18T11:48:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 14
+   "also": 0
   },
   {
    "id": "n9229fd1a9",
