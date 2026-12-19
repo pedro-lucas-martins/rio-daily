@@ -1,11 +1,11 @@
 {
- "last": "2026-12-18",
+ "last": "2026-12-19",
  "levels": {
   "airport-road": "red",
   "barra": "orange",
   "centro-lapa": "orange",
   "copacabana": "orange",
-  "flamengo-catete": "orange",
+  "flamengo-catete": "yellow",
   "sao-cristovao": "yellow",
   "recreio": "yellow",
   "ipanema-leblon": "yellow",
