@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T06:37:57.906677+00:00",
+ "updated": "2026-12-19T13:27:29.909428+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-19T00:46:55.465852+00:00",
+ "shootings_at": "2026-12-19T13:27:29.907577+00:00",
  "areas": [
   {
    "id": "barra",
@@ -56,7 +56,7 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 62,
+   "score": 61,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -101,8 +101,8 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 50,
-   "computed": "orange",
+   "score": 49,
+   "computed": "yellow",
    "trend": "down",
    "why": [
     "954 street robberies and 2,416 phone or pocket thefts reported in 12 months",
@@ -262,6 +262,29 @@
    "previous": "green"
   },
   {
+   "id": "lagoa-gavea",
+   "name": "Lagoa, Gávea & São Conrado",
+   "bairros": [
+    "Lagoa",
+    "Gávea",
+    "Jardim Botânico",
+    "São Conrado",
+    "Vidigal"
+   ],
+   "score": 16,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "270 street robberies and 900 phone or pocket thefts reported in 12 months",
+    "50% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "2 crime reports in the news in 14 days"
+   ],
+   "robbery": 270,
+   "theft": 900,
+   "previous": "green"
+  },
+  {
    "id": "rocinha",
    "name": "Rocinha",
    "bairros": [
@@ -279,29 +302,6 @@
    "robbery": 8,
    "theft": 64,
    "previous": "unknown"
-  },
-  {
-   "id": "lagoa-gavea",
-   "name": "Lagoa, Gávea & São Conrado",
-   "bairros": [
-    "Lagoa",
-    "Gávea",
-    "Jardim Botânico",
-    "São Conrado",
-    "Vidigal"
-   ],
-   "score": 11,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "270 street robberies and 900 phone or pocket thefts reported in 12 months",
-    "50% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
-   ],
-   "robbery": 270,
-   "theft": 900,
-   "previous": "green"
   },
   {
    "id": "santa-teresa",
