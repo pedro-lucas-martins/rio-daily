@@ -1888,5 +1888,99 @@
   "direct": false,
   "found": "2026-12-18T16:37:39.245323+00:00",
   "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4394,
+  "out": [
+   "WAW",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "WAW"
+  ],
+  "airlines": [
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-19T15:41:09.869928+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4561,
+  "out": [
+   "KRK",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "KRK"
+  ],
+  "airlines": [
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-19T15:41:30.273712+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-08-19",
+  "return": "2027-08-26",
+  "price": 4760,
+  "out": [
+   "KRK",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "ZRH",
+   "KRK"
+  ],
+  "airlines": [
+   "Lufthansa",
+   "SWISS"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-19T15:41:37.882164+00:00",
+  "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-08-19",
+  "return": "2027-09-02",
+  "price": 4473,
+  "out": [
+   "WAW",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "WAW"
+  ],
+  "airlines": [
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2026-12-19T15:41:50.636803+00:00",
+  "drop": false
  }
 ]
