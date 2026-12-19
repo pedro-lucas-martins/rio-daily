@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:41:04.498139+00:00",
+ "updated": "2026-12-19T17:46:32.267885+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2026-12-19T13:27:29.907577+00:00",
@@ -164,7 +164,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 35,
+   "score": 34,
    "computed": "yellow",
    "trend": "down",
    "why": [
