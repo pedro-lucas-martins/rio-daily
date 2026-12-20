@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T02:04:05.978201+00:00",
+ "updated": "2026-12-20T09:37:57.520429+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-20T02:04:05.976256+00:00",
+ "shootings_at": "2026-12-20T09:37:57.518610+00:00",
  "areas": [
   {
    "id": "barra",
@@ -36,7 +36,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 65,
+   "score": 64,
    "computed": "orange",
    "trend": "flat",
    "why": [
