@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T15:56:58.561504+00:00",
+ "updated": "2026-12-20T17:53:10.698746+00:00",
  "items": [
   {
-   "id": "n655fdc25a",
-   "title": "VIDEO: Truck falls during windstorm in Linha Vermelha (the expressway to the airport) in Rio",
+   "id": "n7c32ced89",
+   "title": "Video: wind blows truck on Linha Vermelha (the expressway to the airport) during storm in Rio de Janeiro",
    "summary": "",
-   "original": "VÍDEO: Caminhão tomba durante ventania na Linha Vermelha no Rio",
-   "source": "NCNews",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnRDUmQ0a0FOTkNBWmZzeFo1bjlrb2FpWk9uWjUwM244SEkwbFpLcXpfMnNTbHgxTTd4U2ZjdWo0M1M1WTdMdUZySGtEYzhFTXlFa3pLQjU5cVRDNFozbVptQU1vSl9CVEFuZnBldVlfVVU1cW9QZ1Yydi01ZDBSdg?oc=5",
-   "when": "2026-12-20T15:50:50+00:00",
+   "original": "Vídeo: ventania derruba caminhão na Linha Vermelha durante temporal no Rio de Janeiro",
+   "source": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnlsMEtwWUJCQUV3S1RJWXdHcFVhTWtaX0pOYS1JZEQ3eW0tTkQ1a1JDZ3lmWnd4bm9NeGx1VFNXNWxkY1ZFX3NYdWlhVll5aEhJMmxZSDBlSUFsSXBwQUJDNGxtdzdpMnhnUERianBlMVdiV05ZRElzTTdGbkhKaWxXMktTMmgzdGdiTHNnN2FGU0lzSlNORGV4VlJrUjBRYXNDanpDQkdXVExGOHdvQVlvZkFCTlg0SHliYlkyWTBpOWlMR2xyaEN3NA?oc=5",
+   "when": "2026-12-20T17:48:20+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -17,6 +17,83 @@
    ],
    "translated": true,
    "also": 1
+  },
+  {
+   "id": "n80db7f364",
+   "title": "Juliana Paes gets a kiss from her husband on beach day in Rio de Janeiro",
+   "summary": "",
+   "original": "Juliana Paes ganha beijo do marido em dia de praia no Rio de Janeiro",
+   "source": "Gshow",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0laS09nd05DMWFpVGVZSWFrSE1OT2hQR1J6Rmgyd1FhMnNPQUpHUk9TVXZzTUV5dG5FNjc5akVxZ09rM1F4VmQwT2xqYzUyalJxaWxZZHN2NkJNamJIdlA3UHlRdUhHV2VpQ2NuQ1ZKZ1U3M3lvNms5ZzBrWWY5N05zR3hFTjRTT0ViYzhtTE0xdXBfRUtaX0lEZFNpeVp3SGfSAbABQVVfeXFMTXhmdDBmS01jU1pzakw3M25fTXU4TjA2dDhOVXduenZtRnctQ196TVdJWDcwbVRZbzNMbE5laXdOWDYwUk9vSTU4RWZJSy1oSGJxZGo4MXdyOWJ3a2ZLQ2lmaDJNdVBhN0NHRmZrUkotVnFiSmZ4eURyeXpMVFVtb3RiT2Vhengxa090a1NZSjNNUzZVdDhfaFJKQkdfb282c3ZyblRkTVMxZkhfXzhTT0w?oc=5",
+   "when": "2026-12-20T17:15:47+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nb13f56f6e",
+   "title": "Rio de Janeiro elects King Momo and Queen of Carnival 2027...",
+   "summary": "",
+   "original": "Rio de Janeiro elege Rei Momo e Rainha do Carnaval 2027 |…",
+   "source": "Prensa Mercosur",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdC0wR2lDRlZwR3F4NmUwa3lGVUV0cVlTM1VjNF94RjZZODV3aVMtdG5KZUlPbW5pNzV5MjU1NFNNSFV4QkZSS1NlRFV1WmJWVFRqNThPQ3Rjb05ESl81TTY1Rmo0b0Rkbzcwa3NHeERRYi12RFA2Z3lKSThvWGFJWTFoWGgtdFotQ3dxOUFkaUFydmZHZUg2Q1BR?oc=5",
+   "when": "2026-12-20T16:34:58+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 6
+  },
+  {
+   "id": "n6f92cfc5a",
+   "title": "Bridegrooms who met in samba wheel turn marriage into carnival in the Historic Centro of Salvador",
+   "summary": "",
+   "original": "Noivos que se conheceram em roda de samba transformam casamento em carnaval no Centro Histórico de Salvador",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ3F0RjU0UUI3MHJXTjk2SlNKLVZObWxpUTMteDVPY3FlY3NhN1NXdVNZZVlYT09mRGpnMWFFZ1RjanE5b0RCbnc2akp0RHo4Q01WcDFPUThRY0ZGandhRjFDQndlZjVDZ0d0ZVNkZlJZdFJIbTlmLV93c1V6Yk10V0VXWmJYVE15dlFwM3FfQWpFUkFYRGJ0dVJGX29EZlo1ZElEVzFQR1hjVnM?oc=5",
+   "when": "2026-12-20T16:15:43+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ne7275abb8",
+   "title": "Madureira Spider-Man saves little wagon dragged by the wind during storm in Rio",
+   "summary": "",
+   "original": "Homem-Aranha de Madureira salva carrocinha arrastada pelo vento durante temporal no Rio",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNnNTZXFjQ3ZzVmtuU21nWEZpTUdOOVIzYV9QdFY0c19yQXJyN3p3U0drLWVoX0dqaXk0cFNVNkFBczN4TlFMQ1NxYTFRd0haQmE3UFNwcFJDWnRpTlRXT1haU1F0WHRFUG13Z2ltY010NHZKaGlNRGRlRHVTcFM3bzlWRG01S09Mdk1tS0lWUjFEWHQwVXBIY2NWcTExRFp6T01EWEdjQnBEZTFqMFJMNTFkdXAtXy14Q3UybzEtaTVrSm1sY3VCd1dNelh0cEZtR19MYlRzQkhnZw?oc=5",
+   "when": "2026-12-20T15:59:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n32f74bf08",
+   "title": "Fernanda Nobre likes beach in Rio on cloudy Sunday",
+   "summary": "",
+   "original": "Fernanda Nobre curte praia no Rio em domingo nublado",
+   "source": "Gshow",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNckpjd1ZoMlZHVEk2andYZWFLcmNUdkJOdjNsa2QtaER6a2RaZ1gtc0o2U21XZGNYU3ZtXzROVjR3anFiUmYwZ3pST2RiNWZPWmZ1c2I1X2hIQ3NNRFlHdzNGU1N2cENYQnlhcEx4SzZ6bGZpV3RFY3VvRHBoQU9RQVhWRmlwX1FfaV90aWdGSTJlMlNCZkx0ekY4X3dQdXItX1dlMHJDOHowSjBINHlj0gG-AUFVX3lxTE5fTXprN0FTRWhlNW45RHZSQ2xDWUpLMXFNVXVIOFpPZUkwc1p5YnNBTl9VeFppMExlNVRNbnEwdk5hSTVrT0lLU3lNUG5vZHRJSmhkMi1EQlYyMEZUcjBUQVkwMnctN1I4dUFnNUlUdVk5dHhnckxZbnJmSm4zYkk0MzdrLTJFNW5EVkFWVjJkMWtSWXFTMDcxdWtLZmpKc0pWeEswNmN5c082TTAwdEJyOW5IOFZSVGRSeG1DV1E?oc=5",
+   "when": "2026-12-20T15:57:28+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n50481a89c",
@@ -32,21 +109,6 @@
    "areas": [
     "copacabana"
    ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nf8834c7b7",
-   "title": "Firefighters attend 206 occurrences after storm in RJ; forecast indicates more rain",
-   "summary": "",
-   "original": "Bombeiros atendem 206 ocorrências após temporal no RJ; previsão indica mais chuva",
-   "source": "OREPORTER.COM",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkwyVjg4NFlsZjVmVndFRURXdnUyS3QyRldwejMwNkcxQjlTdWJfSGdEeG1WdUVFUjRiSG5pQjdZeTZmVGpkSVk2OFNyYkN5STdEZUNCTzZvUjEwc2JIcjlSN0xOMXlBVnp5aU0yS0VWT1hWbUNybzB1X2k1VTF0OFlyTmJEUQ?oc=5",
-   "when": "2026-12-20T15:35:49+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
    "translated": true,
    "also": 0
   },
@@ -123,7 +185,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 7
+   "also": 2
   },
   {
    "id": "n442189560",
@@ -153,7 +215,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 4
+   "also": 3
   },
   {
    "id": "nba94597be",
@@ -292,7 +354,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
+   "also": 1
   },
   {
    "id": "n852523222",
@@ -310,53 +372,19 @@
    "also": 0
   },
   {
-   "id": "n5c6d37624",
-   "title": "Weather forecast today for Pires do Rio (GO): Sun with lots of clouds; rain strokes in the afternoon and at night",
+   "id": "n1451a5692",
+   "title": "Advertising plane falls on the beach of the southern area of Rio de Janeiro",
    "summary": "",
-   "original": "Previsão do tempo hoje para Pires do Rio (GO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdTBmYXlfOGFfVjZlb0VZZVIxbEs5UzByWk80bDJaeTFUdU1LcV9icU0zVGtuZndxWmJfa3phMmE4OTBRQ0x6MjBQVVRfRjE3S0V2SUlHLUxUYkZkWmlLTUF5Q3Iyclc4TjFDc3NWUXpWMVdxYW5icDlCWGhjdEdiT2lPTERkaDF6My15aUQ3d3NYV1hiVTFNTzZKWjV2VTJjX04xcTBwNmctSk5vUk1VRmhXcHlGUDhydVBrdzl3Zlg1TU5tTDZ1cldLUTF1ZWtSY0VRZk9aQldZQnBvZ0RoRENXYUlfOGJHdUpXd0d4SlZodlJEVlpEMnhseUhWcXd3aHBuatIBkwJBVV95cUxPYkxCMlJFbnB3VzBFZGNCZjBybnF5SzRoQUlHXzd0ZEhmUmM3dzVhQWNhRVQ3aFpWM2ZaN2dMclhtbkR0WWszZmtlNFJ2S3ZvdjN5WHNUQVBhWDN6Tnh5dW5oNWZTNmtxbmhWOGxYZVlsaVNab1dlb1JoLTNVdi1Nd01uNDN1eE1wUklNNWUxNk9TVDg4cGlxTzRkTjdYM3JfclBUVGRtX3hiYzJvQW5IRUZzREI3enFWbVR3NXR1UHQtb2FVWjZPUUpZcmhfZi1SMG9CVTZSVXg1NnZhVHgtcXpHREJlWHJSbkVtSGxIYnB3dURuUnpnWk5DZHFmMkxKaUxkMWtac2k2czhhckNoVl9UMA?oc=5",
-   "when": "2026-12-20T05:33:16+00:00",
-   "tone": "caution",
+   "original": "Avião de propaganda cai na praia da zona sul do Rio de Janeiro | #SBTBrasil",
+   "source": "SBT News",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zOTRmMU9ZVWt1YWVtVnJXU0p5NTdpVjJMaUp3UmxIQm1Qa2VfS2ZZM3ZKQmNUM3FRNUJkZGMwanFuMUpab3dXTzRXbkZmVkYtWFZFa0hRdXQ?oc=5",
+   "when": "2026-12-19T23:48:27+00:00",
+   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 17
-  },
-  {
-   "id": "nfdc0e4306",
-   "title": "PF arrests woman with slimming medicines in Galeão (Rio's international airport) Airport/RJ",
-   "summary": "",
-   "original": "PF prende mulher com medicamentos emagrecedores no Aeroporto do Galeão/RJ",
-   "source": "PORTAL MATO GROSSO",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmJYNW5IdXVoUGxSbC1NSDU1WUtPY2JmN2ZzaFdtLVNjRERNODI5WDl5X19NbjFnbzdqTUdSaGE1ME1lZFVDUGhKREt6YlI3dWxBekVHRE41V1RnTElCMGw0aUtiMGdxMzVjSzZQcXpOb2xobXdQb2RxV2UtcHB4Q2lYTHg2YjhFbF9mbHVqRDQtOFd6eW5iQUt0d0x2em40a0NXZ21RVXZ6dw?oc=5",
-   "when": "2026-12-20T01:22:47+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n1bbbc74d9",
-   "title": "Advertising plane falls near Copacabana beach. Images capture moment of fall",
-   "summary": "",
-   "original": "Avião de publicidade cai perto da praia de Copacabana. Imagens captam momento da queda",
-   "source": "CNN Portugal",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbEZ2UzVSUmJDY0ViRl80RWlkMVRyNWtjQVpDS3B2dnE5dmZPemwxa08yd3NsYmdXNnpRTmtObTJEenlJQXBEektqVC1ldDFoX0tyVmFDdnA3eExTRGlaVXlGdUZVbHdYcjA5NnNUa1U0TjVwVFk5WVdWekdmWUNveWtuQkZNa19hT0RSQ1hWb3pULWJxQkY1QnYyTmNTVU5RZDlNUjM5ZjRyYzdSbDdFeHN4WnVYRk5TMDlCbkR6aEltQlFGdjdVMWE5TVN6c1JQQzdRRGJ2dXd1c25R?oc=5",
-   "when": "2026-12-19T22:04:42+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 4
+   "also": 6
   },
   {
    "id": "nfcfc3570a",
@@ -374,36 +402,6 @@
    ],
    "translated": true,
    "also": 2
-  },
-  {
-   "id": "n4c5d0008d",
-   "title": "Video shows when advertising aircraft falls into the sea on beach in Rio; see",
-   "summary": "",
-   "original": "Vídeo mostra momento em que aeronave de propaganda cai no mar em praia no Rio; veja",
-   "source": "Jovem Pan",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSThtdVNfa0IzaG9ETVVORGEwZlV1MHVDaDY2MlZBSXM3ZktjcTBEaHNOZUViV2VBYzNETWd0a0RQbDhhWUw1MVdUOXo0eVVzc2puQ0NRUkpWempIVDVUajdlNGZ1OEl4a3BJZHFUSFVySllaN1RYM2RLcHo5dWI3Wmp0OTZHUGhXeUUxbEpDcF9TQ0ZlNWdDWElFS09scHJaMG5CQldPNjNJR1FWc3VXZEMyOWE?oc=5",
-   "when": "2026-12-19T20:36:24+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n0c719ee97",
-   "title": "Carnival 2027: Rio elects Kaio Mackenzie and Caroline Xavier as King Momo and Queen of the Folly",
-   "summary": "",
-   "original": "Carnaval 2027: Rio elege Kaio Mackenzie e Caroline Xavier como Rei Momo e Rainha da folia",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWnlMTlJaWEVLRHF4Wk5LY25tYVBoRzZWdjhNME9jWUl6cXEtdEdoTzJCMDhPQ1VIZnRWQ1B6RFBxTHNnNmJCNG5IODhvVW9nOTVIX0FJUHNnTVlJOHBxMHBOcWpCcjNKMVg3d0Y2a1I1bXJLZUFRWjdUMnIxYWxCTGpfMUhxZjdhWHZqOThNVllsMWZsZExlamtIdlJiSVlCZ21GUHptWFpQcmtUSHU1bGE1OUc3a1JtRGxJY0hJLUlwVkV3UHM1TURXY1BrM05wVVNn?oc=5",
-   "when": "2026-12-19T19:02:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n982dcd916",
