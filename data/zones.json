@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T17:46:32.267885+00:00",
+ "updated": "2026-12-20T02:04:05.978201+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-19T13:27:29.907577+00:00",
+ "shootings_at": "2026-12-20T02:04:05.976256+00:00",
  "areas": [
   {
    "id": "barra",
@@ -19,7 +19,7 @@
    "why": [
     "1,241 street robberies and 3,477 phone or pocket thefts reported in 12 months",
     "35% more (weighted) in the last 3 months than a year earlier",
-    "6 shootings recorded in 30 days",
+    "5 shootings recorded in 30 days",
     "3 crime reports in the news in 14 days"
    ],
    "robbery": 1241,
@@ -150,7 +150,7 @@
    "why": [
     "675 street robberies and 898 phone or pocket thefts reported in 12 months",
     "21% fewer (weighted) in the last 3 months than a year earlier",
-    "6 shootings recorded in 30 days",
+    "4 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 675,
@@ -198,29 +198,6 @@
    "previous": "yellow"
   },
   {
-   "id": "galeao",
-   "name": "Galeão & Ilha do Governador",
-   "bairros": [
-    "Galeão",
-    "Jardim Guanabara",
-    "Cocotá",
-    "Portuguesa",
-    "Tauá"
-   ],
-   "score": 22,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "115 street robberies and 374 phone or pocket thefts reported in 12 months",
-    "22% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "1 crime report in the news in 14 days"
-   ],
-   "robbery": 115,
-   "theft": 374,
-   "previous": "green"
-  },
-  {
    "id": "tijuca",
    "name": "Tijuca",
    "bairros": [
@@ -238,6 +215,29 @@
    ],
    "robbery": 1018,
    "theft": 1290,
+   "previous": "green"
+  },
+  {
+   "id": "galeao",
+   "name": "Galeão & Ilha do Governador",
+   "bairros": [
+    "Galeão",
+    "Jardim Guanabara",
+    "Cocotá",
+    "Portuguesa",
+    "Tauá"
+   ],
+   "score": 21,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "115 street robberies and 374 phone or pocket thefts reported in 12 months",
+    "22% fewer (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 115,
+   "theft": 374,
    "previous": "green"
   },
   {
