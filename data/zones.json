@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T09:37:57.520429+00:00",
+ "updated": "2026-12-20T15:57:09.727243+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-20T09:37:57.518610+00:00",
+ "shootings_at": "2026-12-20T15:57:09.723854+00:00",
  "areas": [
   {
    "id": "barra",
@@ -27,6 +27,26 @@
    "previous": "orange"
   },
   {
+   "id": "copacabana",
+   "name": "Copacabana & Leme",
+   "bairros": [
+    "Copacabana",
+    "Leme"
+   ],
+   "score": 66,
+   "computed": "orange",
+   "trend": "up",
+   "why": [
+    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
+    "16% more (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "3 crime reports in the news in 14 days"
+   ],
+   "robbery": 539,
+   "theft": 4302,
+   "previous": "orange"
+  },
+  {
    "id": "centro-lapa",
    "name": "Centro, Lapa & Port",
    "bairros": [
@@ -47,26 +67,6 @@
    ],
    "robbery": 3699,
    "theft": 9140,
-   "previous": "orange"
-  },
-  {
-   "id": "copacabana",
-   "name": "Copacabana & Leme",
-   "bairros": [
-    "Copacabana",
-    "Leme"
-   ],
-   "score": 61,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
-    "16% more (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "2 crime reports in the news in 14 days"
-   ],
-   "robbery": 539,
-   "theft": 4302,
    "previous": "orange"
   },
   {
@@ -101,7 +101,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 48,
+   "score": 47,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -271,7 +271,7 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 16,
+   "score": 15,
    "computed": "green",
    "trend": "down",
    "why": [
