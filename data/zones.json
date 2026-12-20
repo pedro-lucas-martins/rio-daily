@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T17:53:24.074151+00:00",
+ "updated": "2026-12-20T22:38:01.128972+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-20T15:57:09.723854+00:00",
+ "shootings_at": "2026-12-20T22:38:01.127414+00:00",
  "areas": [
   {
    "id": "barra",
@@ -56,14 +56,14 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 64,
+   "score": 63,
    "computed": "orange",
    "trend": "flat",
    "why": [
     "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
     "8% fewer (weighted) in the last 3 months than a year earlier",
     "1 shooting recorded in 30 days",
-    "4 crime reports in the news in 14 days"
+    "3 crime reports in the news in 14 days"
    ],
    "robbery": 3699,
    "theft": 9140,
