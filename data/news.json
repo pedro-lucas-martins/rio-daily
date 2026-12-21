@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-21T20:02:46.700248+00:00",
+ "updated": "2026-12-21T21:46:16.399820+00:00",
  "items": [
+  {
+   "id": "n645df319f",
+   "title": "Weather forecast in the Southeast on Tuesday (22): heat fires to 38°C in Rio de Janeiro and 35°C in Vitória",
+   "summary": "",
+   "original": "Previsão do tempo no Sudeste nesta terça-feira (22): calor dispara para 38°C no Rio de Janeiro e 35°C em Vitória",
+   "source": "Brasil 61",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd040eXc4d1Vpak45T1Q5UHN1ZENLWXFKUkJXZ3hEZTlUdFNXcnVhV1c3S3VrVVV5ajFMNXo0OHdwamFERVRYYldCMFF4UFJqVTRhMEhLWGJlT3EzQjJ2dDBYTnNNQUMyTmhtVkZ1RWRON2ZNOVhnMUNTOXF0YXljdFNTelZXWlcxa0tjYXdYWHlwUkFUalJqdzEteUZrelQ3a2xqb09rNFJRcDM5UmlXWk1OMTFGRVZHTzFmclNOc3Z4Z3VPdFZtTTZIMG9qVzVEdEptOHZfX3BYSEXSAeABQVVfeXFMTzdRbzF0SV9xNmVoa1ZfSlBUdEdwcEE1UTFURVlTX0FqNE5DSlRISWlUVC1Ca09aN3kzT1o3Tkk2a194S3hYZnEteUQ1QjJTemtnZVhOaDBLa1BYa2tQRU9PcUZMcG95RUxDOXJ3ZXgzMVRnOTBKODEzazFtNExoempVZkItREdycEVFTklVeVJQdm1Cb2RGY28yR25ickNfbk1fV3dLc0tDMU11SldhSzJJSGh1a1BpM1hWbm9aN25VOG5uU1RqelkwZEtDLW1GTm1FakRvVWVYaWh2aEFIRDk?oc=5",
+   "when": "2026-12-21T21:20:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n61a7b9c3d",
+   "title": "Civil Defense of Rio warns of intense rain in most of the state",
+   "summary": "",
+   "original": "Defesa Civil do Rio alerta para chuva intensa na maior parte do estado",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWTNTSktXdmt5dURLYnI5NzYtMFRWSVF3akVJWHE5RzU4b052WFF6SUxxdTg2bHNxR3U2eUw5eXQ1V1EyNDhYTkZSbWk3cmxQaDRaelgxZVJmLXVZRU4tN2RNVlRXbWhpOFpXNF9va3hMOElvQWE2V0ZvRGE5Rm1Kd2lCLWdpdGZEd0hhNzdDNlk1Qm5xTVBuUDgza25uWjlrN0NfVXk3ZjlIQVZUekNOLXMyZ3AyZHVwS2pjX1R0dkhDbnQ5TFJpLUQ1Q3lEQQ?oc=5",
+   "when": "2026-12-21T21:14:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nf9130d58b",
+   "title": "Video shows truck being knocked down by wind nearby Galeão (Rio's international airport), in Rio",
+   "summary": "",
+   "original": "Vídeo mostra caminhão sendo derrubado por ventania nas proximidades do Galeão, no Rio",
+   "source": "Aliados Brasil",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDgxd2t2QW5OUjFPdGxTOGh3eU5CcWhXSzhQWFZPUVh0XzlXRlNhcGNNUUpFN3ZlN2hTeUt4UlJLS2RLN0VuYzcxYUUwODYxVHJjMkhFVTIzN2tWR1VManVBc1BQRXFqYlFkLUJldGE3TkRoX1k1OVYtRzRraGhzaVo3eUtGLWV4YTdzdzRhUDVyYmtybGJmWmZCWWotTlBkV0g1MW9lbkZOMHgzWDdsZlJ5RHdGckI0NEZOcWdDYTFkbUE2ZmNrak9RdXo?oc=5",
+   "when": "2026-12-21T21:01:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nad1445ae8",
+   "title": "Rio Prefecture releases R $ 51.2 million for Carnival 2027",
+   "summary": "",
+   "original": "Prefeitura do Rio libera R$ 51,2 milhões para o Carnaval de 2027",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3ZRX1NqMm9xOGRjTEoyMXBFWHRoS3ZZTTFyM1IzSjA4UGN3WmYwcXN3Um45bmp6dkdmX0YzSG9ieG1odUlSdjJUUW00T0Vhb09TOENxbXd3d2JDcFppU0huY0VJTWhvXzZnLTJtMElTbjBSQ0tSOW5OQVEzVXFBUEwyUmpkNHF4S1pnUnFBM1lvNjJjY2xBR0VtSUN1Zw?oc=5",
+   "when": "2026-12-21T20:32:34+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "nc298140b5",
+   "title": "Carnival 2027 in Rio: Riotur authorizes R $ 51.2 million in incentives",
+   "summary": "",
+   "original": "Carnaval 2027 no Rio: Riotur autoriza R$ 51,2 milhões em incentivos",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlNTbll1Ykt4OGZCUENqUDR1MGEwaFRMMmJ2OUpuVEh4VWFOUVpXbGsydEI3LVV0eFNZU0lUaVdfVmExSlJoeGVxRXZUVTdTNW5nUWRsRmJKSjBOTkZXLXNwM2RjVmJDVnFUNUNmUGJhdi1kWm1fRV9icXFtRXhMTWp5aXk?oc=5",
+   "when": "2026-12-21T20:30:21+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nf41e899de",
+   "title": "With hail risk, RJ is alert for heavy rains",
+   "summary": "",
+   "original": "Com risco de granizo, RJ tem alerta para chuvas fortes",
+   "source": "UOL Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTRnWnR4cGVtZEd6SXFEcjVCbTdXSm5iYk4zSUMyQlpPUXZBNkpwVE5Qd1ZZUW0yQkJfUktpRElKSUtQRzZEVlU5VnNTWmxzR05jVlpnMUFQbTdqdVMyQk9UQ2drTWE5N1JBSlhkR0owT0x4THZhd2haQ3RnTS11M0JuZnZZZTc4cHBvU2p6dnh0eFI5VkZ2LTVlTTZzWm1IZ3NGOWhDcUxQc013YlJRb2hvakNNV21NS2xHRzRjZzBsM1U?oc=5",
+   "when": "2026-12-21T20:00:25+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n72c1f9eb0",
+   "title": "Black Ball Cord makes New Year's Pre-party with Mingo in Centro of Rio on December 26",
+   "summary": "",
+   "original": "Cordão da Bola Preta faz Pré-Réveillon com Mingo no Centro do Rio em 26 de dezembro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVNwUjM2ZHNyWlJhY2FCVWpSODZQRTdQRmxUWktjaEJ3OG45RHJOZUYtVHc1bDY3NlFGNElBZzRyU1FfYW9VMzNoWmNDSVNLYU5oOW5DcHhaRzYxY3I3LUk1LXJLSXdKRk1idExZd3dsc1JNLVpYV1lxZklIU2gtVnBYS3B1T1NmaGlaSEtjaks1dmFhcTcyOFZ3VFVfa0ZL?oc=5",
+   "when": "2026-12-21T19:52:37+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 1
+  },
   {
    "id": "ne125ccd23",
    "title": "MIS Copacabana announces Free Dating and Memories Season with shows, workshops and lecture by Luiz Antonio Simas",
@@ -34,12 +143,12 @@
    "also": 0
   },
   {
-   "id": "n231e76f3f",
-   "title": "Rains in Rio de Janeiro: State has 101 occurrences and new alert",
+   "id": "nbf98166ee",
+   "title": "RJ records 101 occurrences related to rains since 0h this Sunday and issues new alert for this Monday",
    "summary": "",
-   "original": "Chuvas no Rio de Janeiro: Estado tem 101 ocorrências e novo alerta",
+   "original": "RJ registra 101 ocorrências relacionadas às chuvas desde a 0h deste domingo e emite novo alerta para esta segunda-feira",
    "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNY0R1MDNqY0h3SzA1dnNtU1otU1pqNFFldEVleVdVTzRiWWdjc3VKR0JlWjVLeHFuWG8yVlNycEFVSkJVTEZvQ3M2cE1aMzRBaW1FM2F3U0c1Rk1wSUg3VHdMaVcyMTZGSUl6T0xFYzV2dnNDTGtTZGRGTjA3Wng2SGdPY3JVRkRvLW1xZVdUZklwS18yM3NyM081UGpOOXdXemlGUmZLX24tc1k0cFdjdUFFYzUxQzJ6ajEyUjJXeGZiSWg2NVBhenVXRy1neW41Qm9iWFRPWG9pUmtrdkNRUVpqY1l3bGpDQWtnc21NMXd4Tlc1T212V01uNTUxRnVhY0xQWkxiUV9qdUJMWU54LQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNY0R1MDNqY0h3SzA1dnNtU1otU1pqNFFldEVleVdVTzRiWWdjc3VKR0JlWjVLeHFuWG8yVlNycEFVSkJVTEZvQ3M2cE1aMzRBaW1FM2F3U0c1Rk1wSUg3VHdMaVcyMTZGSUl6T0xFYzV2dnNDTGtTZGRGTjA3Wng2SGdPY3JVRkRvLW1xZVdUZklwS18yM3NyM081UGpOOXdXemlGUmZLX24tc1k0cFdjdUFFYzUxQzJ6ajEyUjJXeGZiSWg2NVBhenVXRy1neW41Qm9iWFRPWG9pUmtrdkNRUVpqY1l3bGpDQWtnc21NMXd4Tlc1T212V01uNTUxRnVhY0xQWkxiUV9qdUJMWU54LdIBnwJBVV95cUxQb242RWVvNzAzZTZiSnJIMkhhNE5sdnBHZHotY3AtbENMUUxaOHhPeDJpS1hzcXFHSUQzbWpvNUhjVTFHa0NrbDIyb2x1QlZVbjdLNFZMUEJNV3Jid2xzSWk4N1Fud2JiZDV0TEg5elFmaFI4RFlFQjllSEZOWnBMQ1QtT01kVU1QV1dBcjR5VmRLaFBWRWtvLVpwSWl5d1FveXl5U3RQME1zamlpYXZ1c3BNb0JtUUNNSWUtUW5iT1VuWGxDUWEyYXpITHdYTDc0MHJORUt0M0dKczhMNk9mZFdEeFF2ajY5WFZ4eDJMOEd4dlBtT2ZDWlo3a0dfdGRfY2lUV2hXZWljc2s2NmxWeW1FdktsaklaY21JNXFaYw?oc=5",
    "when": "2026-12-21T19:43:40+00:00",
    "tone": "caution",
    "grave": false,
@@ -49,13 +158,13 @@
    "also": 0
   },
   {
-   "id": "n38266ae1b",
-   "title": "Cordão da Balla Black makes pre-party New Year free this Saturday at Centro of Rio",
+   "id": "n2e88d9675",
+   "title": "Rio: Oscar Niemeyer's free exhibition at Centro shows drawings until March 27",
    "summary": "",
-   "original": "Cordão da Bola Preta faz pré-Réveillon gratuito neste sábado no Centro do Rio",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVldiU19NVjRoQVVoWHpIekl4Q2h4b191ZkJUMUFFTlIxc1R2WHFDQnViRXI4bE03YS1SRDY1RkFyTzZzaE5OZHVNMHF5ZTBKaEVqWUM1NVhFZ081VDRXc243RDdFT0JfOGloSlhiMm5VMllPdy10YVZFMlBpNGg1TlUxNUZRelZBTDhOMi14Skxhck54RkIybzBCdTRZV043MFNtN2s5MWNSZDZyaWpvT3VMZ2dlTkVGS1p4d0FPTDNJZw?oc=5",
-   "when": "2026-12-21T19:40:15+00:00",
+   "original": "Rio: exposição grátis de Oscar Niemeyer no Centro mostra desenhos até 27 de março",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlJMMHJMV25uWi05YUotU05EMnVzUEhFOS1CVWFpZzN0YTlYeFdJRG5DNUZQTFVKUnBNc1FqM1o2SHF3T1I4MEN1Q2p2bzlRbmZoSWxENGpCend1YjNrVGhhaThPalByVldiSjlWNlltMXdpbDUxQm43djdNbVJYMjBIbjE4SVBhQkE0bVBZeFdLelJXMTRGa3BmMlR2YjBOejNaTE5hMC1GbjA5VUg2Ug?oc=5",
+   "when": "2026-12-21T19:37:01+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -78,7 +187,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 1
   },
   {
    "id": "n584ac1ae0",
@@ -113,6 +222,21 @@
    "also": 4
   },
   {
+   "id": "na751f5255",
+   "title": "Sales of bus tickets in RJ grow 59% for New Year's party and 33% for Christmas",
+   "summary": "",
+   "original": "Vendas de passagens de ônibus no RJ crescem 59% para o Réveillon e 33% para o Natal",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONldRbXo1TWRwRzBsV2U2NGRaTlQ0c0RGZjBDZmw2Vnh2MTQza3BHRVVNT3c4WEZOUXhnNmpHaFM5clV1aWhwU3JsMU1XZW1vR1pHRFlFQ2JJYXY3djBvWHYwajI5ZnA5UkcxSnN2OGhRTm91M3RNUmxQNFpUbksyOUhZdVEtNW95VWFMRVZLb3pkUVJmMjRXLWhtSURyLTdXV0lHYVRfUE5sX2ZhRHpWbjNwNHVXLW1uaVVJVWtvbUtfQmZ0YWVOLWYybEw4cGpJbGdOcg?oc=5",
+   "when": "2026-12-21T19:11:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "nf888702bf",
    "title": "More than 24 hours after the storm in Rio, residents still faced difficulties",
    "summary": "",
@@ -140,22 +264,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 4
-  },
-  {
-   "id": "n2b734b0d1",
-   "title": "Northern Zone residents protest for lack of energy after storm in Rio",
-   "summary": "",
-   "original": "Moradores da Zona Norte protestam por falta de energia após temporal no Rio",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2F1WXBRRVdPQ0FZeDQ1ZldqeGZJekd3ME9lamliczRKY1VMa3VlRjcwQ192OEZJSkdiYXEtbzRLY3oyZ0txX2t4ZmVGSEJBekdjT0lSR2taQ0JmTjZGMzRoRHNwZDRNbzJsMzVYNHE1Ti1razE0RHYxZXQ2SF96clNVVDE4bDR0Q2dfbV9yYTlMUkE4MmdaeGdjZDdiSmV5aERVNEVVZGJjUFYtMm9kOEZVbzRmZ3YwMEtmT2w4QV9YcTl5VDIxQUFmeHU1UlHSAdQBQVVfeXFMTXJvaEZGX0t2enNXcUhMRHJvc3hEOHlLelhsMHF2ZUl3SHBvOXVXNnkyeTN0MmhDWl85MzhkNEswZ1RXbV9TaTRROEUydmdUMnpRNUw4UXltUlRtY0hsSUZnb0NPdmlIYm9DRzJsNGlaQWlCS2Zpb2dxWUYyMm02eWxnTkFhVFVWT25zRFdHSEZueHNXdHl3aUJ4d1JCUks3V3o1OElSU0Q0RzFvVlVYdE53S0p5M3YwRlNWazUzdzFQbUtKdGFqUVE3dUJyLUZGNklzNFU?oc=5",
-   "when": "2026-12-21T17:44:28+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
+   "also": 3
   },
   {
    "id": "na0f0eb8d8",
@@ -205,21 +314,6 @@
    "also": 1
   },
   {
-   "id": "n2b19b56df",
-   "title": "Rio Prefecture opens 16 thousand vacancies for street vendors in the street carnival 2027; see how to register",
-   "summary": "",
-   "original": "Prefeitura do Rio abre 16 mil vagas para ambulantes no carnaval de rua 2027; veja como se cadastrar",
-   "source": "Tempo Real",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DUWFlMXIxWFpYTlJLaklHZWp1Y3lqN1h3cjQxZTJjaXBicjk5Nm9XWnZMcWxsTE9BMWF2R1pNR3B0aWM4d3NBSUt3NnFwY05HY3NkeUtTZU5Vd05MS0NGTjlRSG55NlBfVU1JUlNNMmZfZnZ1OFlxRzhRM294dw?oc=5",
-   "when": "2026-12-21T16:42:31+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
-  },
-  {
    "id": "n073145b00",
    "title": "Carnival 2027: Rio expands to 16 thousand the number of street vendors allowed to work in street blocks",
    "summary": "",
@@ -232,7 +326,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 2
   },
   {
    "id": "n962d10c4e",
@@ -265,53 +359,6 @@
    "also": 2
   },
   {
-   "id": "n8678ffd78",
-   "title": "Rio's Summer Festival is a New Year's party gift for Rio de Janeiro",
-   "summary": "",
-   "original": "Festival de Verão do Rio é presente de réveillon para os cariocas",
-   "source": "Eu, Rio!",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzN5Wl95R0tfVkgzVERac3d1R2ZyNGxvQ3pFaXkxcG9BYmlqZFJ2eTNnd1NNbnZTdW5Vd2t6dWF6V1hWY1lFamxLWXJrOW1hdk5yX3pOODFsd2NZQ3ByT2YxQW9jVFdpenNlZDZGM3RJLVd4Wkh1NjdmeUFRamZMTGYzNld2dnY0UjVPYTExQVdTRVZNajlVVXlhM3U0WlF4VS1QU2FiNmM?oc=5",
-   "when": "2026-12-21T16:11:36+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "na619392c6",
-   "title": "New Year's party in Copacabana: parking will be prohibited on 29 streets",
-   "summary": "",
-   "original": "Réveillon em Copacabana: estacionamento será proibido em 29 ruas",
-   "source": "VEJA RIO",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9STWpCUC1oSDVSTkliZW9VRFVUaTZIWHNwd0dTWE1rcGdrNDVtZXJzQXRoNVpaSy1zbWpPalNpWGdXOTc3TFlOMG5Eek5pbjlUaFdNOEZZZ0xDeHRNN19namRGeWFjT2g3aHFKOA?oc=5",
-   "when": "2026-12-21T16:00:59+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 4
-  },
-  {
-   "id": "nf24e168d3",
-   "title": "Cruise ships in Rio: Pier Mauá predicts 15,000 passengers until the New Year's party",
-   "summary": "",
-   "original": "Navios de cruzeiro no Rio: Píer Mauá prevê 15 mil passageiros até o Réveillon",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3M2WWo4RFlIR2lqMVFqOVR6TEZ0eVpFbEg3elIyTkxEclFIUDJ6aHZXY1c0anBWLTRid0RlU3RaZ2F6WU9IaENzdURSb0ltTHd3RmVjMGl3dXdJXy1fb0VjdWN5OEZwQ3d0eUppQVhXNGNPQkpzOFlfbDdjZElOb1NDX3FfSEFkbXU2VmtB?oc=5",
-   "when": "2026-12-21T15:56:31+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n295062cde",
    "title": "60-year-old woman is arrested after trespassing and stealing wiring in Copacabana neighborhood",
    "summary": "",
@@ -342,51 +389,6 @@
    "areas": [],
    "translated": true,
    "also": 1
-  },
-  {
-   "id": "n0e6c55aca",
-   "title": "Heatwave should bring thermometers to 39°C at Christmas and New Year's party in RJ",
-   "summary": "",
-   "original": "Onda de calor deve levar termômetros a 39°C no Natal e Réveillon no RJ",
-   "source": "A Tribuna RJ",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGpyall3dzdHZ21FdnNFTFUyZ0ZYSEV5YTBUdFI1UkRpT2E2eElwSXZWaHp5a1hjOFJRUGF5bWlLaWhKWlNBVVAtQllMTWVtUXVoUjI2NUlFYlNEX2t5ZERJQ2xWMU5uZEgtUUxjWmUtUW1URklUdzRQellYcFNMTTJEVE96c09VYmpZRVhLQ0ZudnBNQ2hkLXpLNnI2aHI4cURlQW9DbHVsMFU?oc=5",
-   "when": "2026-12-21T15:16:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n15de431c9",
-   "title": "Erika Schneider enjoys beach day in Rio with friends and receives compliments",
-   "summary": "",
-   "original": "Erika Schneider curte dia de praia no Rio com amigas e recebe elogios",
-   "source": "Página 1 MT",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajMzSTRwOEkzXzRDQjlFT194d3dQRktobkM3enZmWmZkd1huUGZCUm1ibjZLem5TUjVSZUJwbFRtQ1NQeUJwbWV3RjNaSXBLaUd6c1o5YzFYMWVzclVhRVJpb1Uwa01CamFGb3dqWUMybVVKLTBBVThaVTZzMC0xRVlXZEhtdmdIQjY0M2p6WFJxaWpreWxyVzlIc05rNHdSZll0WWNSdw?oc=5",
-   "when": "2026-12-21T15:13:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n5ee2f7608",
-   "title": "Weather forecast in Rio: heat can reach 38°C in the week of Christmas",
-   "summary": "",
-   "original": "Previsão do tempo no Rio: calor pode chegar a 38°C na semana do Natal",
-   "source": "Orla Rio",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVlVRl9Md09ZcmpUUDFMMkhUVWZBVzJBbXFQYVQ3WXBxY3ctc2pzblg1dU9SckNFdmZmZWdXTHNPX3d2Z0VXRE1NN0NmaWZVSWRqMi1Xd0t0bmhrMXlKS0tLSG5mTWpuLVl3TkUwUmdLekZCcEVjWkt5N1RfZDIzU21DZk5XTWMyTDNfTzhXLTZIWEdGTm5KWjY5UlFfTDlZWnlPYzA2Nm1JYW9IZGkwUE9Law?oc=5",
-   "when": "2026-12-21T15:03:08+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n868da3557",

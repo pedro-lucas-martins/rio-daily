@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T02:25:44.668198+00:00",
+ "updated": "2026-12-21T21:46:24.089424+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-20T22:38:01.127414+00:00",
+ "shootings_at": "2026-12-21T21:46:24.087572+00:00",
  "areas": [
   {
    "id": "barra",
@@ -33,40 +33,17 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 66,
+   "score": 70,
    "computed": "orange",
    "trend": "up",
    "why": [
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
     "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
+    "4 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
-   "previous": "orange"
-  },
-  {
-   "id": "centro-lapa",
-   "name": "Centro, Lapa & Port",
-   "bairros": [
-    "Centro",
-    "Lapa",
-    "Saúde",
-    "Gamboa",
-    "Santo Cristo"
-   ],
-   "score": 62,
-   "computed": "orange",
-   "trend": "flat",
-   "why": [
-    "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
-    "8% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "3 crime reports in the news in 14 days"
-   ],
-   "robbery": 3699,
-   "theft": 9140,
    "previous": "orange"
   },
   {
@@ -84,12 +61,35 @@
    "why": [
     "1,345 street robberies and 1,403 phone or pocket thefts reported in 12 months",
     "11% fewer (weighted) in the last 3 months than a year earlier",
-    "9 shootings recorded in 30 days",
+    "7 shootings recorded in 30 days",
     "1 crime report in the news in 14 days"
    ],
    "robbery": 1345,
    "theft": 1403,
    "previous": "red"
+  },
+  {
+   "id": "centro-lapa",
+   "name": "Centro, Lapa & Port",
+   "bairros": [
+    "Centro",
+    "Lapa",
+    "Saúde",
+    "Gamboa",
+    "Santo Cristo"
+   ],
+   "score": 49,
+   "computed": "yellow",
+   "trend": "flat",
+   "why": [
+    "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
+    "8% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "3 crime reports in the news in 14 days"
+   ],
+   "robbery": 3699,
+   "theft": 9140,
+   "previous": "orange"
   },
   {
    "id": "flamengo-catete",
@@ -101,14 +101,14 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 47,
+   "score": 46,
    "computed": "yellow",
    "trend": "down",
    "why": [
     "954 street robberies and 2,416 phone or pocket thefts reported in 12 months",
     "22% fewer (weighted) in the last 3 months than a year earlier",
     "1 shooting recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 954,
    "theft": 2416,
@@ -184,7 +184,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 32,
+   "score": 31,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -262,29 +262,6 @@
    "previous": "green"
   },
   {
-   "id": "lagoa-gavea",
-   "name": "Lagoa, Gávea & São Conrado",
-   "bairros": [
-    "Lagoa",
-    "Gávea",
-    "Jardim Botânico",
-    "São Conrado",
-    "Vidigal"
-   ],
-   "score": 15,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "270 street robberies and 900 phone or pocket thefts reported in 12 months",
-    "50% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
-   ],
-   "robbery": 270,
-   "theft": 900,
-   "previous": "green"
-  },
-  {
    "id": "rocinha",
    "name": "Rocinha",
    "bairros": [
@@ -302,6 +279,29 @@
    "robbery": 8,
    "theft": 64,
    "previous": "unknown"
+  },
+  {
+   "id": "lagoa-gavea",
+   "name": "Lagoa, Gávea & São Conrado",
+   "bairros": [
+    "Lagoa",
+    "Gávea",
+    "Jardim Botânico",
+    "São Conrado",
+    "Vidigal"
+   ],
+   "score": 14,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "270 street robberies and 900 phone or pocket thefts reported in 12 months",
+    "50% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "2 crime reports in the news in 14 days"
+   ],
+   "robbery": 270,
+   "theft": 900,
+   "previous": "green"
   },
   {
    "id": "santa-teresa",
