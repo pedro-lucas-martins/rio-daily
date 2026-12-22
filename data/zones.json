@@ -1,9 +1,29 @@
 {
- "updated": "2026-12-22T04:00:56.654295+00:00",
+ "updated": "2026-12-22T17:50:23.453617+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-22T04:00:56.652760+00:00",
+ "shootings_at": "2026-12-22T17:50:23.451419+00:00",
  "areas": [
+  {
+   "id": "copacabana",
+   "name": "Copacabana & Leme",
+   "bairros": [
+    "Copacabana",
+    "Leme"
+   ],
+   "score": 75,
+   "computed": "red",
+   "trend": "up",
+   "why": [
+    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
+    "16% more (weighted) in the last 3 months than a year earlier",
+    "3 shootings recorded in 30 days",
+    "4 crime reports in the news in 14 days"
+   ],
+   "robbery": 539,
+   "theft": 4302,
+   "previous": "orange"
+  },
   {
    "id": "barra",
    "name": "Barra da Tijuca",
@@ -13,37 +33,17 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 73,
+   "score": 69,
    "computed": "orange",
    "trend": "up",
    "why": [
     "1,241 street robberies and 3,477 phone or pocket thefts reported in 12 months",
     "35% more (weighted) in the last 3 months than a year earlier",
     "5 shootings recorded in 30 days",
-    "3 crime reports in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 1241,
    "theft": 3477,
-   "previous": "orange"
-  },
-  {
-   "id": "copacabana",
-   "name": "Copacabana & Leme",
-   "bairros": [
-    "Copacabana",
-    "Leme"
-   ],
-   "score": 70,
-   "computed": "orange",
-   "trend": "up",
-   "why": [
-    "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
-    "16% more (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "4 crime reports in the news in 14 days"
-   ],
-   "robbery": 539,
-   "theft": 4302,
    "previous": "orange"
   },
   {
@@ -55,7 +55,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 58,
+   "score": 56,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -78,7 +78,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 49,
+   "score": 48,
    "computed": "yellow",
    "trend": "flat",
    "why": [
@@ -101,7 +101,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 46,
+   "score": 45,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -115,6 +115,26 @@
    "previous": "yellow"
   },
   {
+   "id": "maracana",
+   "name": "Maracanã & Praça da Bandeira",
+   "bairros": [
+    "Maracanã",
+    "Praça da Bandeira"
+   ],
+   "score": 34,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "1,395 street robberies and 2,766 phone or pocket thefts reported in 12 months",
+    "23% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 1395,
+   "theft": 2766,
+   "previous": "yellow"
+  },
+  {
    "id": "sao-cristovao",
    "name": "São Cristóvão",
    "bairros": [
@@ -122,7 +142,7 @@
     "Vasco da Gama",
     "Caju"
    ],
-   "score": 36,
+   "score": 34,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -144,7 +164,7 @@
     "Vargem Pequena",
     "Grumari"
    ],
-   "score": 36,
+   "score": 34,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -155,26 +175,6 @@
    ],
    "robbery": 675,
    "theft": 898,
-   "previous": "yellow"
-  },
-  {
-   "id": "maracana",
-   "name": "Maracanã & Praça da Bandeira",
-   "bairros": [
-    "Maracanã",
-    "Praça da Bandeira"
-   ],
-   "score": 34,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "1,395 street robberies and 2,766 phone or pocket thefts reported in 12 months",
-    "23% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 1395,
-   "theft": 2766,
    "previous": "yellow"
   },
   {
@@ -267,7 +267,7 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 14,
+   "score": 13,
    "computed": "green",
    "trend": "down",
    "why": [
