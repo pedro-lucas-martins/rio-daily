@@ -1,6 +1,243 @@
 {
- "updated": "2026-12-22T17:50:16.096962+00:00",
+ "updated": "2026-12-22T19:59:04.455437+00:00",
  "items": [
+  {
+   "id": "nb882d9da3",
+   "title": "Rio de Janeiro reaches level 4 heat and Civil Defense emits red alert",
+   "summary": "",
+   "original": "Rio de Janeiro atinge nível 4 de calor e Defesa Civil emite alerta vermelho",
+   "source": "www.band.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNemY0TVBqVXV4dHppM3pOVkk5V21RNkZ3U00ydGliN2ZvUktNZl92Nm5pNDhIX2d3ZG5zZHBsc1FueHhIWkc0ZloxaFk5M0x0ODJ4QjFLR2p0STlTWWlERjdYalVla3VaZ052STJJT2huczJHTEwxcXNaTGttYTVzZGRhR2lHRTFSd1UteXJwZDZHT2haYU5saFVmMVdkSzdnSVZLYmF1MmtFMFBCd1k5RA?oc=5",
+   "when": "2026-12-22T19:45:08+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 14
+  },
+  {
+   "id": "n53510aff3",
+   "title": "Video shows military police helicopter surrounding bandits on the run on Red Beach after shooting at the Helm",
+   "summary": "",
+   "original": "Vídeo mostra helicóptero da PM cercando bandidos em fuga na Praia Vermelha após tiroteio no Leme",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb0JERkowRk1rZ3RwNTA2N0VfYnlEUHo5M1c1VjFlYTdhTE5VVi1lQ3cyVXJGMEdpWGItcEd3dHZvWDRlUE4teWVJMmtwRWxkeWU2bnZYTENkdnFZdDYwMGkxdl84RjNQcVE5SjV0VWVTSGlWTmJZQlBkR1o1SnBGZWl5aHhEM3g5enRiYjUxdUVhX0c1bWVOVi12VWZsdUlPeUFTbWg4UTZOZFJ5UWdBeDU4SXdTS1ZnUTh1Z1ZTZ3E2dVNEM2t6dHQ1UVRIdWQtLWRXcFFzZGlQRER2MkthaE10cEXSAfMBQVVfeXFMTTByQzdDcklPc1FFMVJ3d2YwSmRBUnhlR1o2bUFsaVVQY2JZaHlvWWEtSHNVWFFaZDU3akpHY1VxVk5LU0UwLUh2ZGxRTjk1YnFTMkJpc2t3dlNqanQ0RjYwS2dMZzVxeWFpNnh5RDRHM3VkTW1USUUtcDVWbXJvb0J5c2tyOTRMQml6UzJwR2dtSURLYzlEbTlTMDNPY1o1ZnBmMUhiLWRBeE8zcXM5OUk2Z2c2bDVnN2lzS3JZc0MwaWk3LVFScUgtUEQ0amotYmRIQndZYUQ0NVZHS3d6MWVDMEk4dkh1djFpRk9HWUdxcUpF?oc=5",
+   "when": "2026-12-22T19:19:07+00:00",
+   "tone": "bad",
+   "grave": true,
+   "crime": true,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n48cd4b6c3",
+   "title": "Rio enters Heat 4 and Civil Defense sends severe alert on Tuesday (22)",
+   "summary": "",
+   "original": "Rio entra em Calor 4 e Defesa Civil envia alerta severo nesta terça (22)",
+   "source": "SBT News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW5NRkVDTURYR05JWnFyVnVGb3FfMU90MHM0dHpFMFpfN1poTzBBNnlvNkwyWDlBTGJOb0MyQ29ocVdQTzg0N2ZIV1BiTDl6UmNzYTFkVHFFTEQyR21IR3dOOU80RkF5ZFpVdllnam5fOU1tZUtzZnlWaXE0cEU3RlgzVkMtb0R5RG1vRlVOVlFPOWYtUTBaNmU4Q2NCUlZ4dDVJNlZKZGlQWFIxaFc5ZzZ3?oc=5",
+   "when": "2026-12-22T19:17:17+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n0d8222591",
+   "title": "Rio expects to receive more than 5 million people at the New Year's party; Copacabana will have special Christmas show and reinforced operational scheme",
+   "summary": "",
+   "original": "Rio espera receber mais de 5 milhões de pessoas no Réveillon; Copacabana terá show especial de Natal e esquema operacional reforçado",
+   "source": "Rede MRio",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTGFwQ1ljT05kaEV6cDRITmhzLUUwVGNTVVJFVTJ3WHRjWWVSR3FGVTVRSzJBRE95dU9FTUg0WXFHWUZtb1lzREx6TVhIcmRLeG9qblpuUkhCMEFxQ2RBcmM0blZqb3Q3b0ZxTFV4VmNMT29xcTJHMU5Hdld0ajIxZzh4MnAyc29YaThlMnRpd2laWS1lelpwQ1llT3h1VU1JZEVXRmJKc1dXRXptNVF1dll6bUZobGdRNERvalVrQWo4MnNWYTd0WkM2eGJzOFJIM3JwRmt3S2MwOUdROW1ndllSZ0xaT1QyNVAxdg?oc=5",
+   "when": "2026-12-22T19:13:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 5
+  },
+  {
+   "id": "n8106a3a10",
+   "title": "New Year's party 2027: Rio expects 2.5 million people in Copacabana and will have drone show inspired by Harry Potter",
+   "summary": "",
+   "original": "Réveillon 2027: Rio espera 2,5 milhões de pessoas em Copacabana e terá espetáculo de drones inspirado em Harry Potter",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPS1NtWmhmcjZZSnBvR2RsQy1xNEx1d3VJaGdrLUEwcHJlVEU0cGVMREZMeDNraDRmUV8zM1VudmxvcDRUSVY5MzNCWEtONzNXUjFLY2E3cl83SUNMcVRnSlFyUVViSHhkVUtJU3Y2djV1SHNxWDV6TmJnRmY3TUJtUUgzam9BUFZhd21fekdHVlg3NkNzVThMMTJxd2ViZ3ZnSlRfaVBXUktfOHZTeC1RaGVDMkc2Y2JGREhuOUpTSTNHTGh2RkUzaXlQUWpmczNlWHRVaGl4R0tSRlRsTkU1VmU5YUx4RDRBaEFWejZVMzBaYTJ2b3Z3eUpnWDhDZ9IBjAJBVV95cUxQOUg0S3pITlJncGp0TVRwQXBEREtQUW5VdGRoS0JTYzhCUlQwc1RSamsyaUdXNnp5WnRVS0tGSXI4dGU4SUlGSTYzcThJR0ZZc0RIdlhTTHFCX2pNWFlsSkZTZGluWm1VUmI4bGwwQmZud3NSVk5RQkhXZjBqSEdQODVDanMwd1ZiTklPWnczcDY5X3B6XzZLOHdzanMzNFNJeWFwSlVpLVlkUTYzd0ZDNzZhVDhxZUFtaEV3RW8xOFRfS2xlRWpiVklWN1BSUGVzNFVxN21TS1lBTTcyWmJqMmc2WW1XakFfemt5eWNzN01xQng5bWVXRHhzaFZRaTZHaWV1OS1kV3NaRE55?oc=5",
+   "when": "2026-12-22T19:07:18+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "naa936e37e",
+   "title": "Rio party New Year 2027: get to know the special traffic operation",
+   "summary": "",
+   "original": "Rio Réveillon 2027: conheça a operação especial de trânsito",
+   "source": "REDE BRASIL DE TELEVISÃO",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1V0TG1ISEEtX1k3MTYwa2NnV2tjR1JSRXpVNHA5ckQ1VnFBemJtV3Zvb1FHUENfMWV3X19RVmVLeUxnWDk0R191dmlPY3ktejdPX2lsdVlLbnNsTTFUanAtRnM0OUozQ0ZpSEM3bl85anJZSjBtUXNqRUFxVlNxRHhGM0VNMzdmLWpKU1JiaV96YXdYTzFj?oc=5",
+   "when": "2026-12-22T19:04:19+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nc9d0d4638",
+   "title": "New Year's Eve party 2027 in Copacabana: Xande de Pilares and Revelation at the turn, with rust",
+   "summary": "",
+   "original": "Réveillon 2027 em Copacabana: Xande de Pilares e Revelação na virada, com Ferrugem",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjFQZWFPN1czWjJzUXpTRGNWdWhvbV9mYzN0Vk9VWHFoaktXOFNITy1iRlJlbV9FUjVjbzM4NHJnZU1kNUZDajdlS2JDaHhpSEpscjJrZFJIaGxReXI4RDAxdVM0RjZVZDF1dGx4V2tYdDdrX2NVdC1mSDI1N0Y4aUk0V0RSWDg0Q3NOMlhtaVdaaDZVTnlTenFMZ2s5Zw?oc=5",
+   "when": "2026-12-22T18:53:45+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n82be6aee5",
+   "title": "Planning Rio New Year's party 2027",
+   "summary": "",
+   "original": "Planejamento Rio Réveillon 2027",
+   "source": "riotur.rio",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkV5dlRNREM4ZFoxQ29XUk43MU5EWklPYVFZeTY4YjZoY25mQlNGOG94NzBhdFM2X1RhSGVaa1l3QVBiYTZHMEtsNklHTjIxTElEa2x1MGlrVkdSdVFnbExqaG5XLURGa05vZDl3ZkFFUXJWNDh1THRMT2E2Z1JLZUZ1SmFoUlZBS3d0WHRBdlZZSXlLR3E5b2FfaTh2UUdtRjd5Q3JuQl9PUzBMQkE?oc=5",
+   "when": "2026-12-22T18:48:18+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n098f40e55",
+   "title": "Priscilla performs the Eco Tour at the Flying Circus in Rio, on March 12, 2027",
+   "summary": "",
+   "original": "Priscilla faz show da Eco Tour no Circo Voador, no Rio, em 12 de março de 2027",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVHc3cVlybVpqS0UtMkZVY0FESzZVLUIxOUhvZlplaGlYbGt6R1hrYUZ6Q0lfcWxtRUlIRU03NjZxdGxXa2ZUcUt4MEozNGdLWFNfRkxjbzlVSEU2aUdhQW9Rb2pfb2twVUxHeDVxV3F2dmdJajJia1g1WVhaQ0VNVDcwTXlXOXc?oc=5",
+   "when": "2026-12-22T18:38:11+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n26b4b710e",
+   "title": "Rio enters Heat 4, penultimate level of the scale, and mayor makes alert",
+   "summary": "",
+   "original": "Rio entra em Calor 4, penúltimo nível da escala, e prefeito faz alerta",
+   "source": "VEJA",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVRqZF90QjMyTlFkelJCVTNYcXJydHloQjRHekdnQ2R0YkV0ZkQyVy15WEFaZW1SLXNMZThqME05djl3cjBnT3Z3V0Vzd1JMdld1anFOQmdKenNZN3lUUjVBYWxVSTNWVnpmR2RzeUlPMFFid0ZUM19BVk9RVzU1alAtb3pqNUlwd1d0SVVCRUdmUGE3TXBDQjR6V3lDcDdXT0N5WQ?oc=5",
+   "when": "2026-12-22T18:18:07+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n5538cce03",
+   "title": "New Year's Eve party 2027: Forbidden parking on 29 streets of Copacabana and the Leme; see list",
+   "summary": "",
+   "original": "Réveillon 2027: estacionamento proibido em 29 ruas de Copacabana e do Leme; veja a lista",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmRMMnRPQ28wSW5NWTk0T3VkZmlwdWU0a2F3UnV3UEdCNGJxbHh0RFpRWFRzbTFvMFhSWFEyT3E2WDZnZ19vcTJSTFRUd3lBaWJ1dkJYT1ZqQTBoeUxMS0t2N0VpUDhvaWRwRDhjYUpBSGxJbl8xZXRuRWh2TmFnMC1MckVnTGpfUi0xam9pQkg1ZHZWTTVnU0kwTEN1UQ?oc=5",
+   "when": "2026-12-22T18:12:31+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 4
+  },
+  {
+   "id": "n07a9b9192",
+   "title": "Weather in Rio de Janeiro: 32°C heat with a feeling of 39°C and drizzle",
+   "summary": "",
+   "original": "Previsão do tempo em Rio de Janeiro: calor de 32°C com sensação de 39°C e chuvisco",
+   "source": "www.bra1.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZFpRX0VBcVVCNDhNMmxIaFluRF9YSDVTSXJHaFBmMy1kZmdXRDFZa1F2TDJ6YzJIdkhudmNhOTN4dGtSWE9TdU1xWmVFRE85WGFNeHZnRDJaRm1aTTFKX0VwM29jQWs3UWFsTkhIWEliX1VfWUlpQkI0SGNIYll4RFRlcVZiaHhrX1pib0h4UW9LdmY0OFhnbXFrUVB5eWJhRDRGSFd2amxqMnczRUdmMFpJRUdZVUYzN3RzMEQ5WmFRNUhJWlhOM09n?oc=5",
+   "when": "2026-12-22T17:59:22+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n37acc9156",
+   "title": "Heat 4 in Rio: 76 cooling points with water and shade; see addresses",
+   "summary": "",
+   "original": "Calor 4 no Rio: 76 pontos de resfriamento com água e sombra; veja endereços",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSlNPNmRXT05XcEZKR2E2bmdTa19zdHlsaDJaWUtvZEFhS1BGU1paSk9jTWhoNHZoak9jX1BKTW9DMktkZzZPUnRab1Vxc3dZbWlVWlQzMndOX3J1YlhsZzg5SFkyOUU3YW0xNDFGMFBrdndodkxrTDIyZUo5TmdTSWxMVFRBT1hVUGxDTnZ4YzhwYzdwSG5GT3hkdw?oc=5",
+   "when": "2026-12-22T17:53:26+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n126bd224f",
+   "title": "Carioca da Gema in Lapa has New Year's Eve pre-party with JP Silva and samba until January 2",
+   "summary": "",
+   "original": "Carioca da Gema na Lapa tem pré-Réveillon com JP Silva e samba até 2 de janeiro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmVvZ2FKNS0zeFZIM29CSS1KWVNPT0FNN1laN0J2eWhEb0hEREpFcTdIQXZNMEFVUjZJXzZjQ1pBSUpRMVNhd3VlYWdyenVFOU10Wmx3U2ZiU3JMb05OT1NCbDY2S2ZDVEVxR0ViTmNDRUhJb2c3Z0o5bFkyR0RMTWtOYXV3UndCdVhVTlVVYlkxcHpzSVFJazNNWDNnQ0pmR2J1SVlhSUVnRGJBNDJNeVFfZVpBZDFYTTJQTFdQcEh2TVE?oc=5",
+   "when": "2026-12-22T17:53:23+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n5ac434164",
+   "title": "Rock in Rio and Corona announce new global partnership at the festival",
+   "summary": "",
+   "original": "Rock in Rio e Corona anunciam parceria global inédita no festival",
+   "source": "Visite Brasília",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3lWUnprX01MdWdNMWRRZ1JSQS1aUzI1bkRFWXRXUFVvYXk4cWM0cE5DUlZHbkQtaGRpX2wyZVhvdzl4RWJ6bThSeV9sVnVqdXFDMzRWYkVwS2UtcnNFSmFwaTlnUDdnWTRzWnZOSks4WkEtVU8zYVV2amI1LUxhWjZjSVd5OWJwTWZBT0FvSk5zRlhjd0xBVmZqYXdwamFkOEdJemt4dw?oc=5",
+   "when": "2026-12-22T17:51:24+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "n2c637d396",
    "title": "Yan closes 2026 with marathon shows in Rio de Janeiro and performs at the New Year's party of Copacabana",
@@ -49,19 +286,19 @@
    "also": 0
   },
   {
-   "id": "n1796107c9",
-   "title": "Rio Civil Defense sends severe alert; city enters level 4 of Heat",
+   "id": "naa295b983",
+   "title": "Exclusive: men hidden in stones of Red Beach are arrested by the Rio Military Police",
    "summary": "",
-   "original": "Defesa Civil do Rio envia alerta severo; cidade entra em nível 4 de Calor",
-   "source": "UOL Notícias",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS0p2X0g5R1l6VlBKWGxmdVREOHVab1dsdF9aWkVaRUZrck5ZaXdDel9QcEpaZnFWeE11Y2NaSEVFdkJNZ1FwQ2dIdlRTZjdTRVNrVTlPV2tmQUN4ei02ZWkwbmphRTJtc2tfbENLNDg4bjJVTU5DNE5pTVJZUmhzd0NlTU9FazNPUFZpc1dFOHB2SHVYYVdjVzhaUFkyX05KYTlmWnN0ZmhJRndaUUhUWWFlQnplQ2hrYko0dXpUb2dpVkphQ3VXQnhJaEgtX0R3RTNxX3RnZ24yT3J4U1E?oc=5",
-   "when": "2026-12-22T17:18:51+00:00",
+   "original": "Exclusivo: homens escondidos em pedras da Praia Vermelha são presos pela PM do Rio",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDRvQ1Z6WW1INW96MFRCLWFBRnp2NHpjMEp4SkRFazJqYjlESldTNWd0Xzltb3U1aGRPZ29CMFJESUFCbndEc2ZsTDNNYk9udEY3VVRmWktEaG5ja2xuN3VoRzhLUDZ6NWw4Y0JNX2xqSjBURWZMUDBQZjRFOHlBVElYQU5KQmRNcGRiTlFOTXdPaVk1Q1lrakFqVFhreC1jTmstSUozVTAzQWtNYm93a0ZhTlEyOWJtN2k0R0VoTWxCbWk2UmVCNHo3Szd2dzF6X0E?oc=5",
+   "when": "2026-12-22T17:20:34+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 5
+   "also": 0
   },
   {
    "id": "n19033863d",
@@ -95,24 +332,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 1
-  },
-  {
-   "id": "na89a4855d",
-   "title": "Bondinho do Bão de Açúcar is elected the best cable car in the world and reinforces the tourist highlight of Rio",
-   "summary": "",
-   "original": "Bondinho do Pão de Açúcar é eleito o melhor teleférico do mundo e reforça destaque turístico do Rio",
-   "source": "Impactto News",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVEFzNDM4c3d3bk5KUUppQzNJUnFienhpb2MyLXZNMXVvX3dxelloWXJoTFlKbHZxV3pUeUVqN25CQnAyd3NidkEzeXB1Yi1YVWFPcGtCeTFRX2J1eGdINTlYeUlNRTdhUWI5QmhLcHM0emdOZ2FnNWVqQjZDblFlM291ZkZyaUttMGxEcWRQbUR1Vm9sNlFmdkZvc05odEdoTU1hOGw2ZkJUdkpfbWpya2RJV2lqSTBFNnhEdEFsTkdZaGtHQnF5MXJjSDhfemhWbm9Fb3hXR1MtN1E?oc=5",
-   "when": "2026-12-22T16:56:21+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "botafogo-urca"
-   ],
-   "translated": true,
-   "also": 0
+   "also": 3
   },
   {
    "id": "n72b47151c",
@@ -130,23 +350,6 @@
    "also": 2
   },
   {
-   "id": "nd57dd418b",
-   "title": "Metro Rio only accepts passport of R $ 15.80 on the night of the New Year's party in Copacabana, with schedule on the trip and bracelet mandatory for the return",
-   "summary": "",
-   "original": "Metrô do Rio só aceita passaporte de R$ 15,80 na noite do Réveillon em Copacabana, com horário marcado na ida e pulseira obrigatória para a volta",
-   "source": "Super Rádio Tupi",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sLWoyT1J4VXpvLUxwX3Y3R2owRUpTMm9hNVYzS05QTFVzV21rRnNEMHN3ZnRBaWZsX1BYbzNKalFRTEZxcnllM1JvSUhfUHlUd0ZKcXU2LVZzY0VCanpldFlMeFBJMTJDYUpCVWNXSTh3RXR4TzN3?oc=5",
-   "when": "2026-12-22T16:41:15+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 5
-  },
-  {
    "id": "n161fc2f77",
    "title": "Rio de Janeiro enters heat level 4, with temperature forecast of up to 40°C",
    "summary": "",
@@ -160,36 +363,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n901ee131c",
-   "title": "Rio enters level 4 of heat, the second highest of the scale; cariocas receive alert on the cell phone",
-   "summary": "",
-   "original": "Rio entra em nível 4 de calor, o segundo mais alto da escala; cariocas recebem alerta no celular",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTklVSHc2MW9xLVMxM3BIcEVfV0Z3cjNDSzRjbEQzU0dDazRmUkVTLXk5Q3ZQeUMxQ0lkZTBueElKV1l0bzNJazZsdkk1TnJ3akJ4aS04cXBwTk5sQkVNQnZDM210VTlSRFY3NU00TnBqZk5vRENiSTU1Y0NWb3I5dld6Mlp2Z3BhcmZv0gGaAUFVX3lxTE1Zc2pQdzg3MkRjV1JfNVNFNXQyQmREMU5HbXpuOHNuYkZEUGR1ZWJDeDZqNXNBN1NFcm1zNEJNd0ZkdS1XREp6c3FJZ3FCQ0RBZExjdzFEOFB3dE1EWGV0NERzYmN3bTl0VW5laEtNWTFoNi1zbGhwRHotMm54RGVMWnc5ZVdZeC1pWEQ5X3JwYThrZHhVencyZWc?oc=5",
-   "when": "2026-12-22T16:38:33+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n41252fde0",
-   "title": "Rio de Janeiro leads search for Brazilians for the New Year's party",
-   "summary": "",
-   "original": "Rio de Janeiro lidera busca de brasileiros para o réveillon",
-   "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdFNIbkN4bDZ3SHhoV3Z6Z0N3MURrNXFraHJwVHZyb2lYSkxDd1QwY1JtVjhIVlpkNW1yaENKem1RdE5kS3hrVlBfVnZxdUprQmNTejBkZ1N0MWdtNmJzVGRCcHVSV2lJX2pRZ09OVW9QQmROdzIxT2hLSUZxRVpITDVUOXJRSWlKc0VYTmZzdWxKblBRWWpUcksyVDdidnRUcXROOTJUcjFBaEItczJtbFBFOTNBMEpPQlhkV2tFeHlJaVk0Qmh2UE5GTHNKRTg?oc=5",
-   "when": "2026-12-22T16:32:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 2
   },
   {
    "id": "nc7c639f6f",
@@ -207,21 +380,6 @@
    "also": 0
   },
   {
-   "id": "n8e5b294ff",
-   "title": "Rio must host more than 5 million people at New Year's party events",
-   "summary": "",
-   "original": "Rio deve receber mais de 5 milhões de pessoas nos eventos de Réveillon",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRmJMZ3NIM2h1QnNqWUNTSm40QVpVOF9lWTQteEtOa3VxQVhLeUJhNUJwcmNsZVk4ZkZ5RDRMVUdoMW9IRkZWclFMb2hnekVTdjhyQ01BTGNzX21vdWZZN2tMVVRaa01xOGc4WnlUT1g0Rm1XcWQtMVowU3pxYTBlV1ViUV9NZFJPREZIRHNvdnNnVl9WbFgwZkxkWjlGWUxGajJKYjg5YVBHc2MxcF8zdWVpaldwbG5KS0xmMk9wenUxdGZYY1lUc9IBzgFBVV95cUxPc3ItM3hLZ2pDUmt4ZjBueGhIM0o0aW83Zk5SQ1hoQmlVTFc1ZmczTTkzVmFGQXIzZGRwVmNSNWRlZS1TOEoxS1JPekhsVFIwbGswWGdOdmZxY3FTekpCUE9BWml3NXBaa2VUVVNZdnJRQ0w5ZFVReHhKTzJ5d0FTU0hCVlMxOWx6N0NSTE9YR2diOG1HV2NTX3RqTHFqbUlKODUtRUpxdXhrVENRazNWaU1hSVFuRUFIeGt0a1RpOHBaRGRhMHR0R01WUldfdw?oc=5",
-   "when": "2026-12-22T16:27:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n7d9026abf",
    "title": "Storm leaves RJ residents for more than 90 hours without electric power",
    "summary": "",
@@ -234,86 +392,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 3
-  },
-  {
-   "id": "n00f5af2e0",
-   "title": "Carioca trade expects good business with New Year's party",
-   "summary": "",
-   "original": "Comércio carioca espera bons negócios com o Réveillon",
-   "source": "Monitor Mercantil",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0J3MmhKZml3UWxEYV9Ka0NfLUxoaDRrcHROMDFVMEhObmZCRUxiamtnaFV0aHNCVVZHejBEUGlXdHE1N3VQdWR1d1JxZ2t3ek1KQzdWdXBoZHpNZkN0ZUhJVVBuT1ZLem9IUTUxVWwwUEhHR2F1N2FUQ3BiNVFsRENhVERhcWpQeGpScGZOandDQQ?oc=5",
-   "when": "2026-12-22T15:54:57+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n9784f5489",
-   "title": "New Year's party 2027 in Rio: trade expects to sell up to 2% more with 1 million tourists",
-   "summary": "",
-   "original": "Réveillon 2027 no Rio: comércio espera vender até 2% mais com 1 milhão de turistas",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGt5QWNoQnBtY2VDNFVJSXQzQWFEQ1U0cThldjlITXNwUVZadElCUmJZOGkxOFN0TF9TMW0tQ05QV0c4c2wyZzRqbmlKbVRzWnZYRGxjVEZTaWc1WHdaaUp3Q3pnOWFORWhIOGdGcHVuOERScEhkSU9iNjRNcE5oYUhtcDZ0NjZZc3pjeEJNNjhhTk1VampPSmxqLTNoMmlyWVE?oc=5",
-   "when": "2026-12-22T15:52:27+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n64bc88b17",
-   "title": "New Year's party 2027 in Copacabana will have show with 2,027 drones after midnight; see details",
-   "summary": "",
-   "original": "Réveillon 2027 em Copacabana terá show com 2.027 drones após a meia-noite; veja detalhes",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTJ0dl9iTHJhaEg3cmpGRk9UNkplMWU2Nk1CZWFwLXBRa2tSWmxQNFNBcTNOZERKaE5WdVVBTm1qQ1pzaTMtM09LVU9GWVp3UnAwSXZrQkVDX285MHBTQWEwVnIxNXl5bW1JaENBZ0V2RHI1OVBYNUFzeVE3cFRXRDZSUEVMU1R0TWM0V3ZmS2g?oc=5",
-   "when": "2026-12-22T15:52:27+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "ne25a4a676",
-   "title": "With more than 1 million tourists predicted in Rio, shopkeepers bet on New Year's party sales",
-   "summary": "",
-   "original": "Com mais de 1 milhão de turistas previstos no Rio, lojistas apostam nas vendas de Réveillon",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1BEaTI0azN1WFY4Y3BHNW5pV2N1ZUtYdklkYVRnT3VBXzAxQkVQVF9ySElGMklCaXZ5YnJ3UW9EUEpUakVqMWZueWRiMWNGT1JUYXlNS3dDeDV1cTZfYjRUOG5mOEdQS09aLVlXU0tJNGpzVlAtM0ZuRENSay1oTHRXLVQ3enFwNWFMU19rSTJ4V3NQSkxISE1weHFNMF9DSW5SOFNTYlU4N3NJT1JYVUdRU28tV2NiTks2cU9WcHAxVGpmb0Nwcy1kRlUzdFZ2dDhOSWhB?oc=5",
-   "when": "2026-12-22T15:03:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n5f6252e1f",
-   "title": "Amstel expands presence at the New Year's party of Rio and bet on shows and attractions in Copacabana",
-   "summary": "",
-   "original": "Amstel amplia presença no Réveillon do Rio e aposta em shows e atrações em Copacabana",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa25VMi11aEVTOXRGQnlhMHprN1RhMEdIZGhBaFgzLVVQdHUzTDJpMVQ4bk4xdTRkSXN1LXJHdVlZd0VTRGdCazdTMTYydl85YkhiOUpFNFY4dVlockVLbFRiZVdvOE5PYkRGanFoV2ZjOXFKa2xmcWoyRzRUX055Y1JlWmlNb0E4WFNzbGpwQi1nN2ExTmg2Z2U1a2Z1TF9uWlZ2ZUpkVG1neGE0RjRqUkQwYl9CX2NnQ1NHTGxSTXJuaG82MFNEZlhWVHpvYzM1Y2VGSkQycy1LX25i?oc=5",
-   "when": "2026-12-22T14:59:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
+   "also": 2
   },
   {
    "id": "n270eae6ab",
@@ -329,68 +408,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n2790330d9",
-   "title": "Rooster Mass in Centro of Rio: Lapa dos Mercadores has choir and orchestra in 24/12",
-   "summary": "",
-   "original": "Missa do Galo no Centro do Rio: Lapa dos Mercadores tem coral e orquestra em 24/12",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHhiUWxtNTBKX1gwUGpVczA4Z3RmUjNjS1ZXV0FrU1hZbGpXTEg1bUFzZ0lqQzhJT0kwNDZ3eTN3Q0NlcmZzS01YaEtiRXpPSV9JQTI1b2tkdngtZGM2VHRfbWRONXlDcmZzQzZ6LTExWmNDTzlhRlVmUk5paVhGRFF1aDd5bDlnLXJWc3lnM0xQaDFtWDhZ?oc=5",
-   "when": "2026-12-22T14:53:10+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n0e2ee21ad",
-   "title": "Jade Picon plays Futevolei on the beach in Rio de Janeiro",
-   "summary": "",
-   "original": "Jade Picon joga Futevôlei em praia no Rio de Janeiro",
-   "source": "Gshow",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGxjTVJxWHdpcHRlaEdYSEZSWjg5M3BiUzNvTjdsakpkSHo2M0owRW9sRVItWHBpS0g0OVZOWUgzVXFQLVlzcl8xcjNsRWlFd081S3I0RGpEVzdKQkhPMzdrb3ZZTlNVLUtyYUtuYXRIdVJuUkdwOXZPS1J2OXFwN0hzVmxBX0hDR1FQRWZyRGtuLUQtd2JNSjFMZU5CSVZYTWJpTFI5RmlJTHJ4QmVSa09BRDd5aU45WU1SRWwzMHVvOFXSAdIBQVVfeXFMT3c3UGUybEdVRE5oQktyMzM4MWhWRHBTMkQ0SVVGc2hFeFFQMi12dmhVT1VoUU5iVVU3MElmeWQwMFJmOU9lSF92ZmdGczVNY29HLWZjUXg1VnowMzVEM3E0Nks2SVZCQUs0OHZmSF80STRBeE9rZUl3Ui1Xdk5Qcm5MaUs0Nl9ZSFVJaEJ2dHlLanV4b1JoT2xTc0kwVllwcnVfNTV0V2tlUmxpWkdOQ0FUaUZkS093TFE2R0x6WF96eE9VeUZaeWtRQ29BOUlFOGlR?oc=5",
-   "when": "2026-12-22T13:51:22+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n972e4d802",
-   "title": "VIDEO: Orcas group is caught in Praia Grande, in Arraial do Cabo (RJ)",
-   "summary": "",
-   "original": "VÍDEO: Grupo de orcas é flagrado na Praia Grande, em Arraial do Cabo (RJ)",
-   "source": "R7",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQalNLQWlnTnZMRzhHbFVUYTFiVXFHX2lOUlpxSWlfYm5HSWZwZ3R5dmxscHlGRk5kMWRZNWZLa2VqVWNqYVZQY3F3bmZYRU8zT0J5OC1jdHI0bjhNYXN6WHdqem5pYmt3TUFPZkdkNTEydGEwcE5QTTItcjhvNF9MT2RIYm1XNEVIejFoTUFnQWNreUFjMDFic3hRZTBBcnRzY21yamdIeU5uRXlDMzJEcVVETW1ObExnbVdtNHJQZ3dCSFF2MUQtLXZMWVRWdw?oc=5",
-   "when": "2026-12-22T11:58:47+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nb9575e591",
-   "title": "Three days after storm dwellers from different regions of RJ remain lightless",
-   "summary": "",
-   "original": "Três dias após temporal moradores de diferentes regiões do RJ continuam sem luz",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSUY4NGVRY3BVbnZNTDJpRWQtOE5nOE5TUlJsMFUyeU82VWRjbEFzZm5WV25GeS1aRnQ5Y05jbWtMakpjOGRQMkFHdXZiYjEyZUxmcVlVOXo5QTFTQ2dNWW1IRlhiMk9aN052UmRLUDRkRWNGU0NrZHphRm9Ddzh6emdqX2pGTzF2aWJoS3lfWjJOQjRYRVo5SkMxdmhhWm12eVQxa0FXSjJ3Y3NITURDR0pGMElyZWZmYTFIQ1BpLWJNejVLU2lQbHpGOVR4T2h5UHBEd3p2R091RmhnZFU1LTczMnIyUdIB9AFBVV95cUxQUGFQOU9jZlpWLUd6VU1IUnpQSW8zbTVyNC1URnR3U1MybXBEMzZVb2RXSnFWX01ST0pEN1ByaWdUeTZ5UDZzLXltdm9hZU9yLUJuVUI1MVlCM2Fsc21kc0Z3emozVjQyZDZ6enNIMXVpZnpiU1o0TlVfUm5yY1NRRTIzMXVCVFkwWE5ab0E0dU1NMF9pbm91ZlBzTnBqR281ZnZwNm5fNlY4Z002ZkxJcnNUWWdoMFdheTZtamtCdGNIR0JudG1Ec1IzcEtteXhxbzhPM29HclNxcFZtbXpGSUZwY19uNnBQcy1EY3RFUEZMbUNh?oc=5",
-   "when": "2026-12-22T10:15:05+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "n5ffd06522",
