@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T21:46:24.089424+00:00",
+ "updated": "2026-12-22T04:00:56.654295+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-21T21:46:24.087572+00:00",
+ "shootings_at": "2026-12-22T04:00:56.652760+00:00",
  "areas": [
   {
    "id": "barra",
@@ -89,7 +89,7 @@
    ],
    "robbery": 3699,
    "theft": 9140,
-   "previous": "orange"
+   "previous": "yellow"
   },
   {
    "id": "flamengo-catete",
@@ -218,29 +218,6 @@
    "previous": "green"
   },
   {
-   "id": "galeao",
-   "name": "Galeão & Ilha do Governador",
-   "bairros": [
-    "Galeão",
-    "Jardim Guanabara",
-    "Cocotá",
-    "Portuguesa",
-    "Tauá"
-   ],
-   "score": 21,
-   "computed": "green",
-   "trend": "down",
-   "why": [
-    "115 street robberies and 374 phone or pocket thefts reported in 12 months",
-    "22% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 115,
-   "theft": 374,
-   "previous": "green"
-  },
-  {
    "id": "botafogo-urca",
    "name": "Botafogo & Urca",
    "bairros": [
@@ -248,7 +225,7 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 18,
+   "score": 17,
    "computed": "green",
    "trend": "down",
    "why": [
@@ -320,6 +297,29 @@
    ],
    "robbery": 335,
    "theft": 342,
+   "previous": "green"
+  },
+  {
+   "id": "galeao",
+   "name": "Galeão & Ilha do Governador",
+   "bairros": [
+    "Galeão",
+    "Jardim Guanabara",
+    "Cocotá",
+    "Portuguesa",
+    "Tauá"
+   ],
+   "score": 7,
+   "computed": "green",
+   "trend": "down",
+   "why": [
+    "115 street robberies and 374 phone or pocket thefts reported in 12 months",
+    "22% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 115,
+   "theft": 374,
    "previous": "green"
   }
  ],
