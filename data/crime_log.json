@@ -1,18 +1,4 @@
 {
- "dad453ff5e": {
-  "when": "2026-12-09T11:28:18+00:00",
-  "areas": [
-   "barra"
-  ],
-  "title": "policial militar e morto em ataque a tiros na barra olimpica"
- },
- "ab4ea5c3bc": {
-  "when": "2026-12-09T14:40:00+00:00",
-  "areas": [
-   "barra"
-  ],
-  "title": "policial e assassinado em tiroteio na barra olimpica apos perseguicao a criminosos investigacao e aberta pela delegacia de homicidios do rio"
- },
  "77d0da4e51": {
   "when": "2026-12-10T11:13:26+00:00",
   "areas": [
@@ -131,5 +117,20 @@
    "copacabana"
   ],
   "title": "policia militar prende dez suspeitos apos tiroteio entre faccoes no leme rio de janeiro mobilizando operacao com helicopteros e equipamentos especiais"
+ },
+ "7c01e3a7ec": {
+  "when": "2026-12-23T13:34:22+00:00",
+  "areas": [
+   "copacabana",
+   "botafogo-urca"
+  ],
+  "title": "caos no cartao postal guerra entre faccoes no leme tem invasao por area militar na urca tiroteio e medo"
+ },
+ "b657522c0f": {
+  "when": "2026-12-23T14:12:00+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "leme tem tiroteio pelo segundo dia seguido pm confirma confronto na babilonia e no chapeu mangueira"
  }
 }
