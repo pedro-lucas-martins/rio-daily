@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T19:59:12.787842+00:00",
+ "updated": "2026-12-23T01:32:04.737999+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-22T17:50:23.451419+00:00",
+ "shootings_at": "2026-12-23T01:32:04.736297+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -11,14 +11,14 @@
     "Copacabana",
     "Leme"
    ],
-   "score": 80,
+   "score": 87,
    "computed": "red",
    "trend": "up",
    "why": [
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
     "3 shootings recorded in 30 days",
-    "5 crime reports in the news in 14 days"
+    "7 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
@@ -89,29 +89,6 @@
    ],
    "robbery": 3699,
    "theft": 9140,
-   "previous": "yellow"
-  },
-  {
-   "id": "flamengo-catete",
-   "name": "Flamengo, Catete & Glória",
-   "bairros": [
-    "Flamengo",
-    "Catete",
-    "Glória",
-    "Laranjeiras",
-    "Cosme Velho"
-   ],
-   "score": 45,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "954 street robberies and 2,416 phone or pocket thefts reported in 12 months",
-    "22% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "1 crime report in the news in 14 days"
-   ],
-   "robbery": 954,
-   "theft": 2416,
    "previous": "yellow"
   },
   {
@@ -198,6 +175,29 @@
    "previous": "yellow"
   },
   {
+   "id": "flamengo-catete",
+   "name": "Flamengo, Catete & Glória",
+   "bairros": [
+    "Flamengo",
+    "Catete",
+    "Glória",
+    "Laranjeiras",
+    "Cosme Velho"
+   ],
+   "score": 29,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "954 street robberies and 2,416 phone or pocket thefts reported in 12 months",
+    "22% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "1 crime report in the news in 14 days"
+   ],
+   "robbery": 954,
+   "theft": 2416,
+   "previous": "yellow"
+  },
+  {
    "id": "tijuca",
    "name": "Tijuca",
    "bairros": [
@@ -225,14 +225,14 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 17,
+   "score": 16,
    "computed": "green",
    "trend": "down",
    "why": [
     "518 street robberies and 1,463 phone or pocket thefts reported in 12 months",
     "27% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "0 crime reports in the news in 14 days"
    ],
    "robbery": 518,
    "theft": 1463,

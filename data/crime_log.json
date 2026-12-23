@@ -1,11 +1,4 @@
 {
- "94635146bd": {
-  "when": "2026-12-09T01:05:19+00:00",
-  "areas": [
-   "botafogo-urca"
-  ],
-  "title": "homem e encontrado morto sem roupas na praia de botafogo no rio"
- },
  "dad453ff5e": {
   "when": "2026-12-09T11:28:18+00:00",
   "areas": [
@@ -118,11 +111,25 @@
   ],
   "title": "mulher de 60 anos e presa apos invadir obra e furtar fiacao no bairro copacabana"
  },
+ "041a28c9b3": {
+  "when": "2026-12-22T10:22:48+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "tiroteio entre criminosos rivais deixa um morto e assusta moradores do chapeu mangueira e da babilonia no leme"
+ },
  "53510aff3c": {
   "when": "2026-12-22T19:19:07+00:00",
   "areas": [
    "copacabana"
   ],
   "title": "video mostra helicoptero da pm cercando bandidos em fuga na praia vermelha apos tiroteio no leme"
+ },
+ "862c8df64d": {
+  "when": "2026-12-22T22:33:00+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "policia militar prende dez suspeitos apos tiroteio entre faccoes no leme rio de janeiro mobilizando operacao com helicopteros e equipamentos especiais"
  }
 }
