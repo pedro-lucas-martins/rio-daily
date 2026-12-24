@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-24T17:32:35.824821+00:00",
+ "updated": "2026-12-24T19:37:04.731260+00:00",
  "items": [
+  {
+   "id": "n4d45050c7",
+   "title": "In alert to the level of Heat 5, Rio de Janeiro has forecast of 40oC and thermal sensation of 44oC at Christmas",
+   "summary": "",
+   "original": "Em alerta para o nível de Calor 5, Rio de Janeiro tem previsão de 40ºC e sensação térmica de 44ºC no Natal",
+   "source": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORDNFandpdXphbGk5UjktTWRoYm5Yb0FDWE10ckdmckxrV2tlTE1oS1U0RWJianVCTWJSZ0NZcFNhaWg0SmdVTzJEbVhVenh1eHNuYW1rUDNlc1hRMFNpaDhkUUVlUnNaRFN3aldHZmc0cmpheHNJSDUxcmRDSFNTZ096VmxzdE40clNnYnFNamxSOHYwUUtzQzdnbWxIVVdJeTVpNEt3WUh3ci1SQ2JXZDcwQktLdUpaRGVWZXd5Nk5IaGlvcHJtSlZXYnJRRHN3UjhHVzFUN21MSUs0UFkybGRNZ2ZjUjQxdXM4?oc=5",
+   "when": "2026-12-24T19:10:12+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n227be552a",
+   "title": "Rio de Janeiro will charge daily fee of 3.31 euros to foreign tourists in 2027",
+   "summary": "",
+   "original": "Rio de Janeiro vai cobrar taxa diária de 3,31 euros a turistas estrangeiros em 2027",
+   "source": "Diário de Viseu",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYjVJSS1YNEhyRDdBWkYzN3VENnNvTGFKYjl3S3l4TTlOUVNyQVlUUnJhbzBwSXBDNVVUWUVGREJrZFN6Wm9lVnFodURFUVFMNHFBMElSSEhvT3VveGo4d1A4TEdqT1pCUUF1dENYcm0xVmxnZjh5UUVkWUZvOERQaUdRalJEZGJpQ2F3cENuODhtbkl4MUFHamhIX2EwTGJpZ1VKbjNRRVZ5QWZCS1lQZE1ra2tRWWpPTXhZZDlB?oc=5",
+   "when": "2026-12-24T18:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 7
+  },
+  {
+   "id": "n78ab03035",
+   "title": "Domino’s takes compact shops to Galeão (Rio's international airport), Congonhas and to the post",
+   "summary": "",
+   "original": "Domino’s leva lojas compactas a Galeão, Congonhas e até a posto",
+   "source": "Live Marketing News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQloxQUpVb0pvNXBpRERvT0hmZmltYkJfb3BvNmpVOUZjR0J0VjRLaFl5M20yOTJHUUY1OHhmd2JjVmNMQUIxWER5V09TOEpla1BqZHZoUkdlUDRXTFdNUFlXV1hfNkRaTFA2eVpjT0ozRzYzNDNCTEtRMGk5VFZLdQ?oc=5",
+   "when": "2026-12-24T17:37:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ne5265226a",
+   "title": "Rio expects record tourists at the holidays",
+   "summary": "",
+   "original": "Rio espera recorde de turistas nas festas de fim de ano",
+   "source": "Diário do Vale",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmE1aWVyTVpNZXFfQk1YZXJseDJBSVVvMS1XM3ZkWG9rX1dCN1YtQ3JJQ2RpSFFvcTBLU3E2eGE4eW5mdDJmQllyQnM0STRBSkMxQ2RjSWN5QmZNUUUteDVSRVVOUmt2cGdtVU9sT0hyZnU5MFdNbHp2YUJKYktrcHhGQWZmU29lMWw4SFpYN3kzeVdnajB3eA?oc=5",
+   "when": "2026-12-24T17:32:11+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n04fb23f16",
+   "title": "Plane declares emergency and returns to Galeão (Rio's international airport) after hitting birds",
+   "summary": "",
+   "original": "Avião declara emergência e retorna para o Galeão após atingir pássaros",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeEg1aG9TRWUzMkxZaUFIRVluV0pUYXk5aHBKN0VOT3AyWmZDNl9DengzYmlpcU0xaXBnZDdES2QxZ29YVlZmN2xRdHBfdzlPcXdNUXdKeXk5NFFJMFFLUlp5WkdrcTR3c1BHZjNJZlRJWjFBcld3SmxCeHFlWVFDaTIyUWxtaEVKSVQ3YlZ5UUVuWTkxR0phYnQyOVJ1eXZzR0NOSFJlYnZvSGRDVTRCSXJhNWd5V0FxQXJjcjdSME9UdlU?oc=5",
+   "when": "2026-12-24T16:54:50+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n1417e8d73",
+   "title": "Picasso exhibition in Sesc RJ closes at Christmas and New Year; week tickets leave Saturday (26)",
+   "summary": "",
+   "original": "Exposição de Picasso no Sesc RJ fecha no Natal e no Ano-Novo; ingressos da semana saem sábado (26)",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajJPQklHclp4ZkxaU1ozeVEweXpMRkljRE5ITk96TUZUYXo0N2RoSTlFWnZiSkdDMzBtakRQQllsV1BENjFNc3czaHhPTUNON2xXV2RIaWFISUFuWDdtOUN2T1JFNnRrTUtISlNKVDUtcVdDanF5VFVBb0E3SGlQZ0dicXR0WTBuQ2I0cDZTWWV5MjJzeE56TWY4U2VlakVHNmwtN0xrRU55V3Y0?oc=5",
+   "when": "2026-12-24T16:48:40+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "n792f8ad29",
    "title": "Rio triggers maximum heat level for the first time; maximum can reach 42°C on this farm",
@@ -17,6 +111,21 @@
    "also": 2
   },
   {
+   "id": "n2f4cda48f",
+   "title": "Zeca Pagodinho, Alcione and Jorge Aragon have free concert in Rio",
+   "summary": "",
+   "original": "Zeca Pagodinho, Alcione e Jorge Aragão têm show grátis no Rio",
+   "source": "TV Sim Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODhfUm85STNMUDJ6cUVZQTdmUUlwMXRXT3lvc0xFNl9pNE15clZfNUh6ZTNIVGlFb1Q3MXdUaEREcExHVXU5aWwxQ2c5Tl9yNTVlWWhGNWx4R2NQcnh3SjhyWEdyOEFzZjlaWmFsd1lHajJFZnJFTmpFMVZaNzJnbzR5NFR1T0tUdWdCZGc4NW1lX3VEVWhGY2dOUkNzS19LOVRqX1V6TERDY2lacnB5ajJacWhMU2ZKeTVraGlWcnY0Zw?oc=5",
+   "when": "2026-12-24T16:28:40+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 4
+  },
+  {
    "id": "n287682751",
    "title": "Tourists in Rio: Setur-RJ projects record year end and 2.5 million foreigners in 2026",
    "summary": "",
@@ -29,7 +138,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 1
   },
   {
    "id": "n1c05f847c",
@@ -46,22 +155,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n517451170",
-   "title": "Rio de Janeiro reaches maximum level of extreme heat alert",
-   "summary": "",
-   "original": "Rio de Janeiro atinge nível máximo de alerta por calor extremo",
-   "source": "Brasilturis",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmVTY0RiUkNzLUpVcFJNVFlCaEk0dkxOVEYzLVdlQkNIV0RFbEYzRE9lWjUwWXplM0lQc0p6SUZxeHlzaGRWZGpHa1V3ZElpX0tPSmpEel9WNGs0aEJmSnVGY25pakVWQWdxTGhqSWswRUZRUEF2S3pVbkYtVTJ4WG9YZjFoMEthUDdCckhRZS1JczdLcUJSajNXTWx2WUdvZ2k0?oc=5",
-   "when": "2026-12-24T15:52:52+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 9
+   "also": 3
   },
   {
    "id": "n72b47151c",
@@ -79,34 +173,34 @@
    "also": 1
   },
   {
-   "id": "nfe9116ca2",
-   "title": "Rio’s doctors’ strike completes three weeks with adherence of 23 UPAs in the state; category protestes against cutting in pay by shifts",
+   "id": "nb0e983293",
+   "title": "Comlurb will mobilize 6,000 garis for the New Year's party of Rio",
    "summary": "",
-   "original": "Greve de médicos do Rio completa três semanas com adesão de 23 UPAs no estado; categoria protesta contra corte em remuneração por plantões",
-   "source": "Tempo Real",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lRjVsY1VjMEQtWVlvTG9hM21BZXdFdEROVEtkRGdPOXUyYmpHUllNb1U2UC1XaGREcGFxMzNobUZRUWZaWHY0UGdVQ2NMdllLRmtoSldpbjhYbTdsekd5SWt5V29UVWUyTldpOTVpd3JZbGp5NFNvRw?oc=5",
-   "when": "2026-12-24T15:13:58+00:00",
-   "tone": "caution",
+   "original": "Comlurb mobilizará 6 mil garis para o Réveillon do Rio",
+   "source": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hOE40RE1ISVh1U2dscWZacWstWFZ5dVZNQlJxWnJDV0VKVVRqWlhEVHZNTzM2M21HS1psRk9MY1pRSS1NTEx1VjBjMDgyUTZDR21RNksybjViLTlIeTdIQm85aEtwNDMzenRwemJfb1VSc092cGkzXzViVDQ?oc=5",
+   "when": "2026-12-24T15:10:00+00:00",
+   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
-   "id": "n30341db1b",
-   "title": "Rio de Janeiro will charge up to R $ 20 per day tourists from 2027",
+   "id": "n5a64b3f7b",
+   "title": "Rio de Janeiro on maximum heat alert with more than 41,000 houses without electricity on Christmas Eve",
    "summary": "",
-   "original": "Rio de Janeiro vai cobrar até R$ 20 por dia de turistas a partir de 2027",
-   "source": "Folha do Estado",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWViNkJoY04tZkcxRnFId2J6NUZXNVhDMHFCd1RTMmQ3ZnplNW9VYW9iMHp2SnB4RGxVMi1yUDdPZFlqSEFxNXBQNXhSMDhTT3lmN2dpc3dpbENmYXBqRzJ3SHdnU1BfbjBzSThRQmRwT2w3bXU4dEZHVUpUQXhmVVp0VnRhMmI1c0tkR0lhMExlQzkwT21ERlNLRlJLYXJ3QWRhNTZILUpqOGcyY0J6ZFdrRjdUVjU4WXc?oc=5",
-   "when": "2026-12-24T15:11:00+00:00",
+   "original": "Rio de Janeiro em alerta máximo de calor com mais de 41 mil casas sem eletricidade na véspera de Natal",
+   "source": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkpYVk50b0hzUGhxUFdnMkpodmhILXJKU3dFaGU1T1pvYXI3VnZmczN4UjY3YXhuODJpVmRvZll2VW13V1N2a296VlJZdVpEWUV3aklLY3ljTWNDT1h1a2gySDlma2FUUHdJeGFJSzUteE9HWGlEajNaRm9uQTRJVnpkMC1rME15WjB1VmRqWUhqUWZ4bC1FdFZUaVNBTkVZZVE2XzMzdUt0N3dQMm5PMlgwVjNiM1VGemhneXlsSXBDYkk?oc=5",
+   "when": "2026-12-24T14:50:34+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 8
+   "also": 0
   },
   {
    "id": "n7b06fd39d",
@@ -138,13 +232,13 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 2
+   "also": 0
   },
   {
-   "id": "nfb513a1c4",
-   "title": "Rio has 40°C forecast and a thermal sensation of 44°C this Christmas Eve; city follows on level 5 heat",
+   "id": "n07f0c9981",
+   "title": "Rio has 40°C forecast and thermal sensation reaches 44°C this Christmas Eve; city follows on level 5 of heat",
    "summary": "",
-   "original": "Rio tem previsão de 40°C e sensação térmica de 44°C nesta véspera de Natal; cidade segue no nível 5 de calor",
+   "original": "Rio tem previsão de 40°C e sensação térmica chega a 44°C nesta véspera de Natal; cidade segue no nível 5 de calor",
    "source": "G1",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWRxM0RLWlFSZWdCd0RyQUVJQ1FmdTFrZVczYTNDRWdTUW80VG9YZWd5QjZLMVFCRHc4WFl0ZF9GLUxqa1hvVTk2Wl9jVVZ1NU5XeFR6bjgzMFdvWVpKNE5vZURGWWpsc09tWjBncUs4WjRFa1lYWmh1OVdnZERQcmlpZjFSaFUtb0pDSXQxcUN1RURwRWRsdlhaemtFek92SzJlb283bjdIekRRUnJuR9IBvwFBVV95cUxNeUd1RUNmbGNPSFJCNEdhNTctaGJ1SnFZNTNiMm9mY0o3TW4xQWJHSFpCdFB6MWRnbkoyTW0zMFlRS29adFYxRE9OeG5jMm50aTNQa2xvWGpmY0JVclNodC1fVlJmSlV6MVlOTEc4VGhSQUpneEhxWlYtN0tZOWstSkVBb0tDQ0RrajN5YWxBdVItSGM5bjhySVBPQU1lUmd6S2JfcTJTa01oQnpWLXRMQnZTaUplU0lVeVM4RkZiNA?oc=5",
    "when": "2026-12-24T14:12:33+00:00",
@@ -153,7 +247,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 0
   },
   {
    "id": "n163fe7f47",
@@ -248,21 +342,6 @@
    "also": 0
   },
   {
-   "id": "n15b5963f6",
-   "title": "Nuns viralize when taking a sea bath with habits on the beach of Rio",
-   "summary": "",
-   "original": "Freiras viralizam ao tomar banho de mar com hábitos em praia do Rio",
-   "source": "tmc.com.br",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmxaTndsOXJiMHFMS2FlUjdXZmNic05GaXl2YWxGX0pLZzJNcHhzbUNFbjRrbjVNQVpoRlNRU2tnNG0wbFVIWTNtczltdE1aS1lUcGxrY0Z6YTY0WV9idW5uaDVnUUdfWjdndGZmN3g1UFZrclB5Y0dTZm5FcjhoLWhQN193Y0czS21EMHZGSF9lUGdyMXVJQk53?oc=5",
-   "when": "2026-12-24T13:18:58+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n535a260c8",
    "title": "New Year's party in Rio: 27 parties in kiosk, from mass to table of R $ 17,7 thousand",
    "summary": "",
@@ -278,38 +357,6 @@
    "also": 0
   },
   {
-   "id": "n6da0d8eee",
-   "title": "Christmas Eve in Rio: today (24) has a maximum of 42°C and dinner without rain, according to the Rio Alert",
-   "summary": "",
-   "original": "Véspera de Natal no Rio: hoje (24) tem máxima de 42°C e ceia sem chuva, segundo o Alerta Rio",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVVwWTlDeUx0dnEyY3c4Zkt2NmNHaVoxSnhJd2hnNVBkTmExYWQ5b1Z2Q3BGLTVGbjJhMFE1bHJCUURVZ2xIa21yc3hPemQ0WEtNUjJxNFNiZTRZdzFJZVd1bmtiQThZWFhRSmo5Rm5yMjhiMlR5anZkZkRXWmFqZ1czZ20wcFI5ZnFkb011UnlKbUpWMUtDVDFxVzlYM3U1YjR4U1FuR2V0SDZz?oc=5",
-   "when": "2026-12-24T12:59:47+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nf276c4165",
-   "title": "Alcione, Jorge Aragon and Zeca Pagodinho in Copacabana: Saturday show is maintained, with hydration and health area",
-   "summary": "",
-   "original": "Alcione, Jorge Aragão e Zeca Pagodinho em Copacabana: show de sábado está mantido, com hidratação e área de saúde",
-   "source": "Blog Antenado",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVExMSGFwVVhzcFlCSGEzUzZieXFyMFViSGNmdVV5clRGSm5JLTYyMVdFalBHTEFEZjRhNDlBRFZYa2xEU2pEMkRpUWtrQmdKNFNqSldEeGdheDg2NXJLQ1FQNExscHo3dTBDUnZfc1R5Sl9fSFJaamxTdk5DVHNoMEtuWQ?oc=5",
-   "when": "2026-12-24T12:46:34+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 2
-  },
-  {
    "id": "ndbdec7a99",
    "title": "Summer Festival in the Museum of Tomorrow and samba wheels animate the turn of the year in Rio",
    "summary": "",
@@ -317,53 +364,6 @@
    "source": "Rio Carta",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd0cyWlYxSlVaRnZjdUxTc09HbnR6ZTlhaEpYdjN6WFlMRF80cm44WTRPQlhmWDFqQVhValFmT011b0lFRkpYMXJ1cDJnN2ZwcDBWajU1akZjU29VOFlHMXNZWHNqeHFrelMtZzRvNUp4UHVPR2dickJQam9veWZXWnJIbUFLa1ZBd3BRSWk2SWZTN3BqbUpZY0IwSms2cG1Fa3dPZHNLMVRlT1pRSWk0SHhn?oc=5",
    "when": "2026-12-24T08:10:55+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n8983183a7",
-   "title": "Rio Summer Festival starts in 6 days at the Museum of Tomorrow: Alok, Ivete and Mochakk; tickets from R$ 340 to R$ 1,800",
-   "summary": "",
-   "original": "Festival de Verão do Rio começa em 6 dias no Museu do Amanhã: Alok, Ivete e Mochakk; ingressos de R$ 340 a R$ 1.800",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXpYVHBXTmMyam9tWGh6SXhqN2JDWk9FVmtWUVZ4a2kwdjg4MUM3Qk03Sk1FS0VnRm1GeTdZZnpBbkdZbGVwV3hDaEh5bWlHSEx1dTA3bVZwN1FQd3A1SWdZbHBPV09DUnQta2l5TUZGdXJMMDZEend5Nnk3NnN2Vm16QWRLRHpSaHluQks2WGxOZU1WV0V6a3JiUFRGWGdHMGdxd1JzLVdqcjdEU245T292M201SXRrQng5N19WM3RYQQ?oc=5",
-   "when": "2026-12-24T07:28:09+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n21984d3e7",
-   "title": "New Year's party in Rio 2027: what you need to know to plan for the turn of the year in Copacabana",
-   "summary": "",
-   "original": "Réveillon no Rio 2027: o que você precisa saber para se planejar para a virada do ano em Copacabana",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcENWN185QndhMzBuTnMxc2Z3TVdaWVpFVHhIRk1uWGwtMG5EU01NQTJmTElBU2htRW5EWUhzbWpOYkowdUhJU0xta295LVdhTUZ3bnMxQTdKTmY0ZUtSd1hDcGZSSkgxNGhaRDdsMTRxOG11LWZuVDJQLUNNbEJKNlRfVy1ZRFRLekU1NWliendDVldwM2p0cjF4c3lTa1U1MzlIMjJmRW56N0NQclluT0d0c2JrUFlOVEJHYjB6WlBjcDJIUjRyUkhGX3VFb2R5Vko4SUIyRDdUcUg0NkhkZVBUX2ZDM1XSAfYBQVVfeXFMTkxVTmI1UUg2REJsbUxZM0NPWnlmQUVoSGNtOXN0MTEzc1ZET3h5amx3VUlvM2tzNXpXanJhNy0zNFpIdnBmb0laV3QtUkNWaDZlVnhGenQzZExjSzlhTWg2cVRBeEFBMno1TUNuekZyX1czR0hfMlZmaU1CQ0R6ejdKQmF2TEkzLTJxdjlmb3U1WmZXaDNZMWJTMFlSN2s3V1ZLRmhJNWs2ZlhCdWdCZUdsTUpzOE51RzZRaV9DcDJyYWx3TU5xSjRVUUEyellNc3JNVVNrY3dJMHVGU1g3U2JuazlMajB5cVZoTkdJd2QzUkE2VXZ3?oc=5",
-   "when": "2026-12-24T07:00:01+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n747d95f0f",
-   "title": "New Year's party 2027: more than 50 parties and events to enjoy the turn in Rio de Janeiro",
-   "summary": "",
-   "original": "Réveillon 2027: mais de 50 festas e eventos para curtir a virada no Rio de Janeiro",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ3NKdDB3c2d3Ym11RHNxT210bk5abzVHamQxVnJ1WXZwSGNDUVdxTFFpVzA4ZkJnUUtJS2tXZ3FWalZJRUVjTzZkR0RYQy1zb1RFTVdQZFZMQ1RCdk1Jd0lkYmtqTnl3SThWLU5ZRldYRGp3ZjRnOVZqWDVXZEhiejlLQVRhN18xTjFTQUpjT0hFZ1N2RlJfRmhZWE1iZXhSRkZ6cWs1TTg1LVdVYm5ZV2M5WkxJODZYMWRrUUg0QjJoZFJhWDU5YmRYM3QtQQ?oc=5",
-   "when": "2026-12-24T06:30:00+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -422,10 +422,10 @@
    "also": 0
   },
   {
-   "id": "n14a6bdd81",
-   "title": "Intense shooting in the Mangueira Hat scares residents in the Leme, South Zone of Rio",
+   "id": "n041a28c9b",
+   "title": "Shooting among rival criminals leaves a dead and frightens residents of the Mangueira Hat and Babylon at the Helm",
    "summary": "",
-   "original": "Intenso tiroteio no Chapéu Mangueira assusta moradores no Leme, Zona Sul do Rio",
+   "original": "Tiroteio entre criminosos rivais deixa um morto e assusta moradores do Chapéu Mangueira e da Babilônia, no Leme",
    "source": "G1",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0NuRmVBM2x0V0Zxd3dyWXo1NnNMakRDTllnTWthVW1sTllkOC1ERVJ0aUV5ZDFOMEl5eDdVeGlDMWlqSkY0Vmp1OXY5blFwYktCZFNHS3NudEszMmVoZU1QUmtFQ0JDRENjblJadkhxaVB4RDlVdUJuSGgwZUcxQ1dHYkkxMnE1QmJtMzlhZEZkR2EtdjE5WDBoUmFwQdIBrAFBVV95cUxPRGtobXgtOU5sbTFjTVpUTF9KVVh4LUpIUUdlNnNiNU1FQTZOaWdPWmRKa19RVnBJN3hLb25uOWs3dXVzQXdNZlhkLUZ2SFc2NURNZF9DM3dHTFMtemZMU3VuVS1CZzdsU2pHZFRPUVRRZF9hTWp5MlBBZlpleUFlTjhMUEgwVXAyX2Y0YlVZR3NKN1ZfRXJSNDNab2NvNUJjb1I0WllyMEVFeWFT?oc=5",
    "when": "2026-12-22T10:22:48+00:00",
