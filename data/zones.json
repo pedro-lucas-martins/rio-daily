@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T10:46:16.905665+00:00",
+ "updated": "2026-12-24T17:32:42.703040+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-24T10:46:16.903771+00:00",
+ "shootings_at": "2026-12-24T17:32:42.701057+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -55,7 +55,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 56,
+   "score": 55,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -78,7 +78,7 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 48,
+   "score": 47,
    "computed": "yellow",
    "trend": "flat",
    "why": [
@@ -155,26 +155,6 @@
    "previous": "yellow"
   },
   {
-   "id": "ipanema-leblon",
-   "name": "Ipanema & Leblon",
-   "bairros": [
-    "Ipanema",
-    "Leblon"
-   ],
-   "score": 30,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
-    "17% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "3 crime reports in the news in 14 days"
-   ],
-   "robbery": 594,
-   "theft": 3124,
-   "previous": "yellow"
-  },
-  {
    "id": "flamengo-catete",
    "name": "Flamengo, Catete & Glória",
    "bairros": [
@@ -195,6 +175,26 @@
    ],
    "robbery": 954,
    "theft": 2416,
+   "previous": "yellow"
+  },
+  {
+   "id": "ipanema-leblon",
+   "name": "Ipanema & Leblon",
+   "bairros": [
+    "Ipanema",
+    "Leblon"
+   ],
+   "score": 28,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
+    "17% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "2 crime reports in the news in 14 days"
+   ],
+   "robbery": 594,
+   "theft": 3124,
    "previous": "yellow"
   },
   {
