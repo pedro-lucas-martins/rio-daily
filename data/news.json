@@ -1,20 +1,37 @@
 {
- "updated": "2026-12-25T16:44:01.223213+00:00",
+ "updated": "2026-12-25T17:29:35.268140+00:00",
  "items": [
   {
-   "id": "n4ad34786c",
-   "title": "Tourist of Rio de Janeiro has mobile phone and stolen money in Porto Seguro",
+   "id": "n912f57bfd",
+   "title": "Civil Police recovers cell phone and R $ 200 tourist from Rio de Janeiro in Porto Seguro",
    "summary": "",
-   "original": "Turista do Rio de Janeiro tem celular e dinheiro roubados em Porto Seguro",
-   "source": "Siga a Notícia",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzZ5YUxCOV9aSjF6TklsNGRlSU5ZcWxiQjY4OXhjRFhXUUdJOFpTTFRybWdIZWEyTWF0Yi1INTNtT2JfdXVYQ1V3QVptb0NrMlFIMGxXSHBpWHFDU2FvcG5GalUyd01UQ3RRMWdLSmtfbHN4dzVQWTJWb2RnUFlHS1pzNzF5X2NyX1RkZmtHdmtnWUZTci12OVNVMnVTcldPWVQ0dg?oc=5",
-   "when": "2026-12-25T16:09:15+00:00",
-   "tone": "bad",
+   "original": "Polícia Civil recupera celular e R$ 200 de turista do Rio de Janeiro em Porto Seguro",
+   "source": "Se Ligue Bahia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2N3cWsyQ3F3aGtuV3FzWmhVYkp1TTJkbXQ3azhTVGZfYlZzYjlYZWtSY1NRaG92ZnVDTTRmbnRPb3huaUlzVzZOUG5QbzhMMFg1d0lIS2RaZVYySGtteDA2c25KRFhOd2NxRUI4ZjF4YklpRW12SmlRX3o1SWJlXzRJcDlzZEVpcFVQRkZLdjlzTS1FQWVIVWNWMUU3a2d5VDZKZG5uckNMSWdKeGZGTmN3YU8zWTE5VnpxQ3pPMA?oc=5",
+   "when": "2026-12-25T17:04:08+00:00",
+   "tone": "caution",
    "grave": false,
-   "crime": true,
+   "crime": false,
    "areas": [],
    "translated": true,
-   "also": 4
+   "also": 5
+  },
+  {
+   "id": "ne977a4540",
+   "title": "New Year's party 2027 in Angra dos Reis: tours need authorization and buses and vans do not enter Centro",
+   "summary": "",
+   "original": "Réveillon 2027 em Angra dos Reis: excursões precisam de autorização e ônibus e vans não entram no Centro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0xBcS1nVF9TYklHY2xiaUt4WFgxN0pIVFA4YndoRFNxU3o2UElrbEJzSUhZQnBIMVhWRGo1a0lhaGRjVjJDUjFfMWFjWTZhdjVURW0tYXowaDRHUkdkT09HTXlpT0tyNlJTdGdsS1lLczNXSE1ObUpGU0NyQTBlZzBrNGZqa0xBQ0k0NGdYZ2xIUC1fbW5XeGp3NVhYOGU4cHIw?oc=5",
+   "when": "2026-12-25T15:53:30+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n83d0fa890",
@@ -102,6 +119,21 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSS1SY2JmcDNfRE9QdDZpSk1uX3RNZk1HY3gyM0JyM01EYzRzVGdEYUZiZXNPa19YMzhEaXVvV0l6YVRQZmozQzFWbF9IUTM5alJYcy14SEZrUno1WUJTZ2oxZFJUTTV0ZUpfVjNkNGUxNlhzS3NWVGJqVXl5Q1dHbzl5VWNLd0JlSEk2cnd4RGx5Xzh3eURiX0ZSVUoxVC05Z2xvZWFybzRhbWhSWFhfTVg0TzBnZ9IBuwFBVV95cUxQMzFYVnp4UjllMEw2NWU2XzR3U09FNThzUDd5VEJab3lJMEFUUjZMdGgzTU1oVXF5WlFzRnFtSVRVdUZwUTV5SXM1QVdzU2MySTdENnBvbExZVDhBWmJQN2pNS21UNFBfNGowWndoV2dMX1hEQ0JSNEdrVkxVUzM4YmhsR3BEdFZfRmVqaDZ6dmR5QkdzdWlyTktST3piYzJCTi1VUEpXb3RYYWFNeGt3STVYal8wcnVOSHpR?oc=5",
    "when": "2026-12-25T14:04:00+00:00",
    "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nc6352bc2d",
+   "title": "Even laziness got into the rhythm! Carol Vaz participates in fitness action on Rio beach",
+   "summary": "",
+   "original": "Até a preguiça entrou no ritmo! Carol Vaz participa de ação fitness em praia do Rio",
+   "source": "Portal Leo Dias",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNExXcUZqYXdlcXRXS2JHWUpndHJsTkhhVkc5QVZ6QnljdkQ4dUVtTS1FcWF6b002TDJJQlF3VGNuaEJENUljVDdMVGV4SjBzV1VNNURKc1BaSHRGQXBPWXlodWI3Q3JKU1BKRWRNQnFLUzNyTUtrSlgzQ0tnUVBrVnFVMVkybTZrMktwQWpGcldJTmhCVHFNVHUySHdPQ053cmhnVEl2ZFlMLVJJZGFyazU0akFQeGRXQkF2Y2loVdIBxAFBVV95cUxPSXR1bzlwMm00TjZiVER0VWNmSFo3N2dMYmZaVEJ1NzUtSVJJVjIzVUlCdmlBSEphaHZyN3otOExUUkVtckNUYl9MOFlWWlc3Rkw1YmVUM1dhMXl0VlBkb243R0o5eXg5Rk8ydFVscW1LdUpLTjJEMlFsSUg3VEdqYm50LUVTMHdac3hDNGZhMGQ4SG9falAxNXBKWjFUUWdPanpyYVJYUkxpczBfRTBTZTRYclJQT1ZWNzJ1eDUzcnVoYUtf?oc=5",
+   "when": "2026-12-25T14:00:59+00:00",
+   "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
@@ -215,7 +247,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 3
+   "also": 2
   },
   {
    "id": "n00dd1a073",
@@ -260,24 +292,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n7749ba94a",
-   "title": "Lapa can't take it anymore.",
-   "summary": "",
-   "original": "A Lapa não aguenta mais",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWItVjlUdFA3ai01N2ZRYzByQnF2Q0ZjbFZNR3R6OTg5YkRCaWVZbm9hSTNtbEpsNWtJTE9IejZMNGFjc05BRXVtSTRCZXJJSVVTZkp2STBJWTRYck1zV1dmUVV3V2hSUjBxM3l1ZmxDUVh0eXJXRG5XS1VaZWpUcVZFaTFKbF9nWE5ibC1wbDjSAZ8BQVVfeXFMTWh0WkVyRkY2R3ZqalgtbkFxbXNDanE5ME1WaEhyajE4NFVpN0o2aER2SWMzWUswd1JKLWdicW5hTFFLemZ1WWh1dUtoQWNGWkM3eTVnOTVBNmVGZVg4TFV1WlhnLXR1dkJPaUcwUWoyWTg5aE5Xc2hQdlkwbFczeElMY2RuLWZ1WTlBMnYzNmZtUnFDWF96a2hiVDZUc1Jj?oc=5",
-   "when": "2026-12-25T06:30:01+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
+   "also": 3
   },
   {
    "id": "na063b4a89",
@@ -312,19 +327,17 @@
    "also": 0
   },
   {
-   "id": "n163fe7f47",
-   "title": "Alleco do Rato, in Lapa, has Christmas Samba with Arruda and Boot Dendê on 25/12",
+   "id": "nc39f1dd15",
+   "title": "Carnival Balance shows arrests and violence in Rio de Janeiro",
    "summary": "",
-   "original": "Beco do Rato, na Lapa, tem Samba de Natal com Arruda e Bota Dendê em 25/12",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFRmbnNxR0NXNDBBZkxRand5U0ZNazNQR0lUWkpDeTY3djdvaEFaZVd0elZIdGp0MFdsS0N6N05wcFR2ajBQS1NoSUpqZUpOY3NoLUhFa0xxdVh4UkducS14am1OYUxQR29SdENvRHJRWkxRY3JfVGdhWDREdE9KLTJNYmhIekRRSG81OHBTdlMwTS1EODd6Vk5LZ1hmZw?oc=5",
-   "when": "2026-12-25T00:55:07+00:00",
-   "tone": "caution",
+   "original": "Balanço do Carnaval mostra prisões e ocorrências de violência no Rio de Janeiro",
+   "source": "www.portalviu.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUXBTbzdQMXpOaG16dUpYTHBFdnMtLXYtUzRTWEJJX3pvNmNhTERCU05HOURmQ3hWSlhvUVV6azhUVDFfSmsxTWFpcnFvM1luYkdWQTRkQk1MM2NxMV9LV2VTZkNNbEVYR01DczY3QlN0MDRGb3VHTlBxVGotWDhfUjlSQTFnV2ZqTFhKS2JJaXA3UmwwNU5XZFowcGhjTEpNcndwRW5vSFJTM0VXWTE4VmF5SHZaRXQxQl9VaXpBUlUyaURLMjZKN2p3cw?oc=5",
+   "when": "2026-12-25T04:17:10+00:00",
+   "tone": "good",
    "grave": false,
    "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
+   "areas": [],
    "translated": true,
    "also": 0
   },
@@ -368,36 +381,6 @@
    "source": "ABIH-RJ",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVY3N1JLRkdibURkWG5FX0tfMU9mZE13aDVZUVFLOXJDWE1jUWRiNXhfWENvbjNGdjNDb25qN1M1c3dkX3A2Znp3NElyeUVSYXVjcUQyZnMzc2xvWEtULVhpTFJ0QUNtUW54R2pBSWhzaGJzZmhlNi1FNUNLVUp5dUtRZHYtYU5KVlY4bTdlSjVxaVpNeGU4d0V1ZUJUZUhPZzRIWjRR?oc=5",
    "when": "2026-12-24T22:33:09+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n8886c0f8b",
-   "title": "Rio 2027 Summer Festival: Ivete, Alok and Pabllo at the Museum of Tomorrow",
-   "summary": "",
-   "original": "Festival de Verão do Rio 2027: Ivete, Alok e Pabllo no Museu do Amanhã",
-   "source": "O Fluminense",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1NPdUh0VDJKSDd0dG1CVmdvSGdkM1BuZFhEVWJpVmlQRHJNNkJxR25nOW8xMGdTcWlwMk1ucmlfTHVSOTd3cnc5Q04xTE10TU0yU2lldXZ4Q19IMHFxeGVKWG5VeHN0NFR3NWU0aGk1d3pIOTVrR3h3WWtzZ0t2SUhWSWdNRExrRXJocnJfNml2QzBWWEtj?oc=5",
-   "when": "2026-12-24T21:06:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n4a96a18ab",
-   "title": "Rio has Carnival Monday with dozens of blocks and large audience expected",
-   "summary": "",
-   "original": "Rio tem segunda-feira de Carnaval com dezenas de blocos e grande público esperado",
-   "source": "www.portalviu.com.br",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaDlaV0VWOFhXX1FZU2E4RnBxWFZOWGVhMEJocFVjR1UycUtHcmtMbERuT2JNNWR6LVlkUWlZUl92NDVtaEc0RnY1LXVDaXdyc21WVm9VVE93U2RyeHYxSmcyX214Z2t5LWdaSE9COTQtQ1BpNnhsWGF2MkgyV3hwTDFQeVdpYjNpTTdNS0FzTnVQLXlsZE5pM09fUWdXdVprVHlKenlaaWZYTU1XZTgwNEQtT3FaNVNQVGJnZTh1eFFTVTlEbDR2UXRLSk45QQ?oc=5",
-   "when": "2026-12-24T20:43:51+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
