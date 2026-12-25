@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T07:57:51.100741+00:00",
+ "updated": "2026-12-25T16:44:20.612052+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-25T07:57:51.098893+00:00",
+ "shootings_at": "2026-12-25T16:44:20.505128+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -55,14 +55,14 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 55,
+   "score": 54,
    "computed": "red",
    "trend": "down",
    "why": [
     "1,345 street robberies and 1,403 phone or pocket thefts reported in 12 months",
     "11% fewer (weighted) in the last 3 months than a year earlier",
-    "6 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "7 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
    ],
    "robbery": 1345,
    "theft": 1403,
@@ -204,14 +204,14 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 28,
+   "score": 27,
    "computed": "yellow",
    "trend": "down",
    "why": [
     "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
     "17% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 594,
    "theft": 3124,
@@ -225,7 +225,7 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 21,
+   "score": 20,
    "computed": "green",
    "trend": "down",
    "why": [
