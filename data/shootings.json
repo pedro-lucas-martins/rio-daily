@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T01:30:39.282861+00:00",
+ "at": "2026-12-25T07:57:51.098893+00:00",
  "data": {
   "rio comprido": {
    "count": 2,
@@ -19,11 +19,11 @@
   },
   "curicica": {
    "count": 12,
-   "weight": 6.509123414239218
+   "weight": 6.403472421499228
   },
   "mare": {
    "count": 2,
-   "weight": 0.29748034604274387
+   "weight": 0.2871745887492588
   },
   "costa barros": {
    "count": 4,
@@ -75,7 +75,7 @@
   },
   "andarai": {
    "count": 3,
-   "weight": 1.052281625289306
+   "weight": 1.0386830970140466
   },
   "vaz lobo": {
    "count": 1,
@@ -115,7 +115,7 @@
   },
   "pavuna": {
    "count": 2,
-   "weight": 1.0622523963562356
+   "weight": 1.007858283255199
   },
   "complexo do alemao": {
    "count": 1,
@@ -131,11 +131,11 @@
   },
   "cidade de deus": {
    "count": 9,
-   "weight": 4.556978675293733
+   "weight": 4.494747382172639
   },
   "turiacu": {
    "count": 1,
-   "weight": 0.2871745887492587
+   "weight": 0.2679433656340733
   },
   "campo grande": {
    "count": 1,
@@ -147,7 +147,7 @@
   },
   "cordovil": {
    "count": 6,
-   "weight": 3.3952607670365875
+   "weight": 3.344509264967936
   },
   "bonsucesso": {
    "count": 1,
@@ -159,7 +159,7 @@
   },
   "barra olimpica": {
    "count": 1,
-   "weight": 0.3535533905932738
+   "weight": 0.32987697769322355
   },
   "sao francisco xavier": {
    "count": 1,
@@ -175,15 +175,15 @@
   },
   "copacabana": {
    "count": 1,
-   "weight": 0.40612619817811774
+   "weight": 0.37892914162759955
   },
   "vargem grande": {
    "count": 1,
-   "weight": 0.40612619817811774
+   "weight": 0.37892914162759955
   },
   "mangueira": {
    "count": 1,
-   "weight": 0.40612619817811774
+   "weight": 0.37892914162759955
   },
   "del castilho": {
    "count": 3,
@@ -191,7 +191,7 @@
   },
   "vigario geral": {
    "count": 2,
-   "weight": 1.05084748832052
+   "weight": 1.021698404850576
   },
   "tomas coelho": {
    "count": 2,
@@ -203,11 +203,11 @@
   },
   "coelho neto": {
    "count": 1,
-   "weight": 0.4665164957684037
+   "weight": 0.43527528164806206
   },
   "itanhanga": {
    "count": 1,
-   "weight": 0.5
+   "weight": 0.4665164957684037
   },
   "osvaldo cruz": {
    "count": 1,
@@ -251,19 +251,19 @@
   },
   "vicente de carvalho": {
    "count": 2,
-   "weight": 1.757858283255199
+   "weight": 1.6908912747920064
   },
   "tijuca": {
    "count": 1,
-   "weight": 0.8122523963562356
+   "weight": 0.757858283255199
   },
   "leme": {
    "count": 4,
-   "weight": 3.6071671096658626
+   "weight": 3.3656059193047194
   },
   "cavalcanti": {
    "count": 1,
-   "weight": 0.8705505632961241
+   "weight": 0.8122523963562356
   }
  }
 }

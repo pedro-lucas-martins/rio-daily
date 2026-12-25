@@ -1,6 +1,98 @@
 {
- "updated": "2026-12-25T01:30:28.768908+00:00",
+ "updated": "2026-12-25T07:57:42.679525+00:00",
  "items": [
+  {
+   "id": "n45e6d1265",
+   "title": "Weather forecast in Rio de Janeiro today: heat with a maximum of 34°C",
+   "summary": "",
+   "original": "Previsão do tempo no Rio de Janeiro hoje: calor com máxima de 34°C",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VcHp0c2k5Y25BWHRRbldHdktkalA1aEg4bm11cEdablZZR1JNRkVIYzNBRkR5UWs3MG1xcl9oTzl4aF9hTTdGOW1iWGt2dVo3c3E0SndadXRlS3Z1YzlLcmVzb1FzLURHNm4xZWdRWVNRMFM1OFQ1ZTl3?oc=5",
+   "when": "2026-12-25T07:09:28+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n7749ba94a",
+   "title": "Lapa can't take it anymore.",
+   "summary": "",
+   "original": "A Lapa não aguenta mais",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWItVjlUdFA3ai01N2ZRYzByQnF2Q0ZjbFZNR3R6OTg5YkRCaWVZbm9hSTNtbEpsNWtJTE9IejZMNGFjc05BRXVtSTRCZXJJSVVTZkp2STBJWTRYck1zV1dmUVV3V2hSUjBxM3l1ZmxDUVh0eXJXRG5XS1VaZWpUcVZFaTFKbF9nWE5ibC1wbDjSAZ8BQVVfeXFMTWh0WkVyRkY2R3ZqalgtbkFxbXNDanE5ME1WaEhyajE4NFVpN0o2aER2SWMzWUswd1JKLWdicW5hTFFLemZ1WWh1dUtoQWNGWkM3eTVnOTVBNmVGZVg4TFV1WlhnLXR1dkJPaUcwUWoyWTg5aE5Xc2hQdlkwbFczeElMY2RuLWZ1WTlBMnYzNmZtUnFDWF96a2hiVDZUc1Jj?oc=5",
+   "when": "2026-12-25T06:30:01+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n2cd2b8c25",
+   "title": "Rio is still on Heat 5 alert and may have third day followed with thermal sensation of 44oC",
+   "summary": "",
+   "original": "Rio segue em alerta de Calor 5 e pode ter terceiro dia seguido com sensação térmica de 44ºC",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTFV5OHNIS29lbGhVNE9FVS04azBlSU0taEhiXzQ0dG5laVBlcjdpTjJWWkFvMlBaUmZUTXpLaDVvaHgxOGJrWGt5ZjFQM3JKRlRDdlM3ZDByZElrOWF6QWJIbFpiWmNXODI3YzFuUTFJV0hNT1gyTVNiUnlWbHc2VlRJN1lfWnNhSDQzQkFTWWhmSFFWNGhaV3QzNnB2Q08xNXQ4ZXJoVDFXdUlHTzhRYXU0Mm1fSndaY1BBbFlXQjBxbVRxb1FzWXJGaFZ2Um1FeUZDeU5rdWZvdy03cnfSAewBQVVfeXFMUGxULTFPYmpsLUZtMGQydFkwdUQ0blVtZ0FhbXQ3Nks2aERKNVRtU2lCVHk1dWg2eUlod2NZS1kyd1pLNGV6QWUxYlBKeGJBekZaODV2YkZXMl9aLUowaGJ0cGhGc1drRkJmbFN5T0ZMcnBsYUlYbkhhbk1JMjlLRnlOcGRYdEJrRjR5aFFDX0M5SkxyZldGUDllSTJBbWZGdkhnSGdqa2RDejhnYkI3SnlyLUZnZnE2ejRESHhNT04zTUVHNGNvUzBRQk05SUdJeVpjUHlRU2VVTTg2emNKR0RWaV9UWUlUeVZZSko?oc=5",
+   "when": "2026-12-25T05:30:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n87e85f150",
+   "title": "Warmwave in Rio must go to the New Year's party, with 41°C scheduled on Saturday (26/12)",
+   "summary": "",
+   "original": "Onda de calor no Rio deve ir até o Réveillon, com 41°C previstos no sábado (26/12)",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnJRUTNadWZTMTZnMEIzZmhKLXlJaTNIU3RXMmdEdkhWdUlIWk9vcl80RzIteEZUVC01bi1COHdWcmMyZUJaYWNGRzJWcDZ1a3FRbktXcEVMNWlpUktrZEt5c0NCaERFaXI3YVZTd05ySUp2UWFpVmZqcW41R3I0T3dINFRwTkdvWjR5aVp5dmpvUQ?oc=5",
+   "when": "2026-12-25T05:23:06+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n1417e8d73",
+   "title": "Picasso exhibition in Sesc RJ closes at Christmas and New Year; week tickets leave Saturday (26)",
+   "summary": "",
+   "original": "Exposição de Picasso no Sesc RJ fecha no Natal e no Ano-Novo; ingressos da semana saem sábado (26)",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajJPQklHclp4ZkxaU1ozeVEweXpMRkljRE5ITk96TUZUYXo0N2RoSTlFWnZiSkdDMzBtakRQQllsV1BENjFNc3czaHhPTUNON2xXV2RIaWFISUFuWDdtOUN2T1JFNnRrTUtISlNKVDUtcVdDanF5VFVBb0E3SGlQZ0dicXR0WTBuQ2I0cDZTWWV5MjJzeE56TWY4U2VlakVHNmwtN0xrRU55V3Y0?oc=5",
+   "when": "2026-12-25T04:48:40+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nc39f1dd15",
+   "title": "Carnival balance shows arrests and violence in Rio de Janeiro",
+   "summary": "",
+   "original": "Balanço do Carnaval mostra prisões e ocorrências de violência no Rio de Janeiro",
+   "source": "www.portalviu.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUXBTbzdQMXpOaG16dUpYTHBFdnMtLXYtUzRTWEJJX3pvNmNhTERCU05HOURmQ3hWSlhvUVV6azhUVDFfSmsxTWFpcnFvM1luYkdWQTRkQk1MM2NxMV9LV2VTZkNNbEVYR01DczY3QlN0MDRGb3VHTlBxVGotWDhfUjlSQTFnV2ZqTFhKS2JJaXA3UmwwNU5XZFowcGhjTEpNcndwRW5vSFJTM0VXWTE4VmF5SHZaRXQxQl9VaXpBUlUyaURLMjZKN2p3cw?oc=5",
+   "when": "2026-12-25T04:17:10+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "nf67d7acba",
    "title": "Rio Festival highlights Brazilian cinema in new edition",
@@ -17,34 +109,19 @@
    "also": 0
   },
   {
-   "id": "n34612d1a3",
-   "title": "Heat level 5 in Rio: Concessionaire asks for conscious use of energy and points clandestine links as risk to the network",
+   "id": "n9fa8c6af0",
+   "title": "Foreign tourists in Rio: State projects 2.5 million in 2026 and hotels 88.59% at turn",
    "summary": "",
-   "original": "Calor nível 5 no Rio: Concessionária pede uso consciente de energia e aponta ligações clandestinas como risco à rede",
-   "source": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZVM2Rk9VSE5XWnNBRlVsU0JnOTFJdnJvYUhLdEE4MHkwSFRlVl95NVZDcGJ3YjFVX0xjZEY2eEJDMUxISlY3TDMxeUpwOXNmS2UtOG45RHJZaUJUTUZVOTFEWUlxeG5jQ3V6XzB0cVNZcGh6bkhjTWVJQ0J1YmQ0UnVMNGhnR2JBSEFOM0ctWE1Ia21VbnNtTGZLQmUzUG1mV3FrZHBBc3dtVjBDbnJMMGpHZGpKb3dBNi1jc1NoRDJ3YnltOTN6LWlQbVpVcGk4SS1jQWJwZUV2MDNwTTVNWERkSWF5Q1NWSGgtUl94QnFxOUYyemsyTw?oc=5",
-   "when": "2026-12-24T23:38:07+00:00",
+   "original": "Turistas estrangeiros no Rio: Estado projeta 2,5 milhões em 2026 e hotéis a 88,59% na virada",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93U3ludXN1TTRxZ1RCUWZ2LXVLZlRIX3VoY1BpYjdUS1dKYzlrLWpVY1FxWVZzLVU4N09mY0stdHlySVRkRWs5Mm43YV9EVmpoUlBMRjIwaGpVMjlBSWJWS2dEYllXSk9qRThqRmtZd3dVZUNwQzduanRR?oc=5",
+   "when": "2026-12-24T23:56:35+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n1417e8d73",
-   "title": "Picasso exhibition in Sesc RJ closes at Christmas and New Year; week tickets leave Saturday (26)",
-   "summary": "",
-   "original": "Exposição de Picasso no Sesc RJ fecha no Natal e no Ano-Novo; ingressos da semana saem sábado (26)",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajJPQklHclp4ZkxaU1ozeVEweXpMRkljRE5ITk96TUZUYXo0N2RoSTlFWnZiSkdDMzBtakRQQllsV1BENjFNc3czaHhPTUNON2xXV2RIaWFISUFuWDdtOUN2T1JFNnRrTUtISlNKVDUtcVdDanF5VFVBb0E3SGlQZ0dicXR0WTBuQ2I0cDZTWWV5MjJzeE56TWY4U2VlakVHNmwtN0xrRU55V3Y0?oc=5",
-   "when": "2026-12-24T22:48:40+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
+   "also": 1
   },
   {
    "id": "ne1d9cb446",
@@ -53,7 +130,7 @@
    "original": "Trens no Réveillon 2027 do Rio: horários das viagens extras da Central na madrugada de 1º de janeiro, ramal por ramal",
    "source": "ABIH-RJ",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVY3N1JLRkdibURkWG5FX0tfMU9mZE13aDVZUVFLOXJDWE1jUWRiNXhfWENvbjNGdjNDb25qN1M1c3dkX3A2Znp3NElyeUVSYXVjcUQyZnMzc2xvWEtULVhpTFJ0QUNtUW54R2pBSWhzaGJzZmhlNi1FNUNLVUp5dUtRZHYtYU5KVlY4bTdlSjVxaVpNeGU4d0V1ZUJUZUhPZzRIWjRR?oc=5",
-   "when": "2026-12-24T22:33:49+00:00",
+   "when": "2026-12-24T22:33:09+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -74,7 +151,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 2
   },
   {
    "id": "n6e26727ca",
@@ -152,21 +229,6 @@
    "also": 0
   },
   {
-   "id": "nedd0f0eda",
-   "title": "Rio de Janeiro records temperatures above 40°C and is on alert for heat effects",
-   "summary": "",
-   "original": "Rio de Janeiro registra temperaturas acima dos 40°C e está em alerta para efeitos do calor",
-   "source": "R7",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaUZwXzhIN3pKRmtiNDZlTHdTWnZ6b1o3MGFPU3BsdG1mNnU3MGxNcGU1cEVQcVEtVm5QQS0weDBpZ21ydEk5MjlvS1V3SjZIUXpiTGoxLXpnM1lfQ2lQVVNFTWlfZ1FNbkJKdUR3UGpBUFlKV0dmeFNVdkQ2R3pRUGh2VENfV3RCVmhsQTY2ZkJjSGcxN2MxUXFxZGNfQmZNUU1YdVQ3dzBwdEtOX21vNllKajFrWm4yamhEcHNuc21EUjNJOXVBaU90SWZpa3dBREVXREZCRW5rdTJ4cVA5VGVmWG9vdw?oc=5",
-   "when": "2026-12-24T20:15:48+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
-  },
-  {
    "id": "n0e9ab3f32",
    "title": "Copacabana will have free Christmas shows this Saturday",
    "summary": "",
@@ -184,36 +246,6 @@
    "also": 0
   },
   {
-   "id": "ndc1b866e8",
-   "title": "Bus strike starts in Rio de Janeiro after wage stalemate and affects transportation of millions of passengers",
-   "summary": "",
-   "original": "Greve de ônibus começa no Rio de Janeiro após impasse salarial e afeta transporte de milhões de passageiros",
-   "source": "Diário da Guanabara",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUnZjc1FEU21FMTNqV0xnYUZYTVVDeHpwT2FyVHJYd3FNREpDV1hsbDRCOHFuZmtKcGFIdlV6TlZJcG9namE3SmNwUktqdnk2dUhBQ3JicTF1V3QwVTZ2cXRNb3plR09VMjBVaUtuWE84R0Q5YzNTSXN1ZTVkSjkyUHVvZmlzVVVveEhPYUVhVXdxUW1Zb1VRdzhxWEhDNEhZU2tfLTlQNVUtLUNsTXpKOFR3dTAyYkpYeUR5RG9LNV8xZFdfOGw0dzc2UnE0S1h0?oc=5",
-   "when": "2026-12-24T19:14:49+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n4d45050c7",
-   "title": "In alert to the level of Heat 5, Rio de Janeiro has forecast of 40oC and thermal sensation of 44oC at Christmas",
-   "summary": "",
-   "original": "Em alerta para o nível de Calor 5, Rio de Janeiro tem previsão de 40ºC e sensação térmica de 44ºC no Natal",
-   "source": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORDNFandpdXphbGk5UjktTWRoYm5Yb0FDWE10ckdmckxrV2tlTE1oS1U0RWJianVCTWJSZ0NZcFNhaWg0SmdVTzJEbVhVenh1eHNuYW1rUDNlc1hRMFNpaDhkUUVlUnNaRFN3aldHZmc0cmpheHNJSDUxcmRDSFNTZ096VmxzdE40clNnYnFNamxSOHYwUUtzQzdnbWxIVVdJeTVpNEt3WUh3ci1SQ2JXZDcwQktLdUpaRGVWZXd5Nk5IaGlvcHJtSlZXYnJRRHN3UjhHVzFUN21MSUs0UFkybGRNZ2ZjUjQxdXM4?oc=5",
-   "when": "2026-12-24T19:10:12+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 2
-  },
-  {
    "id": "n49457fe72",
    "title": "Rio New Year's party will have Zeca Pagodinho, Djavan and drones in Copacabana",
    "summary": "",
@@ -228,7 +260,22 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 8
+   "also": 9
+  },
+  {
+   "id": "n59293d76e",
+   "title": "Climate for tomorrow in Rio de Janeiro: strong heat and predominant sun",
+   "summary": "",
+   "original": "Clima para amanhã em Rio de Janeiro: calor forte e sol predominante",
+   "source": "Portal do Holanda",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVhNakxIOGRXZm43Vm1kUXdocGtBTXNVOWROdVRJbmNKaHJZUC11UEJRUlQyOFh2c3MybFZTV0RNVmZrbGhqTUJoM25qMHJ3MkRNWjhHblFyYkFyekhhVEkzbGdZcEpYRXpoeG8wUGNoSHVWWDNCb09EUnVfOGlOZm11UWFHcElPcTVrVHhTR1dhZTFIUzFRb1RCVlZrOV9XSEc4NVZSVDZneTdTYXhlRWQ1bzI2Z1ZVekROaEFB?oc=5",
+   "when": "2026-12-24T18:11:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n78ab03035",
@@ -277,7 +324,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 3
+   "also": 2
   },
   {
    "id": "n2f4cda48f",
@@ -295,21 +342,6 @@
    "also": 4
   },
   {
-   "id": "n287682751",
-   "title": "Tourists in Rio: Setur-RJ projects record year end and 2.5 million foreigners in 2026",
-   "summary": "",
-   "original": "Turistas no Rio: Setur-RJ projeta fim de ano recorde e 2,5 milhões de estrangeiros em 2026",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHFuRTNIQ2UxcV9ROUxLMm5zY0JzdUFRU01KNVpuYzR2TGlBUElFRUFxYkJTX3YySm5xRGVfWnpoeHJ3OTZjZVJzR3JhWmFkS0lvdEgzLXdTdnBJUXJnT0g5c1BzNEV2cnMxU3p5dlJzZnVFYVlXVXhHa3FRN09KQ0lGTURRUmh5ckJhNE9zOF9TRmI5cGREQndRSEJtQTZoLUdN?oc=5",
-   "when": "2026-12-24T16:13:05+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n72b47151c",
    "title": "Rio enters heat level 4 and can reach 40°C until Saturday; see care",
    "summary": "",
@@ -317,21 +349,6 @@
    "source": "ABIH-RJ",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajBucmhqQTlzTGdIRHR4QTBwN0tEVUxhQnR2XzZ2OUpHT0RrRmdkYUV5X29hX0tGQnAzMGJrOXJ2WUNkM2h5MGMzaWJESWVSbW5LdUdIT0JSWG4xM1JsNkRoNEVvRXRKOWtrTXJVYi1tckozM0l5R3NHNURGc0xYUkxIM3VONzJNSGpIMVpBN0RoVVhHMUVneS0ycw?oc=5",
    "when": "2026-12-24T15:29:39+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n1eb488be6",
-   "title": "State of Rio’s doctors’ strike completes three weeks with 23 UPA membership; category protestes against cutting pay by shifts",
-   "summary": "",
-   "original": "Greve de médicos do estado do Rio completa três semanas com adesão de 23 UPAs; categoria protesta contra corte em remuneração por plantões",
-   "source": "Tempo Real",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lRjVsY1VjMEQtWVlvTG9hM21BZXdFdEROVEtkRGdPOXUyYmpHUllNb1U2UC1XaGREcGFxMzNobUZRUWZaWHY0UGdVQ2NMdllLRmtoSldpbjhYbTdsekd5SWt5V29UVWUyTldpOTVpd3JZbGp5NFNvRw?oc=5",
-   "when": "2026-12-24T15:13:58+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
@@ -348,21 +365,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hOE40RE1ISVh1U2dscWZacWstWFZ5dVZNQlJxWnJDV0VKVVRqWlhEVHZNTzM2M21HS1psRk9MY1pRSS1NTEx1VjBjMDgyUTZDR21RNksybjViLTlIeTdIQm85aEtwNDMzenRwemJfb1VSc092cGkzXzViVDQ?oc=5",
    "when": "2026-12-24T15:10:00+00:00",
    "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n5a64b3f7b",
-   "title": "Rio de Janeiro on maximum heat alert with more than 41,000 houses without electricity on Christmas Eve",
-   "summary": "",
-   "original": "Rio de Janeiro em alerta máximo de calor com mais de 41 mil casas sem eletricidade na véspera de Natal",
-   "source": "Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkpYVk50b0hzUGhxUFdnMkpodmhILXJKU3dFaGU1T1pvYXI3VnZmczN4UjY3YXhuODJpVmRvZll2VW13V1N2a296VlJZdVpEWUV3aklLY3ljTWNDT1h1a2gySDlma2FUUHdJeGFJSzUteE9HWGlEajNaRm9uQTRJVnpkMC1rME15WjB1VmRqWUhqUWZ4bC1FdFZUaVNBTkVZZVE2XzMzdUt0N3dQMm5PMlgwVjNiM1VGemhneXlsSXBDYkk?oc=5",
-   "when": "2026-12-24T14:50:34+00:00",
-   "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],

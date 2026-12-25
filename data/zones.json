@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T01:30:39.285079+00:00",
+ "updated": "2026-12-25T07:57:51.100741+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-25T01:30:39.282861+00:00",
+ "shootings_at": "2026-12-25T07:57:51.098893+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -109,7 +109,7 @@
    ],
    "robbery": 1018,
    "theft": 1290,
-   "previous": "green"
+   "previous": "yellow"
   },
   {
    "id": "maracana",
