@@ -1,18 +1,4 @@
 {
- "be040b3785": {
-  "when": "2026-12-12T11:17:35+00:00",
-  "areas": [
-   "copacabana"
-  ],
-  "title": "copacabana e a praia com mais roubos e furtos do rio veja o ranking dos bairros"
- },
- "bdc553491f": {
-  "when": "2026-12-12T15:01:00+00:00",
-  "areas": [
-   "centro-lapa"
-  ],
-  "title": "turista do rio e esfaqueado por morador de rua no centro de sao paulo"
- },
  "0324a90a94": {
   "when": "2026-12-14T09:54:03+00:00",
   "areas": [
@@ -111,5 +97,26 @@
    "copacabana"
   ],
   "title": "leme tem tiroteio pelo segundo dia seguido pm confirma confronto na babilonia e no chapeu mangueira"
+ },
+ "fe94c23236": {
+  "when": "2026-12-26T13:34:00+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "golpe da maquininha policia prende lider de fraudes em copacabana"
+ },
+ "83d6c7ed39": {
+  "when": "2026-12-26T14:18:25+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "lider de grupo que aplicava golpes em turistas e preso em copacabana"
+ },
+ "f20afe57b3": {
+  "when": "2026-12-26T14:44:37+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "guardas do goe apreendem adolescente apos furto de cordao de ouro de turista em copacabana o sao goncalo"
  }
 }

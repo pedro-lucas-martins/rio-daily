@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T10:26:38.973015+00:00",
+ "updated": "2026-12-26T16:46:44.672532+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-26T10:26:38.970740+00:00",
+ "shootings_at": "2026-12-26T16:46:44.670896+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -18,7 +18,7 @@
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
     "5 shootings recorded in 30 days",
-    "9 crime reports in the news in 14 days"
+    "11 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
@@ -78,14 +78,14 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 46,
+   "score": 45,
    "computed": "yellow",
    "trend": "flat",
    "why": [
     "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
     "8% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "3 crime reports in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 3699,
    "theft": 9140,
@@ -184,7 +184,7 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 29,
+   "score": 28,
    "computed": "yellow",
    "trend": "down",
    "why": [
