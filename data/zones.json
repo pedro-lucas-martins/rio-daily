@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T10:36:51.654842+00:00",
+ "updated": "2026-12-27T18:32:38.899144+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-27T10:36:51.653200+00:00",
+ "shootings_at": "2026-12-27T18:32:38.897617+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -225,7 +225,7 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 20,
+   "score": 19,
    "computed": "green",
    "trend": "down",
    "why": [
