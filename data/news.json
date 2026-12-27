@@ -1,20 +1,272 @@
 {
- "updated": "2026-12-27T02:42:10.566832+00:00",
+ "updated": "2026-12-27T10:36:41.899090+00:00",
  "items": [
   {
-   "id": "ne4513477d",
-   "title": "Police arrest suspect of selling peanuts of R $ 20 for R $ 79,500 for tourist in Rio",
+   "id": "n91027bc63",
+   "title": "Copacabana New Year's party: procession on Monday (28) asks statue of Tata Tancredo and Stage of the Axé",
    "summary": "",
-   "original": "Polícia prende suspeito de vender amendoim de R$ 20 por R$ 79.500 para turista no Rio",
-   "source": "UOL Notícias",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGp4U0ZVZklRUFljcHQwOHBaZU8yZzFmaDFfQl8wLXotZlFxQ0RyUHcwMm8zaUtfRElDaDgyMFFFS2ZEN0dzbHQ5QWhQWU9JaHl0RlZ3S3A1RUFleU1IbUVaZ19zblU0MHloeV9KX2Nqdjl0Z2VZenFXU2pOdnZCZGwyZlpRREk4Vi1rRDBjVzZ0b3hxdC0yejRsMy15eng3dHhKbGk5TWNmVGUtZTRMbGI4ODJVWjdydFZ0ZXJWN1JTcV9DRk9aVHBJb0tuQVI4cjVj?oc=5",
-   "when": "2026-12-27T02:04:00+00:00",
+   "original": "Réveillon de Copacabana: cortejo na segunda (28) pede estátua de Tata Tancredo e Palco do Axé",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0NJR3Y5VTlrMkYzQWxTZUkybWprdTZIYnJjamJmQm0zQ0p6MWNpUHhtX05OaktJaWF2UEtVZGFJcXlWSDVfbExuaTBvb2hsSVJfRENSbGo3QUEwU2FXVTFTS1BsX0lPM04tam1qQkhMYzB3VHVNZ2x0YUw4V1JFUm1QMG5RdUdIRVJQM1dwMGw0cXoyZ211NnN3NzVyXzBCd01QSTQta1ZYRDVaQnhXVFk3Z2hBVWYtbTdoR29udjY?oc=5",
+   "when": "2026-12-27T10:13:38+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nacd41edbb",
+   "title": "After fleeing from crowded beach, elephant-marinho reappears in Rio and has isolated area; understand the reason",
+   "summary": "",
+   "original": "Após fugir de praia lotada, elefante-marinho reaparece no Rio e tem área isolada; entenda o motivo",
+   "source": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1JtbUQtVEhCWXZZM0ExNFlLSW9VMHVZb2ZZOE5HdFJESWRnaEpod3ZmRUx2cWpaNkdxS3JCYnpGS212dnJCS0ZkaWVRd05RWGNVak1HeFJHY0E0MktCUGRFeFNFMmRrWXJrdjgyN3pWeGs0VDA4UFJfM3pZWmp3aHo0VnhkUGNnTlRFZmU4Zl9tRURUalBvdU01VnlNU1pqblZmZWNkTUZobzBaUjBpZ0laeHJQcjhvMG9BUjZvUGRoamRYd1NNWkJEV3lYOUU?oc=5",
+   "when": "2026-12-27T10:00:47+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nc3d57c7f1",
+   "title": "New Year's party 2027 in Rio: schedules of shows in Copacabana, subway, other stages and weather forecast",
+   "summary": "",
+   "original": "Réveillon 2027 no Rio: horários dos shows em Copacabana, metrô, outros palcos e previsão do tempo",
+   "source": "Campos 24 Horas",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGt1RGRqbFk5dDJadC1mSUZtZEEtRHpJVjhyS2NjU3ZwaUloc1RmVWRqVEtUeGNxZGRiaXJZc0ZZOGlidzNub2VtbjR6Q2FvVElsb01hNlEzZ2FfLW5oTHBLbUhSNnh6dXdra1NyN05SWEtBS1MtQ2w3STVobFRYR1ZKZll0UXNZVmQySFpiSHgtME8wWVNrZ0NCc3V3TzVi?oc=5",
+   "when": "2026-12-27T09:35:24+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "nd8eee8a20",
+   "title": "New Year's party in Rio: Papa arrives in town this week to start work in Flamengo",
+   "summary": "",
+   "original": "Réveillon no Rio: Papa chega à cidade nesta semana para iniciar trabalho no Flamengo",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktac3R0cXlnejVqMnBQVm41T3dFQXl6R1N0RlU3SVJIR3kwdGNUMHQ4Z3I3WGFEV2xOQ2U4eWFHaTdrM3NuNzdrWGM1c1F5NnFFTHJuNUNkdHNidm5VS0FHdk9HLUE3S21XV1p1cnU2Z0NDWkxfZmRvajVjczhrRU5ndWhCTWN6bnlEa1VaeWhBQnBJWDF6OU1iQkJZVWFDWklValczT0syaUdOQ2tlUQ?oc=5",
+   "when": "2026-12-27T09:02:40+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ndea3db8c6",
+   "title": "Christmas Meeting: free show gathers 500,000 people in Copacabana and opens New Year's party programming 2027",
+   "summary": "",
+   "original": "Encontro de Natal: show gratuito reúne 500 mil pessoas em Copacabana e abre programação do Réveillon 2027",
+   "source": "REDE BRASIL DE TELEVISÃO",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVWFPeDdTOWdKWV9PdTNSUHl3NkczdzhNMWRvUDM5dGN6OWljWGdkaXlNanBjWGVVNXAxenUtY1RvWm1hbDh2NkZsUmtYSXNxN0hkWDc0UXRwcWdTMFB0QUwtUUZIcWg5UXoyWGJSRlpxWDBkNUJORkotRTFKcnJwYTVFUWJXOEo3N3ZGXzVud2stMzRwR1JuYzI0NHdZdzBBOXVzN1BSS3JqQWlSTHJ0b2hOM3pwVEZpcjVyeEJqdzNWeVVHOE5pZzN1R2VnWDZCN0ZvSg?oc=5",
+   "when": "2026-12-27T08:53:08+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n53b5ee5d1",
+   "title": "Rio de Janeiro Nightlife Tonight: Elba Ramalho Show and Sugarloaf Party — December 27, 2026",
+   "summary": "Sunday 27 December 2026 in Rio: a concert by Elba Ramalho and Geraldo Azevedo, a party on Sugarloaf and samba with free early entry, with times and prices. The post Rio de Janeiro Nightlife Tonight: Elba Ramalho Show and Sugarloaf Party — December 27, 2026 appeared first on The Rio Times .",
+   "original": "Rio de Janeiro Nightlife Tonight: Elba Ramalho Show and Sugarloaf Party — December 27, 2026",
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/rio-de-janeiro-nightlife-tonight-december-27-2026/",
+   "when": "2026-12-27T07:58:21+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": false,
+   "also": 0
+  },
+  {
+   "id": "n87e85f150",
+   "title": "Warmwave in Rio should go to the New Year's party, with 41°C scheduled on Saturday (26/12)",
+   "summary": "",
+   "original": "Onda de calor no Rio deve ir até o Réveillon, com 41°C previstos no sábado (26/12)",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnJRUTNadWZTMTZnMEIzZmhKLXlJaTNIU3RXMmdEdkhWdUlIWk9vcl80RzIteEZUVC01bi1COHdWcmMyZUJaYWNGRzJWcDZ1a3FRbktXcEVMNWlpUktrZEt5c0NCaERFaXI3YVZTd05ySUp2UWFpVmZqcW41R3I0T3dINFRwTkdvWjR5aVp5dmpvUQ?oc=5",
+   "when": "2026-12-27T07:38:38+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
    "also": 3
+  },
+  {
+   "id": "n909543284",
+   "title": "Weather forecast in Rio de Janeiro today: heat with maximum of 36°C",
+   "summary": "",
+   "original": "Previsão do tempo no Rio de Janeiro hoje: calor com máxima de 36°C",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NR2QyNUd2Z0hzSXk1VzVsWUo4SXp3dFpKUndlTTVISm1taVUxcGlhVGFneDRjMkR0YkNKR045YVNtNl9mdnpwOXAzWENlaWtIZ0RwY193em9wdHYyS0haeWdJZnN5cnNhbzEtT0ZyWVJDV3ltZUxsZi1n?oc=5",
+   "when": "2026-12-27T07:09:27+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n70a575276",
+   "title": "New Year's party 2027: everything you need to know about the turn of the year in Copacabana",
+   "summary": "",
+   "original": "Réveillon 2027: tudo o que você precisa saber sobre a virada do ano em Copacabana",
+   "source": "O GLOBO",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVG1PYWN6WXRzb3JFdEpNY0lpX3RWLWNiY2J3blNGNWhxZ0tBakotZkNBb3pBM21ET0RHOHgxXzgtdVdINkxFaGxwbXkxOFg0YW5sSUZ0RExXN3hoSHppbzdxelFrc1V0dktNVXJ4c2YxWDFlUS10ZkdEb3o0U2ZnRnRIa1k4VlpneE81M0JzSlMxdUhRUmVRZHdIeEhIVTJqbnRMZTNaUGJOZV9UbzJ5XzZGV0hicnlqWXlaVzVEeGVuZmdEd2F6cDVHdGNHbDDSAd4BQVVfeXFMT3lUWnBaU1pDNE5MWDB6UGhjYWxjOVZNQXFqR1RwdEIxVlpwWXJ0T0dkdFRoekV0OUJPNF90b2l5dmFKNTZDRHZFdWxQemZmdFA4WkNBSWsyZTFJamxzTUh4ZmgycEdGd1R4djNXTjBTWjl2Y2dtR2h4OGhSUHlpSThaTGc4d3Q2YUN4VXc5dXg2b0dQRUdrWHpMRzVWaE9tZlN0VDJRMUY1dWN0ZzlhYWRVNi1tQUVHejRtamFwOVB3UnBpenFoTEt5eW9MQ2Mwd3lOd2FwTS1qdXBUczRn?oc=5",
+   "when": "2026-12-27T06:30:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n1417e8d73",
+   "title": "Picasso exhibition in Sesc RJ closes at Christmas and New Year; week tickets leave Saturday (26)",
+   "summary": "",
+   "original": "Exposição de Picasso no Sesc RJ fecha no Natal e no Ano-Novo; ingressos da semana saem sábado (26)",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQajJPQklHclp4ZkxaU1ozeVEweXpMRkljRE5ITk96TUZUYXo0N2RoSTlFWnZiSkdDMzBtakRQQllsV1BENjFNc3czaHhPTUNON2xXV2RIaWFISUFuWDdtOUN2T1JFNnRrTUtISlNKVDUtcVdDanF5VFVBb0E3SGlQZ0dicXR0WTBuQ2I0cDZTWWV5MjJzeE56TWY4U2VlakVHNmwtN0xrRU55V3Y0?oc=5",
+   "when": "2026-12-27T06:10:26+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n109ee5bb0",
+   "title": "Weather forecast today for Rio Rufino (SC): Sun with rising clouds and rain showers in the late morning and afternoon; at night, storm",
+   "summary": "",
+   "original": "Previsão do tempo hoje para Rio Rufino (SC): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSU9mNFlmWFBwVWlfNVM1WGRVWVRtTjNTb0RGWGJnNHpWQ1pyUjd0VDZTZVRMbnAxajBZQkpIZXAwZXQtUmhTbU9pTWFlYk50ZlpKYjEwZjFqUzhHckdXQm0yV3I5akJxWkJTZHRLQmR6NXEzakJKMy13bHFlSWtQeGZ0REdSbmRKYkZ0Mkw4RHVTQ004UWEwRXJmNnZFYUNveGhjTlhtSFJ4S3ExZEdiMG1TZ2xLS2hLSF8wQ3QzaktmWWJ6ZjNtNkZnTjV0LVRnREVQaTNxa3hPM0RmdFZtTElFYmlubDQ1V053TDlmdnptQi1sbGItcFVKdmVMOFBkb1ZNQnRvNnRwc2t2ekpYYTJWdy1wTFo1aVgzR3owZmdpSV9MY1VtZE1GOEhtak1XSVJlSUMtNNIBxgJBVV95cUxOYXRXSjJHTDZocm1rTy16a3F4OTMzd19LdU1TX0lfVG5JYVByamdiMFppY2ZLelFPaU9oVkhBZTBLMjhEMC1hUHdjdkotSHlhdWd0R29USE9fcEdDaVo2TjNUTlk4bnJTWmJfYzlQcW1kUXFLVTEyaDFkLW5uaVA4aURKYlZCTno4dGRPMjFVVWtOQlVRY0ItSG9jd0ZpUTlvcHMyR3k2dllFeTk3VldfOFZHUm5oSnlOR2hZckkyMm5va0xoajJMajhfOGQzbUUxOGx4SjJzOWptV0dpQ2RYd1kzTEVvT1gwZXhYcGtwMFB0LXRhVXQzUVpzTnNqME5NWkRZdHpNcXE1MkZpWFo5RXlxMXNORDVCMDBnRk5sVWtLX1hvNnV3Yy13ZzY3MXlQT05rMkV4ZlpWNjlXeFZCZzRLVUZEdw?oc=5",
+   "when": "2026-12-27T05:16:58+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "n7e7c66a2f",
+   "title": "Liniker talks about debut at Rio de Janeiro Carnival",
+   "summary": "",
+   "original": "Liniker fala sobre estreia no Carnaval do Rio de Janeiro",
+   "source": "Gshow",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2JsZFRzVnM4bHBGRFFIRS1qa000UDkzaTV1SDhWSGZuLS1zZG4tUXNaUGxCQzZHeE5CQktiSWZ4RnY0Q1hkZDlqVkNpSXkzTjV2aHZzMk9iQXd6c1FHTXpoTmhNX1FKT3d5d1lvSzlRNUJ6dmo3Sk8xOGZ5ODA4WGNxRjloYnMzekMxOVlsWUFsQzcxdGlmX2FkMzZOSFRKOVpqOHRvdDRkOGxLQmR6ZVRQSjFDRVFWVmFSdXFFV3duWmhyTURr0gHWAUFVX3lxTE1yQ3NsMlh5cWtvaUlhVFRDRm1CN2ExVmlJV2ZZeHNsZTFzeDlwYk03VVFraUVNQmVIWHZoLXB2cUZTUV9RLXo4WFBKSGZuUU1lOXhzNXhYci1CbWJwczllZDJOcVBaWE9VSjZnSzBIZmlHX3U5Rnk2SjE0OGtCS1gwVzQ4UUxvU0tJREM0czBSQ2wzSGF4U1pUUU5wTWtadTJlSkFNZ3BoQlZjQ01wT3g1WjF3a3BXbFZhRXlvZ1BudTJhY1BUM3UxSjNUMFdabDZXY0VHcHc?oc=5",
+   "when": "2026-12-27T04:33:03+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nd932324c8",
+   "title": "Rio Carnival 2026 will have parades from 13 to 21 February and promises to be the biggest in history",
+   "summary": "",
+   "original": "Carnaval do Rio 2026 terá desfiles de 13 a 21 de fevereiro e promete ser o maior da história",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTU1ZYlIwS1ZhbTBUVTEwWmdXSnpVakk5S2FpZEtRRkhudVZzaDVlVFE3ZWJXTlhMZkhIWGNxODlVXzlodE9qMWZfUi1OTW14amRwcnhlY28wVnVhcDZfTm5HQmlqa2Vfa0JfVHJnTDExU1FOS3llalB3M2FrYl9MU09HT1BSZGpUdThBY2tZaUY3ZGtPTi13UDBHdjNrRWplTENtZnRGY3FONDBCcWFqNmhtTlo4SkxiUEVZWGZYZHo5c0h5eElmQk5fbDB4VExN?oc=5",
+   "when": "2026-12-27T03:49:08+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n5160596ec",
+   "title": "Russian tourist may have died in an accident in Tijuca Forest; body will be identified by X-ray",
+   "summary": "",
+   "original": "Turista russo pode ter morrido em acidente na Floresta da Tijuca; corpo será identificado por raio-X",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX21WcE8zdlRGUzY5SFRwOTBRUVpuS0NaZmNFTkZPVmZvTmI5NnYyZDkxb1pJZ3d6ck5tdTVuQWRMQV8weWx0X2hjS1g2My1PV1djREJFcVE5d0JMYnA4dzJPTnF3LVpxMkU3UVgwbi1GdGVVZGNId3NUWkpUZGZ0bFRuZmNia2RiYWNxdTVLYWFZcE9kZklYd2dvT2xTS0xwX2pqdEZrU3d3X1hhQWladE5hQ185cTdZME95cTc1X2s3cmsxLWc?oc=5",
+   "when": "2026-12-27T03:47:57+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "tijuca"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ne4513477d",
+   "title": "Police arrest suspect of selling peanuts of R $ 20 for R $ 79,500 for tourist in Rio",
+   "summary": "",
+   "original": "Polícia prende suspeito de vender amendoim de R$ 20 por R$ 79.500 para turista no Rio",
+   "source": "BOL",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbE9IQ1BWNW15X19vc29hZ2NEYlc0R3BRdnhrd2QxZG1Jc1M2LUdGa3haMC1OWjA4QU5oQjZWT1VYNW9rR0RmT0cyeVRLcTNselBiaVVJeWpoMGtaT0d4TzFGa0FxUDMwWGVBQ1NUSU1lb3ZqUkJzUnNNV2hJT2RUYnA1RnZnQWdjeWR2eHRSbHhCYUthVlJwbVFac0JmMWtTM0dIb0Q1LWd1Vno2QjhUVnFTMWMxbWFUYnfSAb4BQVVfeXFMTVFmZ1hLRzhYRjFiaDJxQ0VOVHdfRkFocVVnUXNJNW5JcFhJUjN1dXh1alV5Z2dfMXBQQktfU25DSXFqSU1NX0NCY0U2dDBkTUR2aWdieHk1M1c1R1ZpUW5rbV82Q25nVG40UWQ3OXQyU3IxU1ZfbjdrR0RHTmpCQzFtQ0x0RTQ3TEw0N2hMaTNkdVRlVFBqTTNDSGtlYkxSTkd2TkdtWUl2NTU3b2YxenFycmhCNU9wWlVVdHg0QQ?oc=5",
+   "when": "2026-12-27T02:07:59+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 4
+  },
+  {
+   "id": "nb2f989bc6",
+   "title": "Museum of Image and Sound in Rio promotes free cultural season",
+   "summary": "",
+   "original": "Museu da Imagem e do Som no Rio promove temporada cultural gratuita",
+   "source": "MRNews",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjJDdjJnZHQ5VFNiN2tXOXloZHRZTjNrQUx5UGhyTUFVLTlZb0pzaGlJeTdQd0NDNHlXMlJmcEM2X1VBWi04VVUxVkR1T2lSamhrWUFSSndPOUN5R3g0N25ZVW8xUkJCOUljUmNmaWlRYWtHbmQtamh3RjdnRHRZSEU1bG9vTkdhMDFqeDBwNDhEMTFVTU9vdnRGeWx1V19HRFBfTlRIcF84LUlHRGRSag?oc=5",
+   "when": "2026-12-27T02:05:19+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "nbc91bb334",
+   "title": "New Year's party in Copacabana: Operation Tattoo returns from 27 to 29/12 after finding 387 bottles",
+   "summary": "",
+   "original": "Réveillon em Copacabana: Operação Tatuí volta de 27 a 29/12 após achar 387 garrafas",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGlEUDZXc0p2WC11RWViRFZ4eGtjY0ZyUVd6UXdiM2dJc2RhWDlFQzJXRnlJZzRCeXdhbGQzcWFOc2xielNKcFVMVDRvR1VPaWtWRmZnZVYzWUJ4WlFwaEpxMy02bXVHSGZTRldlRGtIYjR6elBnVTY0NW5aZHl0MnNFbjdYVjhhZXI5M2cwX0FRTU9SWGlBWjVucFU2WVA5aU54ajUyRllPbzE2MDFJYldZVQ?oc=5",
+   "when": "2026-12-27T01:53:10+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "nf05863a4f",
@@ -32,6 +284,23 @@
    "also": 3
   },
   {
+   "id": "n49457fe72",
+   "title": "Rio New Year's party will have Zeca Pagodinho, Djavan and drones in Copacabana",
+   "summary": "",
+   "original": "Réveillon do Rio terá Zeca Pagodinho, Djavan e drones em Copacabana",
+   "source": "Folha PE",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1BHTWRRd2pWd2VFQkJYcmYwUlhCY0dmMWRKVVVoaWFkUHRnVGFmMHVmNjVzRWU4R1ZhdHVtaVBKdGdzcngzX1FFc0JSeXdwdndDdDZXendTWGNubWZhMzRHVDlpQzZ2THhDemxmZzdtTTZuZlpqd1AzcVBUSXJOZGEwbDRKX3YtT0VRcWFBZENJa3NWM3ExVXJ6REJneHowbHItUjJuSnNGeG1ILXJn0gGzAUFVX3lxTE5NaXlxUmpfSlYtNDRZQnA5SEtqUEhuOW43U0tzV1JvNGJ3dTN3ZXdENWw1a3ZYb1pxVlNEeU9WV2JIaTU0RlZmQU5MOFRBYkQtbGl6SXlEVW1QWmJCdmJmVk1CeWZGc2tLNkRpTDdUZTdEc1hfOWlFVUxmT2VjR1RhUnlZOHVFM3lLRk1JQ1B2ZDN1aEZKVE1yeGZzMjlKR01FNFgxRnZqU19CT3BjRkhJX05v?oc=5",
+   "when": "2026-12-27T01:14:12+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 9
+  },
+  {
    "id": "n2e50efa0f",
    "title": "Filipino tourist suffers a stroke of R $ 79.5 thousand when buying peanuts in Copacabana, RJ, and suspect is arrested",
    "summary": "",
@@ -46,24 +315,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 14
-  },
-  {
-   "id": "nbf0df3029",
-   "title": "New Year's party in the neighborhoods of Rio: 10 free stages outside Copacabana; see who plays",
-   "summary": "",
-   "original": "Réveillon nos bairros do Rio: 10 palcos grátis fora de Copacabana; veja quem toca",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2NJeF9ROGxmLTVwZHc3M2lieER4QmNPekUyb3NlSjd4VGJUeWNyMlJPOVhrcngyd0VfT3QwU0dGTGRkNnBhYThUNFNmbGc2TmpldUJmcUpHemhkNURla1VlU3lqaV9zTWFSeloyRjRZOVBsbXd1YmhZMzJYWnFmbW50ZkY3RlNfS1Z2ZDUyRWRKMW5GdjJaOG90TkZmbmRVbWV3NE53?oc=5",
-   "when": "2026-12-27T00:53:10+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 1
+   "also": 15
   },
   {
    "id": "nf696bc388",
@@ -80,7 +332,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 11
+   "also": 10
   },
   {
    "id": "nbb722bca7",
@@ -91,55 +343,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXZtYWVCbjU1RDR5ZFU1Rkozc3dISlN2ZDVBU3hBZlhhTGpOU0M1TUt2c1NSVnVoYXVNR1BGSFRYR2ZkeXJlZGRHTndocmNUMGRUX3BTRndCV0F2bVJsVl9QNFJYTjhSTzBjRXRHX3FnU1RiR2N4OUpBdDdFdWs3X3lVaGgtcllrdVVFcGFjV09uQkkzeHJsS0dBYXc5TC05N3RrODlrQ2o3ZDBBWkxGeXVGZzluaEZrMWRDRGZKWDBweWxS?oc=5",
    "when": "2026-12-27T00:18:45+00:00",
    "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n8cc2ce748",
-   "title": "Why is Harry Potter having a drone show at the Copacabana New Year's party?",
-   "summary": "",
-   "original": "Por que Harry Potter terá um espetáculo de drones no réveillon de Copacabana?",
-   "source": "Tribuna do Sertão",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOWZOdzZFdDUxYmQxeE92WWN0b0xMUkxWRVZ6OGtBNlA1ZWtKc0N0RUlhUHR3ajJyTU0yelJWdVNwRTRyc04xZWR1cnRhdGFCTDFGcmNNQWFIdmxScndYRlJyb3c5dklOQzI5eVo0ekpaWENFSmg2cDA2QTB6eTREUmJjLXpfMjF6eDMtMUxNVXE0UU9xanlnQnQtNjRocnhfd0Vmc01zX2pPYm1jUFJDYzR1bnM3bFBwVW1RX2QxeEVfWjh1THQ2QlhTYlNCUGd1RFJyR1pRR0tXdw?oc=5",
-   "when": "2026-12-27T00:00:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 6
-  },
-  {
-   "id": "nd8eee8a20",
-   "title": "New Year's party in Rio: Papa arrives in town this week to start work in Flamengo",
-   "summary": "",
-   "original": "Réveillon no Rio: Papa chega à cidade nesta semana para iniciar trabalho no Flamengo",
-   "source": "tmc.com.br",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTktac3R0cXlnejVqMnBQVm41T3dFQXl6R1N0RlU3SVJIR3kwdGNUMHQ4Z3I3WGFEV2xOQ2U4eWFHaTdrM3NuNzdrWGM1c1F5NnFFTHJuNUNkdHNidm5VS0FHdk9HLUE3S21XV1p1cnU2Z0NDWkxfZmRvajVjczhrRU5ndWhCTWN6bnlEa1VaeWhBQnBJWDF6OU1iQkJZVWFDWklValczT0syaUdOQ2tlUQ?oc=5",
-   "when": "2026-12-26T23:58:32+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n91027bc63",
-   "title": "Copacabana New Year's party: procession on Monday (28) asks statue of Tata Tancredo and Stage of the Axé",
-   "summary": "",
-   "original": "Réveillon de Copacabana: cortejo na segunda (28) pede estátua de Tata Tancredo e Palco do Axé",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0NJR3Y5VTlrMkYzQWxTZUkybWprdTZIYnJjamJmQm0zQ0p6MWNpUHhtX05OaktJaWF2UEtVZGFJcXlWSDVfbExuaTBvb2hsSVJfRENSbGo3QUEwU2FXVTFTS1BsX0lPM04tam1qQkhMYzB3VHVNZ2x0YUw4V1JFUm1QMG5RdUdIRVJQM1dwMGw0cXoyZ211NnN3NzVyXzBCd01QSTQta1ZYRDVaQnhXVFk3Z2hBVWYtbTdoR29udjY?oc=5",
-   "when": "2026-12-26T23:17:03+00:00",
-   "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [
@@ -164,53 +367,6 @@
    ],
    "translated": true,
    "also": 2
-  },
-  {
-   "id": "n52ebd8a4a",
-   "title": "Museum of Image and Sound in Rio promotes cultural events",
-   "summary": "",
-   "original": "Museu da Imagem e do Som no Rio promove eventos culturais",
-   "source": "Hora Piaui",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmNOZW44QWJFRS1RRjBzUTllMTN0NEpMb015RXJ1ZHpVSDBHY2hmTzYtZFczNmx0bTFsUkdXM19MbjJjcVNaRWtJR0U5eGxMdG1UUlhQSXNlaVByWWk3cXFpNF9jTzQ0MzdnY2l1OGYwQklhd0dYVU9OY3ZMNGJaeDBlVmpKRnFtY3VfNTNQSjJtZHc3bzI3SS01dm1yZHNUTTlBWUhWa2F1bHJwc3c5bXNwM2hDb1J60gG-AUFVX3lxTE1oeFlsbU5qN0x5ejBncGR1aGdUOThTVWMxNF9wN3hwY09sckVaZE9ZQ2pzX2J4bDU4b0tHcWkxQTFnQkFZSnBObVNYdTZrcTRLUWN4TW5qa21zS2ZnZFZMZzFheGdCZmxVeWNxeDlTLWIza0dYM285MEZ0MXp6RG1WdDVXalI2S2FabElLb051TzlGY05ZdjhmNDNCUG9DMlZxN2xpODBfd1pVUXluQW1aVG1ib3FFcmxIemt1UVE?oc=5",
-   "when": "2026-12-26T23:01:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n91408730e",
-   "title": "'Zeca likes to strip,' plays Alcione when talking about costumes to face heat before the Christmas show in Copacabana",
-   "summary": "",
-   "original": "'Zeca gosta de fazer striptease', brinca Alcione ao falar sobre figurino para enfrentar calor antes do show de Natal em Copacabana",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSDFKRHJtYXdfa1MyOGdtaDBtaXVxV25lNWNFZEloWjlBNTJvOEdZM3ZzNTBsV2Zab2otU3FxQjY5QUZCaEluTUo0RkNlSkwzcFUwcFlZSndFemZ5emlkM1lCSzFISlFhRnJpNU13dW5NSmNhU1dQcG1hajVaZE9IU3Y3akd5VlJaQlBhZHhvdmNJOHVRS0xRSjg0QkE1TkhXd0ZiODh3d2xrV21jUHpIOFZlVGJVMEpwbXlSaXFtdUN6UWdhdEo3VzNLNlpZTEtGcFRWTDBWYks2V05qZkJGRHBVVkliSUxjUG1lWGk5WmhMNTVjYzlKRjBVcG5rU1hxOVIydjB0czEtbzVzdmfSAZwCQVVfeXFMT19oVE0tS2IwM3hEQkVMaEh0bmxOek5zcmp6dUlLNjNkVUdsR0RiX1ZPdnpoVU8zSERaclpub0JMN0N6aVl0cnp2anlGc1RlTVVFS19xUkVURlI4b2pFQ2VadkRvNGY1WHlnd0JQbFJJT1U4MmJKdWhHZko3QjZCR01TZTlodDBvbjQ3cWwtT0Z3R3lFRnBjMUZhejFXYW1ibDNrMWZXa2JjbVduZjdZaVgwbFJNMV9KTll4QWJ6VXpYXzVCd2NnalBzUW5tc1huMFBsZDJZSjBOSFBtaTBvaUlBTE1IdmM3OGZRdEVkcHlRUVYxa0RBNkd6aHllSVpDQVAwY29LZmJQaWlRaVJPN2JnWW45SWZVT3cwd0M?oc=5",
-   "when": "2026-12-26T22:53:58+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n4fbbde5ee",
-   "title": "Heat in Rio de Janeiro will soon retreat before new torrid days",
-   "summary": "",
-   "original": "Calor no Rio de Janeiro recuará brevemente antes de novos dias tórridos",
-   "source": "MetSul Meteorologia",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94UWNfMFNwUHc3UG5HVGExTTFLSzkzRW9wYVUtaUt4c0Vjb1RpQl8tZzhwOHBHd09JYVdyLS1fRDdLbnJLemYxcGt5LVIwZ3U1QmI5enZXSnk1UVJXMkdxRg?oc=5",
-   "when": "2026-12-26T22:12:43+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n84ad0dca7",
@@ -243,21 +399,6 @@
    "also": 1
   },
   {
-   "id": "n89c8a1db9",
-   "title": "Rio has 4 day followed by heat level 5 with a maximum of 41°C and lack of light",
-   "summary": "",
-   "original": "Rio tem 4º dia seguido de calor nível 5 com máxima de 41°C e falta de luz",
-   "source": "UOL Notícias",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1JxaG5DcjR3VEthX3lVRXRhMFNuM1ZkRlFtdkxINXlDN05HdUhVc1NOQnhqQk9sdzNYMEViclR4SmZMcGRZYjgwc2NlUlNxRVNGUXVQZTVSMTJ5akg5RWJqbGN1T3pEME9xTGdjZXNNbGo0czhhRFVTbFF3VVcxNDhWbDY4WG8zY0ZmbEtHNFZIcnE1Rm50NGYxcWhBaENQTGhOaVZFQ1lWdVBsQ0ZSRQ?oc=5",
-   "when": "2026-12-26T21:30:54+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n0896492ac",
    "title": "Beaches of Rio have worse water quality; see the risks",
    "summary": "",
@@ -273,49 +414,19 @@
    "also": 1
   },
   {
-   "id": "nef09448e0",
-   "title": "At the age of 26, Vini Jr preserves 'secret museum' and nightclub in R $ 20 million mansion in Rio de Janeiro",
-   "summary": "",
-   "original": "Aos 26 anos, Vini Jr preserva 'museu secreto' e boate em mansão de R$ 20 milhões no Rio de Janeiro",
-   "source": "CARAS Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDNuRGVDU3BqemZDRlc2eUlqMHlmWWdMM3JKRUFtWTc4N3hpU0VhLU9UYl8ya3BjV3JRbHl5MkNHTzlUaU9LN1NMNjlOZ05vSUtBTzN2QVpIbDlfR1pBbHprZXlxU1pZeU9wVWVfTTBBQnlUeGVTdHhIRmZ3aDMzVnlNeWtDQ2s4LWFoVGxVRGFkUTM0SE85clBTdDI3QkFqQ0NGV1NGSDh4SlVaWWtUbjR0bFktc2lOS2ZCZVpGeEE4SDJRN004TnpPZ05aLTBmNzVzNA?oc=5",
-   "when": "2026-12-26T21:07:08+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n37e6e8be1",
    "title": "Copacabana has record scams and tourist pays R $ 79.5 thousand per peanut",
    "summary": "",
    "original": "Copacabana tem recorde de golpes e turista paga R$ 79,5 mil por amendoim",
    "source": "Ururau Notícias",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRkJYWndXdGg0cmhLUUlfVnNUSGd1OVhLTnY3T1RpNUxzN0VndDVfYkFvc0ZVYzNGT2lBNVozNnpCX3ZtS0hSX0FUM2txSE10YUpGS2I0UXV4RDA3ZnFONGpxVWR2bHUyb0hZZEdtWTFyLVdSakNZVHNza0RIWWE4c2lZZVAwYTFqTzIxdzVCc2NWdVpwZXNN?oc=5",
-   "when": "2026-12-26T21:00:59+00:00",
+   "when": "2026-12-26T21:00:00+00:00",
    "tone": "bad",
    "grave": false,
    "crime": true,
    "areas": [
     "copacabana"
    ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n810854ade",
-   "title": "Picasso's exhibition arrives in Rio with accessibility experiences",
-   "summary": "",
-   "original": "Exposição de Picasso chega ao Rio com experiências de acessibilidade",
-   "source": "Diário PcD",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVTZac0J4VGlvQlpaV2xUNjhZczhyUDVsNDFuM1ZucHB1T2dZTTNwVDRwc01tSWdBMkIyTjdEVzlMZWZiOGtqa0Vrc0VmTUlxaW9oNjZndmhkMkFKUnZVbkJxUHdkaTV0N2UwZUpQS2NjdHpVSHMyQ29zY0xRODJPTmdGdFFzUU16SUZrUlpucG1HNlRSLXNQSVZB?oc=5",
-   "when": "2026-12-26T20:04:54+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
    "translated": true,
    "also": 0
   },
@@ -335,104 +446,6 @@
    ],
    "translated": true,
    "also": 3
-  },
-  {
-   "id": "n6ca47424d",
-   "title": "How to get there and back from Copacabana New Year's party by subway, bus, BRT and train",
-   "summary": "",
-   "original": "Como chegar e voltar do Réveillon de Copacabana de metrô, ônibus, BRT e trem",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbnlEd0RqdkQ1Y0YteHVycWV2LVdUNExtMnhTVXE1UU5RRTdsdC10U1pqZ0lmbkxDRjRSV2c2SGxSY0dHVlgzQm02VVRhY0NhN1R6S0dJcUc4TjdFdWNNNXBjTk5XUU8zVEV0RkFuWjh4UTJBZkZfcDNra0J6eFNxQ2FwdEhUVDZIdnZJeVJjUk1lNXEtVER1QnFCQ2tJaTdCRTlNc0FSUkdrSURVRXoyemFveUtudXh4Zjg2ek5CWk4xdzVPR0JtakxpNms5Y0RkRG5MQlROWQ?oc=5",
-   "when": "2026-12-26T18:55:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nd544c2499",
-   "title": "Copacabana New Year's party will have the biggest stage in the history of the party and 2.5 million people",
-   "summary": "",
-   "original": "Réveillon de Copacabana terá maior palco da história da festa e 2,5 milhões de pessoas",
-   "source": "Rádio Itatiaia",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkVrazhZS1FURW1iMGpuWGRTLVVSNE1BU0NGRmNvbHJ1dnI2SFh5amY2RkRYNEJCM0xiMm1qTThSRUlmOEF1R0ZQMlVjVUxTa3ZSMm1fdURoQ2pmZzRJWGF6anRGVTgxWXF4WlVRdm81bHhzd25XdzZ4cm9ybXhNVGltMEJEWWFrbjNwZTFWRjRIS1BRVzVnVmxLZGwwU3RWbjBNck9PUFQyNE8wMFhMc0o4VWdxeExrZEFBeWpQbUxval9EbEdtNU4ycF8?oc=5",
-   "when": "2026-12-26T18:37:01+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 4
-  },
-  {
-   "id": "n4f0208792",
-   "title": "JCDecaux and Wellhub count down the New Year's party in Paulista and Copacabana",
-   "summary": "",
-   "original": "JCDecaux e Wellhub fazem contagem regressiva do Réveillon na Paulista e em Copacabana",
-   "source": "Mercado&Consumo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTHljRUVPUFRibVk5azcwXy1GNmtvY0ZtaXlBd09sMFQ0VllfMVl2aXRRektkQzJ2QmtDYnlBYVU5SWpsUnR5WHBiSEZZQ2NORkxYV2YtTTZDY0x1c3BLZ2U2bUFXYUp5ZENrZVNkci1pREdHMFZLXzBUSy1kRk1sd3dFR2NjOEtuYS11TTNIYndwakhseTJuazdqTm1WekZja09mSUtqSzk1QUhRM2Y1cnAyTHMxVDAyTWNoRU9rRklqcVk0Uk13aTdWTDNUcHlUcmNBR2Jn0gHbAUFVX3lxTE1pVV80ZEl3YldxRkFQYlZYaFlVWmdSMElWSHNKVUVGNXo5TGx5WU8ybkdNTE1fRGo3ZDgzUkVSQ19SaGFqcWdHMmtOeTA3bE5NLWk5bDlFWWNhM1BGVnFwUHBhenFuY1padTh4UlhzeG1IMzUwREtSb2xVc2tvTlRFNmotam9UdE81ZGVaREp2N1lwVmRVb0FRcUgzSXIwa0VZcnVkdU8waU9TSDFWUmNENmpNVTE5WEEtblJFeDhaUUNzdTg3SUMwaklhNUxhRHVYcGdIeGx5Ty1Jdw?oc=5",
-   "when": "2026-12-26T18:00:41+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n774bbe8f0",
-   "title": "Programming takes public to the Museum of Image and Sound in Rio",
-   "summary": "The Museum of the Image and Sound of Rio (MIS) continues until January 31 with the Season of Meetings and Memories. On Saturday (26), at 16h, the historian, writer and composer Luiz Antônio Simas presents the open class Brasilidades, the culture as a way of social transformation.",
-   "original": "Programação leva público ao Museu da Imagem e do Som no Rio",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
-   "when": "2026-12-26T17:37:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n4443f2f85",
-   "title": "Quilombo de Icatu, in Maranhão, has a story portrayed on exhibition in Rio de Janeiro",
-   "summary": "",
-   "original": "Quilombo de Icatu, no Maranhão, tem história retratada em exposição no Rio de Janeiro",
-   "source": "Imirante.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVBmUlJHeDlMcXU0UnQ3cGJsekVOOXB2bTNsTU1DRGpiTGx5OE5IbldJbWtWRHVaVkZIZXR1MDIyRVlkamZVZ1hBQmdXczhrSVYzODBEVzVEclRFTUpIc19vQnhsMHlXeEM4c2R2elB4RXRpZ3Q1aFowRXJpSDRfWWNEbThMQ0d5Q2h2Z2tEQk05NzZGNTRFdnAwM1BncGh2SE1yVFF4N2VCVlExblpuckdaNWtOT1BSaklrNtIBwgFBVV95cUxOZUU0cGd6RlJ0aDR0RVpLOFlHRnAzN1I3VGFnamdOQndFc2hPN3FfcXZDZDUwaGxKdGpRdUlRdlVRUUg4OWlCWHJ4NlNXTkpvejRkZnEycjlqSGtXM1dITmdNVENmY3laY0VhY1AwOVgtN1BEd203bFhzb21qXzdtb2x1S0t3b083SVNTS3FNbGxHRHFRNDdUUGh6M1FsT3hLS1BMZXpSb3hxb3BBWmZ3LTBPVGxZRnF6bTc1U1BXMC1SQQ?oc=5",
-   "when": "2026-12-26T17:09:07+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "ncdae3bda4",
-   "title": "Submarine-Museum Riachuelo reopens in Centro of Rio and has free entry on Tuesdays vacation",
-   "summary": "",
-   "original": "Submarino-Museu Riachuelo reabre no Centro do Rio e tem entrada grátis nas terças de férias",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUi1ZS3NOa2F2RTd3YlMzc1lCdjZ4UTA3aDM1YWh2b29BeUFXYUxQdS1QdDFsV0VIVUhoOGhsX3JGRWRlU19uTG9UYkZRbGFxX0tBRTNESDUyUVFCa1VBQ0RSYjlhN1lmdzZDeG5xRmtPdmJVRGstSm1NWnpwR1RTUnV1bHhLSHZ6LUZvWW9hbHV3ZEQ0cUluanh6cUREODh2QWZoQVZyci1fcnRGMHB0NWJRQ1J1OC1WT2hUNUlFYVU?oc=5",
-   "when": "2026-12-26T16:34:01+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "n6aea4da2e",
@@ -513,7 +526,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 4
+   "also": 5
   },
   {
    "id": "n4ad34786c",
