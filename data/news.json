@@ -1,20 +1,161 @@
 {
- "updated": "2026-12-27T23:03:58.158865+00:00",
+ "updated": "2026-12-28T03:01:35.413249+00:00",
  "items": [
   {
-   "id": "naf058f2af",
-   "title": "Rio arrives on the fifth day on maximum heat alert",
+   "id": "n3d082f047",
+   "title": "Festival of Theatre and Humor Ria Rio will award new talents from August 2 to 7",
    "summary": "",
-   "original": "Rio chega ao quinto dia em alerta máximo de calor",
-   "source": "Portal GIRO",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3hKTW4xM3lLTjBUM3dTNDlpSkhtdkp4NWQwcmt6X0JVT29XTENnN0hiekJETk1qN3dfNmh3M1N5XzBvblNUNHlLQkR2WUxxaHRNZGNVN3RZRzA3aDdOSEI2eElJLUUzUnRVc2YxRGx6Z2tvSFFnN19nSW15VmJsYUNkckVqcUJLdzJnX3otVUt0SGtFNnRsZzZuSUFtc3dNZ0dDU0RzOEh1ZVdyeHEzdU9mVTB0MXhPeDk2TVd3?oc=5",
-   "when": "2026-12-27T23:02:32+00:00",
+   "original": "Festival de Teatro e Humor Ria Rio premiará novos talentos de 2 a 7 de agosto",
+   "source": "www.portalviu.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1NiUTZ2Z1J4YnQ0c0o0NVh3VTZONGw0RVZsT0NPTVg0aWw5MnpyRVdpSW81Nlg0a2VmcHVnOXJ6YldMY29UN1ZGRmNINEpqZEpFdl9WaXNXUWNEMUVaSDZDa21ZUUh0Q1BNS2wxOEhtSk83Ty1nWjI2Yl9ONW9RWFpVSS1OWDdFeG9ncXdXOERib29CTVRWbzFTOXN2UXJ0Z1ZrTVVxN1JOSEFEdUgwRjBvLVBuZlU4Y2xkWEZtVTU5Slg3ZFhuZQ?oc=5",
+   "when": "2026-12-28T02:32:12+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n6008f95f5",
+   "title": "Regions of Rio de Janeiro that are on alert because of rains in carnival",
+   "summary": "",
+   "original": "Regiões do Rio de Janeiro que estão em alerta por causa de chuvas no carnaval",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0d4Nk1HZ0J1ZUlrd2tVRURsQ3o3WHk2aW94U2FlbjhMbndwQVBERGZRd19rMmVISnFyR0pTWTZuRDhsNmJKT1FlZXRVOXBlZTVKOGJSTWU5WDFneHlfd21HU1pydTdSN19fRGZ2Z09yenVsbXZ0OW1kLXo1RzQzUEg3eHJERGg3ZTRiMTlCNjA4bU8zd3I0dHlxUWc4c3JBR0NLaXF1RlQ?oc=5",
+   "when": "2026-12-28T01:23:34+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n59c67dd46",
+   "title": "3 days left: Saquarema New Year's party opens on Wednesday (30) with Mumuzinho at Centro and free shows in Jaconé, Sampaio Corrêa and Vilatur",
+   "summary": "",
+   "original": "Faltam 3 dias: Réveillon de Saquarema abre na quarta (30) com Mumuzinho no Centro e shows grátis em Jaconé, Sampaio Corrêa e Vilatur",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb0hoR2lGLTI4dmRxdDJ4MDluS0Y5aU51YnF5aktwdkkwQ3lwNzNkMFY0Sml6dDR4UjNJVXBNejlfRzJHU0pLMFBzNVhZem1QQ0FPWGZZQ2dNclQzTUxDZ3hHaU9lT0lXdHRxLV9Tb2d0NDlrSGc4YXlYTUpudnhzRVVLelRRVE5odTF5ZTA3alRWQnlfd0FMc2ItRmpVd0hXeWg1QkVINERwRzg?oc=5",
+   "when": "2026-12-28T00:33:18+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n4be317f69",
+   "title": "Inmet alert for extreme heat in Rio until Tuesday (29)",
+   "summary": "",
+   "original": "Inmet alerta para calor extremo no Rio até terça-feira (29)",
+   "source": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHRyVEVpdjh4NUswZ3FlTHR3ZUFzbHVHZkFNVjFqTDUzSG1TcUdrd2FVeVQtRUJsOE14YkVKb1EyUU14LVJlSkc3WGUxMXRZbldTTFBybGVrcjl4ZnNXcE1VZFM3cHl4ZHk5Sjlla0g4OHBJRkQzT2N0X2lwVXAxT1Fxb0ZOMGhjYnVxOEtWcVpuRmxWOEtjRmp3?oc=5",
+   "when": "2026-12-28T00:20:15+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n44579bca7",
+   "title": "Clementaum participates in the Rio Summer Festival in triple dose",
+   "summary": "",
+   "original": "Clementaum participa do Festival de Verão do Rio em dose tripla",
+   "source": "POPLine",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VbW1kYUFPdlpjZ0tPOU90S1pjX3hKQmd1ckpvRFRSVEtudEE0MnZRSjF4MDFQanQ1MUdxay1reWJIcUNWeUZzZWNhSkdWdHJk?oc=5",
+   "when": "2026-12-28T00:00:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n157436b8b",
+   "title": "Rio Prefecture announces full schedule of Copacabana New Year's party with Gilberto Gil, Ney Matogrosso and Alok",
+   "summary": "",
+   "original": "Prefeitura do Rio divulga programação completa do Réveillon de Copacabana com Gilberto Gil, Ney Matogrosso e Alok",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNakhFdmRDRVNZdnpTNmVBdzBwUnlYRkpEdUZqX1ZkUUJGU3pmSzdqRmFGX19hSnd4cGcxbkxTZVI5Y2NDUHN1TDc1MzdWMjRJa0dSTk1zcVlRSXZCZ1NhWFdzdDFkbU9VOWpsS0gwMGNheU9tWF9GT2FqQVl4TnF2bldpRnlKMGhjWmUtMFRjZl9SQmE1V2puQW9ud3ZkUmM5UTFmVUtVZ0pTazJkMkRqb0F4RlA1MVR3NXNqWG83YW5rZXVtcl9UR2pETkpoY29sWTctR2Z4ZmRYWUhNYlA3TjZ5Zzd6TGdoZmV3?oc=5",
+   "when": "2026-12-27T23:44:16+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n7ff9aaafd",
+   "title": "Rio de Janeiro has 25,799 units without power on the fifth day of maximum heat alert",
+   "summary": "",
+   "original": "Rio de Janeiro tem 25.799 unidades sem energia no quinto dia de alerta máximo para o calor",
+   "source": "A Crítica de Campo Grande",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdkpmOE1mdDBJS0lINUs4RDc5THRTczZZUmpQd1RuazhGbVB4U3U5SXJ1ZWpBd0JtbzNzOXY3a2l2ZkpQQWROYkFNMmlvcE0yZVdOVjdabDBiTkZmaHM5YkdFeDJBTHp0b2Rjd1lFRUN5VldrUUdRekpjek5iRnlmQ1p6VVAzM3R6SER4cUYwdXpiRF9va2Z3aFBGNjllT1hqZDFVOERyMnk5LXZYMHhCN29zOXVZQlVWYTdWTjVfc09Pdw?oc=5",
+   "when": "2026-12-27T23:40:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
    "also": 7
+  },
+  {
+   "id": "n81b76cbf0",
+   "title": "FICC Rio 2027: free film festival in Valongo, from 19 to 23/01",
+   "summary": "",
+   "original": "FICC Rio 2027: festival de cinema gratuito no Valongo, de 19 a 23/01",
+   "source": "Espaço do Povo",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMU5wRjlkYnZHR2pBbDdhR2Z6RUNSQlF2UFBZc3JRWkVUbThYS1NHNUZxemlQd2hRQjJ6Zk56dUV6NmJKMzZuMmZsWXVMeUZXOE10dVJZNFE2ZzFzMkM3VXZZbkJReGlnanNLazd4TktTMGJGUHFHbVk3VXgzLXNSZV9SS0Q4Y29ESTZnbzhjQQ?oc=5",
+   "when": "2026-12-27T23:37:50+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n0d3f0d682",
+   "title": "New Year's party in Copacabana: see how to get there and get back from public transport",
+   "summary": "",
+   "original": "Réveillon em Copacabana: veja como chegar e voltar de transporte público",
+   "source": "Agenda Bafafá",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdzlLZGVFTFJFU3JrNmNjVG53ZXZ4YmgwZzIwbkVXQUFpUzVZbnUwWVFCNXdGanh5aDNZWHBOZGg0OWs0NGsxNU1sQzEyWEtOelpGclpveE9QM2wzY0xWX0E3Z2xIR200cURZc3FTR05Jc0dKdGpfX2VjemttdHhiVEJ4S1hoZkVYVXM2c0x2YkVqdFY3bGMtcDBWSHF6S212ZzNDNnNkNkVmOVJKM2R5VzhTclBUMFNUVHRj?oc=5",
+   "when": "2026-12-27T23:22:21+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 4
+  },
+  {
+   "id": "n9f45969cc",
+   "title": "RJ has 43 beaches suitable for bathing since January, points Inea",
+   "summary": "",
+   "original": "RJ tem 43 praias próprias para banho desde janeiro, aponta Inea",
+   "source": "Ururau Notícias",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObzdQamRBSENWUjgxM3lpTUlKRjVVZ09HdXBvaEtndlZ0WWoxTXpkVGF5c1draTdwNlpXX3EzMEZyeTA1VW1RNFV6cU5FTER5RW5TSnU3TzVRV3lRRHlIYUd3b3JUWUlfa1dBUXBkUzVRZFAtUnpJUWdUYzNBSHVldGNJWjF6TU56?oc=5",
+   "when": "2026-12-27T23:07:36+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
   },
   {
    "id": "nbaf176f95",
@@ -81,6 +222,23 @@
    "also": 0
   },
   {
+   "id": "n379ca6c8b",
+   "title": "Copacabana New Year's party will have record stage and show with 2,027 drones",
+   "summary": "",
+   "original": "Réveillon de Copacabana terá palco recorde e espetáculo com 2.027 drones",
+   "source": "Jornal Metropolitan",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzYwRFVOQVl5bVlNdDUzbExYSDBQd3oyTzdsNVBOekhJQnpuWmhjSzcyTGx2X00wRnIwZG52MGRoSjEwSVkxWUFHeG1rYVBDN1NRaUt4a3Vra1lyRFQybGoxRi12OXFmYnMwUy1FdnNjWGJxSW9HWlhCV25hYTh5SE53?oc=5",
+   "when": "2026-12-27T21:04:34+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 6
+  },
+  {
    "id": "ne6be8ddf0",
    "title": "Fox presenter confuses Lady Gaga show in Copacabana with protest in Israel",
    "summary": "",
@@ -98,23 +256,6 @@
    "also": 0
   },
   {
-   "id": "n2a7ce34e2",
-   "title": "Copacabana New Year's party will have record stage of 50 meters and show with over 2,000 drones",
-   "summary": "",
-   "original": "Réveillon de Copacabana terá palco recorde de 50 metros e show com mais de 2 mil drones",
-   "source": "Diário da Manhã",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOFkwWEYyMGVMcXRMOENLcmJkQ0hGR082amt1RW9KT2w2NlFpRlU2TC1tTWJKX3pYSXNlQVZWWURkb0Q0azhOa25jeFNjYmxGcjh3VlVSZ1hlOUdaMlNhaHM3ekRwZnpqS0NRbzhyOEsxSFE1N0hlUDRXeEZSeWFSYmdpMW85ekdJN1E?oc=5",
-   "when": "2026-12-27T20:15:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 5
-  },
-  {
    "id": "n9b0dcd03e",
    "title": "Bathers fill Arpoador beach during the early hours in Rio de Janeiro",
    "summary": "",
@@ -128,6 +269,21 @@
    "areas": [],
    "translated": true,
    "also": 1
+  },
+  {
+   "id": "n9148f1b31",
+   "title": "Have you decided where to spend the New Year's party? Discover 8 destinations with great shows in Rio State",
+   "summary": "",
+   "original": "Já decidiu onde passar o Réveillon? Conheça 8 destinos com grandes shows no estado do Rio",
+   "source": "Ururau Notícias",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXdPQUc2R1FwNGNGN3YyY0MyVUhqcHJyb3A2R3NPVVhHaVV3d2xFb2lzbE5QN08zQWM5RXpxZ3F3M2t2UDVZVGJOMHl3eHBNaWRiYzAxNEp3SlhqUGNDVVNodEhOZUQ0cEdsWXl0eGRIelFLNmhHRGctV2pVc2dJOTIzQndYeDJpQ3EzVkp2U050Y1N3dUtiNlJtaVlGcWgySGt0MDJB?oc=5",
+   "when": "2026-12-27T19:07:25+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "n20945f63a",
@@ -157,6 +313,21 @@
    "tone": "bad",
    "grave": false,
    "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n1d28e69ec",
+   "title": "Climate for tomorrow in Rio de Janeiro: sun between clouds and humid heat on Monday",
+   "summary": "",
+   "original": "Clima para amanhã em Rio de Janeiro: sol entre nuvens e calor úmido na segunda-feira",
+   "source": "Portal do Holanda",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON003ejdwNTdudFVMRmY4Q3o0X3RGa2Z4SVV2T3FGTXlJdi1NalRQNDFiVlhZR25BeEJOX3hUYmtERXBVQUFkQ2xWdWkxQnhCODRIamw1UlJRRlNLczUycVRRUktyemdOaFpveU1tRXoxcF9VOTZ0ZFhNQUFORmttbENhREhFem1QWjB3QUtLWnp2UGFyNk5qTWMwakZZYnFJM05DQW9lUGNsVnZjMGRzSWJuZ0hZOHZHMk9XcFV5S1RPNjZKcDE0TzFFNEk3emo5cTFUNw?oc=5",
+   "when": "2026-12-27T18:11:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
    "areas": [],
    "translated": true,
    "also": 0
@@ -192,38 +363,6 @@
    "also": 0
   },
   {
-   "id": "n952df93e2",
-   "title": "MIS Copacabana will have free and pre-Carnaval shows in January 2027; see the schedule",
-   "summary": "",
-   "original": "MIS Copacabana terá shows gratuitos e pré-Carnaval em janeiro de 2027; veja a agenda",
-   "source": "Site GLP4",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDlhOHlsemV0NHdXMGcwckh4U1NWYmd0SDhOZ0ZNRmpUM0FWQVIxamZpSzZNajZPVUdaTTBTSU5leXUtREZ4V2ZtRzlYM0xzdmdKanNDdWZqa0JkbEZVQnRfal9yRkdMNF9VeVVpV2dpUHlQU3BwRG1CSDJRMVZDTS1MZUo5MnpGLUd3ZkZzc0hQdjFmWTcxOW1vZXVnczdsbkw1QUxXOF9zRzZZ?oc=5",
-   "when": "2026-12-27T17:34:57+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n249523a22",
-   "title": "Operation VLT (light rail) Carioca: Line 3 will work 24 hours at New Year's party",
-   "summary": "",
-   "original": "Operação VLT Carioca: Linha 3 irá funcionar 24 horas no Réveillon",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSXNvTDhBWEQzMHZaRjF2YlRqQkRCRFY0dk1YVTRUcm1sWmJVNHhKXzQ0bHRPMnlfWDFjLVJIUkhQOWl6M25RNWkydFM2ZkwwOC1jSDBtc3B5NXFpYlNlMUVEN3pVNjFYbkh0ZGZvcWRBUlJZcFNyUXhSSnpRdHVpM3E2bWl3eHRBN3RoeUcxSVRXTk8tSDhLX0NmR21SdXllTC1iQUVVdG0xb3RNRXhsaVFlaVo3djJNX1dubWROQlLSAcYBQVVfeXFMTjB4c05RUmlWYTl1blA5a0FUT09ueXNDb0dqSURZdGpYa3ZKMk9NbTFSLVdsYTlfU1ZUTXlYVzMtZW9ZZldzWGpVNnJjclVhdmNzMmFpSjljcEV6YjczV2pOQ0JWcjIyMWFaY0J4bm1IV19ibi1hX1VKaVlxRS0yaEhvbjQwRjZtdmFFbnFWOHJwNU9kZXdMazlvd3hBeG5scG5SVjhXdjd3WktHNnJsVGNRbTAxQ2hiNG9NNlRxUnlQeDQ3dkRB?oc=5",
-   "when": "2026-12-27T17:34:03+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "nefa37c441",
    "title": "Level 5 heat continues in Rio and maintains crowded beaches; city may have rain between late afternoon and Monday",
    "summary": "",
@@ -256,145 +395,6 @@
    "also": 0
   },
   {
-   "id": "nfd28bafe7",
-   "title": "RIO CARNAVAL 2027 – Girlene de Sá is the new Musa of the New Empire",
-   "summary": "",
-   "original": "RIO CARNAVAL 2027 – Girlene de Sá é a nova Musa da Novo Império",
-   "source": "Agite Manaus",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzBTaHdfVVRpbER6THNERFFseTBrSWUzT2xDRVNQNnNCbEZkR2NIUmp5a1BOeXJLQ2xIanppVXprV0Vqd2hoMmNzZFR1UHRFYWxycnFsN0dZUzltTXNoRXQ4Z3VYUzlEck80YlNZdkpQNDN5Z0YxbDM2cGx2Yk9ub3VvOC1LRTZRdTJCMjM5cGxITnhmYkMwMUVtVEVKTGlKcWlHNGZxSQ?oc=5",
-   "when": "2026-12-27T16:52:49+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n34249c8e2",
-   "title": "Bruna Grifao enjoys beach in Rio de Janeiro during Christmas recess",
-   "summary": "",
-   "original": "Bruna Griphao curte praia no Rio de Janeiro durante recesso do Natal",
-   "source": "UOL",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEJnekR0Ymk0ajBMZDhWV1pXd1ZKTXV0cEEzdWNfZXpYRG9BQ1FrSWluZ2NQVmZLLVZkSkJoWF9tY2FoVWNRMEFXazhMUTVhOFdod2dEMFVfTk13dm1LeENlckFsUXJ3LTZBajY2T09rVFYzR00tRFhKVkY2MUd6OUJHUXpHWGR6R3VhMEZYN0J3QWFlRjV1S1ByT1lnaHlPLTFUZ2laVWctZm5PNllEUnpXVQ?oc=5",
-   "when": "2026-12-27T16:36:30+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "ne32a6c89c",
-   "title": "RIO projects historical end of year with record flow of tourists during the holidays",
-   "summary": "",
-   "original": "RIO projeta fim de ano histórico com fluxo recorde de turistas durante as festas",
-   "source": "SRzd",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUhYWGdlemdRX1V4RFRHdzBxYmJkbzY4N0ZzWWIyQ3oxaWNhWi1sX1BrRzZydHo3OFVPbk05Tk9JNE5VV0tiWTRwUWEtbDIzRHZWbFlXSTg5UExWSm8xZzk1ZzZEZHRldExIQXFBM1FuWXRCaGlRUTVtN2gtcEM0alNMdUh2bmhsUkxwX2tfUlptRHJMN25PclNOenZvblExSVhkNEJBSmpjQ3JpamwyTTc3U1FId0UxOGk1TXBULVdxNm1VZ2JENk4tUnE?oc=5",
-   "when": "2026-12-27T16:28:22+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n4e7b5ecd9",
-   "title": "Tourist pays R $ 79.5 thousand per peanut in Copacabana",
-   "summary": "",
-   "original": "Turista paga R$ 79,5 mil por amendoim em Copacabana",
-   "source": "THMais",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkFZanZtU2ExQWpLRlI0dUhDdGxCd19LVEVWTWM0akl6ODNwYXFIeURzNmoxeGlZTFN3c2RQeXpkeThPYllnZ0xOUGJWNXZoWkJSR05RY2g2Wlh4QXY2RmZkeDFqQ0NfZXMyTE82c1Yxbk9lajJObTJhVkptSHFOczlJdXdjMlU?oc=5",
-   "when": "2026-12-27T16:25:21+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 33
-  },
-  {
-   "id": "n8e0749fa9",
-   "title": "Ambulants in Carnival 2027 of Rio: city hall opens 16 thousand vacancies",
-   "summary": "",
-   "original": "Ambulantes no Carnaval 2027 do Rio: prefeitura abre 16 mil vagas",
-   "source": "Noticia Preta",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVpfVlJZRWZic0h0VmpFN1Bka1RjcWhpNTBlWWtOX1JaZUxUZXk4MWIyVXNUVkFmOE9ZcTVzMWh6dWxSclF4c09zbUVyLWtQbTdsOXJEdEgxQkxNbG5LY2xGWmZDZGtqcGluaTRTMGJPb1pjM3V5RnVsbWJTbTQ3dkNoU1BoVGxOZmJxRlhEbXM1UkQ1c2hr?oc=5",
-   "when": "2026-12-27T16:04:28+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n9411e3643",
-   "title": "Thousands of cariocas suffer fifth day of extreme heat without energy",
-   "summary": "Thousands of people traverse the days of extreme heat in Rio de Janeiro without electricity in their homes. According to the Light dealership's occurrences panel, 25,799 energy consuming units were out of supply at 11:37 this Sunday (27) in the capital, which is at a maximum alert level for the",
-   "original": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
-   "source": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
-   "when": "2026-12-27T15:14:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n0f3e0d110",
-   "title": "Rio de Janeiro and 9 more cities on red heat wave alert for more than 5 days, says Inmet",
-   "summary": "",
-   "original": "Rio de Janeiro e mais 9 cidades em alerta vermelho de onda de calor por mais de 5 dias, diz Inmet",
-   "source": "O Tempo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWdISWJIQ25kaUJHei1ZLXY4NERnYm54YllzZmV1dDdmQ1ZuLWZSNVRVd1U0VGZQeTdLZjZPU1djZzFXdE55akw1bzZ0UjF2bTMtY0hnR3l6YWNQLVNNUFRMZVMtbVd0bjNmOFhwN2pmRXZIMVdLcjhpOEJMUnhJeFZvMVVsaldaTzctVzRTMEluQlgxb05wanluaGp5RVFXRmFlUl91TG9pbTZyaGVZRXJHR0g0Mld5WUxKWGhGZGZNYVozVXpQTnB2WHVILTVNQU5QbTZB?oc=5",
-   "when": "2026-12-27T15:07:05+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nb64278ecb",
-   "title": "Weekend in Rio: free exhibition on quilombola crafts in the Catete opens Saturday and Sunday, from 11h to 17h",
-   "summary": "",
-   "original": "Fim de semana no Rio: exposição grátis sobre ofícios quilombolas no Catete abre sábado e domingo, das 11h às 17h",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVG1PYVN5aTVwZlFhNl96NGtLMzhFYmtyTlkxa3VBa1AxeWs4OWM4NUFTYXF2cHdSZVE3dFZETS1TcW9VbTBtUEhfd1JVekU4OGczYS1FdUNHU2M1cWhPYldtOEJoV1E2WXBBbFdBb1hpdXNsUi1hTE1zMzFyR1k5UFVqYlpYMHQwSlVla3pXNmk2bUF6ZEN2TWdfcVdJT1FuOUt2WFNickxCNmVfcjl6Mi1B?oc=5",
-   "when": "2026-12-27T15:03:09+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "flamengo-catete"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n22797706c",
-   "title": "Rio Summer Festival starts in 3 days: programming night by night, schedules and how to get to the Museum of Tomorrow",
-   "summary": "",
-   "original": "Festival de Verão do Rio começa em 3 dias: programação noite a noite, horários e como chegar ao Museu do Amanhã",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGFzc0NUUVZTTzBIdW9IcmhiVzJmWVF6X2ZDNWhremxqSnBQQ0d3bnhvZ2w5YWZGVVVZV2xOb2ZqWWEzMlFGYUtPMGotNFQzWThuYzlIQVJIRDg3eXpKZGZfYkd5Rk1BYXUwWXBjNUVGLTd3dnh2bGdDQXVXaFpaWmpxZE01WHk1MmlqQWFEVGl2dXAtUkRfeFNYbGhWc2VIWnhXTGRPSHJ1VmhDaWdMOEZ2VXBSRmdzdFNNLUtfZGM4dVhpVUpuYWQ2TzY?oc=5",
-   "when": "2026-12-27T14:33:11+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n58cd01baf",
    "title": "'Terror dos Gringos' is arrested for coup of R $ 79,000 in Copacabana",
    "summary": "",
@@ -409,7 +409,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 1
+   "also": 2
   },
   {
    "id": "n5160596ec",
