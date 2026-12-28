@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T03:01:46.360612+00:00",
+ "updated": "2026-12-28T12:01:17.538135+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-28T03:01:46.358563+00:00",
+ "shootings_at": "2026-12-28T12:01:17.536351+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -33,13 +33,13 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 67,
+   "score": 68,
    "computed": "orange",
    "trend": "up",
    "why": [
     "1,241 street robberies and 3,477 phone or pocket thefts reported in 12 months",
     "35% more (weighted) in the last 3 months than a year earlier",
-    "5 shootings recorded in 30 days",
+    "6 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 1241,
@@ -55,7 +55,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 54,
+   "score": 52,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -98,7 +98,7 @@
     "Tijuca",
     "Alto da Boa Vista"
    ],
-   "score": 39,
+   "score": 37,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -140,7 +140,7 @@
     "Vargem Pequena",
     "Grumari"
    ],
-   "score": 34,
+   "score": 32,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -154,6 +154,25 @@
    "previous": "yellow"
   },
   {
+   "id": "santa-teresa",
+   "name": "Santa Teresa",
+   "bairros": [
+    "Santa Teresa"
+   ],
+   "score": 31,
+   "computed": "yellow",
+   "trend": "flat",
+   "why": [
+    "335 street robberies and 342 phone or pocket thefts reported in 12 months",
+    "9% fewer (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 335,
+   "theft": 342,
+   "previous": "green"
+  },
+  {
    "id": "sao-cristovao",
    "name": "São Cristóvão",
    "bairros": [
@@ -161,7 +180,7 @@
     "Vasco da Gama",
     "Caju"
    ],
-   "score": 32,
+   "score": 31,
    "computed": "yellow",
    "trend": "down",
    "why": [
@@ -267,36 +286,17 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 11,
+   "score": 10,
    "computed": "green",
    "trend": "down",
    "why": [
     "270 street robberies and 900 phone or pocket thefts reported in 12 months",
     "50% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 270,
    "theft": 900,
-   "previous": "green"
-  },
-  {
-   "id": "santa-teresa",
-   "name": "Santa Teresa",
-   "bairros": [
-    "Santa Teresa"
-   ],
-   "score": 11,
-   "computed": "green",
-   "trend": "flat",
-   "why": [
-    "335 street robberies and 342 phone or pocket thefts reported in 12 months",
-    "9% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 335,
-   "theft": 342,
    "previous": "green"
   },
   {
