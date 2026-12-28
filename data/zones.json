@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T12:01:17.538135+00:00",
+ "updated": "2026-12-28T21:21:00.099427+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-28T12:01:17.536351+00:00",
+ "shootings_at": "2026-12-28T21:21:00.097585+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -55,7 +55,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 52,
+   "score": 50,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -78,14 +78,14 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 44,
+   "score": 43,
    "computed": "yellow",
    "trend": "flat",
    "why": [
     "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
     "8% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "2 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 3699,
    "theft": 9140,
@@ -112,6 +112,28 @@
    "previous": "yellow"
   },
   {
+   "id": "recreio",
+   "name": "Recreio",
+   "bairros": [
+    "Recreio dos Bandeirantes",
+    "Vargem Grande",
+    "Vargem Pequena",
+    "Grumari"
+   ],
+   "score": 36,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "675 street robberies and 898 phone or pocket thefts reported in 12 months",
+    "21% fewer (weighted) in the last 3 months than a year earlier",
+    "4 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 675,
+   "theft": 898,
+   "previous": "yellow"
+  },
+  {
    "id": "maracana",
    "name": "Maracanã & Praça da Bandeira",
    "bairros": [
@@ -132,47 +154,6 @@
    "previous": "yellow"
   },
   {
-   "id": "recreio",
-   "name": "Recreio",
-   "bairros": [
-    "Recreio dos Bandeirantes",
-    "Vargem Grande",
-    "Vargem Pequena",
-    "Grumari"
-   ],
-   "score": 32,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "675 street robberies and 898 phone or pocket thefts reported in 12 months",
-    "21% fewer (weighted) in the last 3 months than a year earlier",
-    "3 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 675,
-   "theft": 898,
-   "previous": "yellow"
-  },
-  {
-   "id": "santa-teresa",
-   "name": "Santa Teresa",
-   "bairros": [
-    "Santa Teresa"
-   ],
-   "score": 31,
-   "computed": "yellow",
-   "trend": "flat",
-   "why": [
-    "335 street robberies and 342 phone or pocket thefts reported in 12 months",
-    "9% fewer (weighted) in the last 3 months than a year earlier",
-    "1 shooting recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 335,
-   "theft": 342,
-   "previous": "green"
-  },
-  {
    "id": "sao-cristovao",
    "name": "São Cristóvão",
    "bairros": [
@@ -191,6 +172,25 @@
    ],
    "robbery": 773,
    "theft": 1572,
+   "previous": "yellow"
+  },
+  {
+   "id": "santa-teresa",
+   "name": "Santa Teresa",
+   "bairros": [
+    "Santa Teresa"
+   ],
+   "score": 29,
+   "computed": "yellow",
+   "trend": "flat",
+   "why": [
+    "335 street robberies and 342 phone or pocket thefts reported in 12 months",
+    "9% fewer (weighted) in the last 3 months than a year earlier",
+    "1 shooting recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 335,
+   "theft": 342,
    "previous": "yellow"
   },
   {
@@ -223,7 +223,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 27,
+   "score": 26,
    "computed": "yellow",
    "trend": "down",
    "why": [
