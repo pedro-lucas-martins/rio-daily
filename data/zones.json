@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T04:48:51.051659+00:00",
+ "updated": "2026-12-29T13:49:08.827051+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-29T04:48:51.049563+00:00",
+ "shootings_at": "2026-12-29T13:49:08.825402+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -18,7 +18,7 @@
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
     "5 shootings recorded in 30 days",
-    "14 crime reports in the news in 14 days"
+    "13 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
@@ -203,14 +203,14 @@
     "Laranjeiras",
     "Cosme Velho"
    ],
-   "score": 28,
+   "score": 27,
    "computed": "yellow",
    "trend": "down",
    "why": [
     "954 street robberies and 2,416 phone or pocket thefts reported in 12 months",
     "22% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "0 crime reports in the news in 14 days"
    ],
    "robbery": 954,
    "theft": 2416,
@@ -286,7 +286,7 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 10,
+   "score": 9,
    "computed": "green",
    "trend": "down",
    "why": [
