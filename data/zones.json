@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T18:14:45.250286+00:00",
+ "updated": "2026-12-30T20:22:01.700291+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-30T13:00:56.101757+00:00",
+ "shootings_at": "2026-12-30T20:22:01.698785+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -33,7 +33,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 65,
+   "score": 67,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -55,14 +55,14 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 52,
+   "score": 55,
    "computed": "red",
    "trend": "down",
    "why": [
     "1,345 street robberies and 1,403 phone or pocket thefts reported in 12 months",
     "11% fewer (weighted) in the last 3 months than a year earlier",
     "5 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 1345,
    "theft": 1403,
@@ -126,7 +126,7 @@
    "why": [
     "675 street robberies and 898 phone or pocket thefts reported in 12 months",
     "21% fewer (weighted) in the last 3 months than a year earlier",
-    "4 shootings recorded in 30 days",
+    "5 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 675,

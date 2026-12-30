@@ -1,9 +1,9 @@
 {
- "at": "2026-12-30T13:00:56.101757+00:00",
+ "at": "2026-12-30T20:22:01.698785+00:00",
  "data": {
   "realengo": {
    "count": 3,
-   "weight": 1.2671293740494591
+   "weight": 1.2127352609484225
   },
   "andarai": {
    "count": 3,
@@ -15,7 +15,7 @@
   },
   "jacarepagua": {
    "count": 4,
-   "weight": 0.768486810765876
+   "weight": 0.7505434451318027
   },
   "cascadura": {
    "count": 2,
@@ -23,19 +23,19 @@
   },
   "madureira": {
    "count": 4,
-   "weight": 2.1799436446202627
+   "weight": 2.1216454776803744
   },
   "acari": {
    "count": 2,
-   "weight": 0.9558396907308649
+   "weight": 0.9014455776298284
   },
   "bangu": {
-   "count": 3,
-   "weight": 1.231322555323052
+   "count": 5,
+   "weight": 2.8995813054896544
   },
   "recreio dos bandeirantes": {
-   "count": 3,
-   "weight": 1.522201324852984
+   "count": 4,
+   "weight": 2.3636028046791635
   },
   "santa cruz": {
    "count": 3,
@@ -47,7 +47,7 @@
   },
   "rocha miranda": {
    "count": 1,
-   "weight": 0.16493848884661177
+   "weight": 0.1538930516681145
   },
   "piedade": {
    "count": 1,
@@ -59,27 +59,27 @@
   },
   "complexo do alemao": {
    "count": 1,
-   "weight": 0.1767766952966369
+   "weight": 0.16493848884661177
   },
   "gardenia azul": {
    "count": 2,
-   "weight": 1.176776695296637
+   "weight": 1.097971480383419
   },
   "curicica": {
    "count": 11,
-   "weight": 4.336236733427828
+   "weight": 4.280216778263814
   },
   "bras de pina": {
    "count": 13,
-   "weight": 8.473928589244208
+   "weight": 8.021303307081965
   },
   "cidade de deus": {
-   "count": 12,
-   "weight": 5.671424804693324
+   "count": 11,
+   "weight": 4.634893552188055
   },
   "senador camara": {
    "count": 4,
-   "weight": 0.8016519603256012
+   "weight": 0.7889640848084383
   },
   "turiacu": {
    "count": 1,
@@ -91,7 +91,7 @@
   },
   "taquara": {
    "count": 8,
-   "weight": 3.2712586195246556
+   "weight": 3.177804728512039
   },
   "tanque": {
    "count": 4,
@@ -99,11 +99,11 @@
   },
   "ramos": {
    "count": 1,
-   "weight": 0.217637640824031
+   "weight": 0.2030630990890589
   },
   "cordovil": {
    "count": 7,
-   "weight": 3.344313666413093
+   "weight": 3.269185804090755
   },
   "barra da tijuca": {
    "count": 1,
@@ -111,7 +111,7 @@
   },
   "bonsucesso": {
    "count": 1,
-   "weight": 0.23325824788420185
+   "weight": 0.217637640824031
   },
   "vila isabel": {
    "count": 1,
@@ -123,15 +123,15 @@
   },
   "sao francisco xavier": {
    "count": 1,
-   "weight": 0.25
+   "weight": 0.23325824788420185
   },
   "inhauma": {
    "count": 8,
-   "weight": 5.313390661409648
+   "weight": 5.266037835609548
   },
   "manguinhos": {
    "count": 2,
-   "weight": 0.5179433656340733
+   "weight": 0.5
   },
   "vila kennedy": {
    "count": 4,
@@ -155,7 +155,7 @@
   },
   "del castilho": {
    "count": 9,
-   "weight": 6.114055745772595
+   "weight": 6.059661632671559
   },
   "vigario geral": {
    "count": 2,
@@ -163,7 +163,7 @@
   },
   "costa barros": {
    "count": 3,
-   "weight": 1.2150771568410499
+   "weight": 1.1914007439409997
   },
   "tomas coelho": {
    "count": 2,
@@ -183,7 +183,7 @@
   },
   "osvaldo cruz": {
    "count": 1,
-   "weight": 0.3535533905932738
+   "weight": 0.32987697769322355
   },
   "vila kosmos": {
    "count": 1,
@@ -195,7 +195,7 @@
   },
   "guaratiba": {
    "count": 1,
-   "weight": 0.37892914162759955
+   "weight": 0.3535533905932738
   },
   "barros filho": {
    "count": 2,
@@ -207,11 +207,11 @@
   },
   "penha circular": {
    "count": 2,
-   "weight": 1.2475276780042976
+   "weight": 1.2183785945343533
   },
   "pitangueiras": {
    "count": 1,
-   "weight": 0.43527528164806206
+   "weight": 0.40612619817811774
   },
   "engenho da rainha": {
    "count": 1,
@@ -223,7 +223,7 @@
   },
   "engenho de dentro": {
    "count": 8,
-   "weight": 6.366030668672831
+   "weight": 6.151526431131235
   },
   "vicente de carvalho": {
    "count": 2,
@@ -254,6 +254,10 @@
    "weight": 0.8705505632961241
   },
   "penha": {
+   "count": 1,
+   "weight": 0.9330329915368074
+  },
+  "freguesia ilha": {
    "count": 1,
    "weight": 1.0
   }
