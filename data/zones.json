@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:00:56.104029+00:00",
+ "updated": "2026-12-30T18:14:45.250286+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2026-12-30T13:00:56.101757+00:00",
@@ -18,7 +18,7 @@
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
     "6 shootings recorded in 30 days",
-    "16 crime reports in the news in 14 days"
+    "17 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
@@ -244,7 +244,7 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 19,
+   "score": 18,
    "computed": "green",
    "trend": "down",
    "why": [
