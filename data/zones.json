@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T03:36:47.633724+00:00",
+ "updated": "2026-12-30T13:00:56.104029+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-29T21:53:54.631768+00:00",
+ "shootings_at": "2026-12-30T13:00:56.101757+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -17,8 +17,8 @@
    "why": [
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
-    "5 shootings recorded in 30 days",
-    "15 crime reports in the news in 14 days"
+    "6 shootings recorded in 30 days",
+    "16 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
@@ -33,13 +33,13 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 68,
+   "score": 65,
    "computed": "orange",
    "trend": "up",
    "why": [
     "1,241 street robberies and 3,477 phone or pocket thefts reported in 12 months",
     "35% more (weighted) in the last 3 months than a year earlier",
-    "6 shootings recorded in 30 days",
+    "4 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 1241,
@@ -55,7 +55,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 50,
+   "score": 52,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -112,6 +112,28 @@
    "previous": "yellow"
   },
   {
+   "id": "recreio",
+   "name": "Recreio",
+   "bairros": [
+    "Recreio dos Bandeirantes",
+    "Vargem Grande",
+    "Vargem Pequena",
+    "Grumari"
+   ],
+   "score": 38,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "675 street robberies and 898 phone or pocket thefts reported in 12 months",
+    "21% fewer (weighted) in the last 3 months than a year earlier",
+    "4 shootings recorded in 30 days",
+    "0 crime reports in the news in 14 days"
+   ],
+   "robbery": 675,
+   "theft": 898,
+   "previous": "yellow"
+  },
+  {
    "id": "tijuca",
    "name": "Tijuca",
    "bairros": [
@@ -129,28 +151,6 @@
    ],
    "robbery": 1018,
    "theft": 1290,
-   "previous": "yellow"
-  },
-  {
-   "id": "recreio",
-   "name": "Recreio",
-   "bairros": [
-    "Recreio dos Bandeirantes",
-    "Vargem Grande",
-    "Vargem Pequena",
-    "Grumari"
-   ],
-   "score": 36,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "675 street robberies and 898 phone or pocket thefts reported in 12 months",
-    "21% fewer (weighted) in the last 3 months than a year earlier",
-    "4 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 675,
-   "theft": 898,
    "previous": "yellow"
   },
   {
@@ -172,6 +172,26 @@
    ],
    "robbery": 773,
    "theft": 1572,
+   "previous": "yellow"
+  },
+  {
+   "id": "ipanema-leblon",
+   "name": "Ipanema & Leblon",
+   "bairros": [
+    "Ipanema",
+    "Leblon"
+   ],
+   "score": 30,
+   "computed": "yellow",
+   "trend": "down",
+   "why": [
+    "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
+    "17% fewer (weighted) in the last 3 months than a year earlier",
+    "0 shootings recorded in 30 days",
+    "1 crime report in the news in 14 days"
+   ],
+   "robbery": 594,
+   "theft": 3124,
    "previous": "yellow"
   },
   {
@@ -214,26 +234,6 @@
    ],
    "robbery": 954,
    "theft": 2416,
-   "previous": "yellow"
-  },
-  {
-   "id": "ipanema-leblon",
-   "name": "Ipanema & Leblon",
-   "bairros": [
-    "Ipanema",
-    "Leblon"
-   ],
-   "score": 25,
-   "computed": "yellow",
-   "trend": "down",
-   "why": [
-    "594 street robberies and 3,124 phone or pocket thefts reported in 12 months",
-    "17% fewer (weighted) in the last 3 months than a year earlier",
-    "0 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
-   ],
-   "robbery": 594,
-   "theft": 3124,
    "previous": "yellow"
   },
   {
