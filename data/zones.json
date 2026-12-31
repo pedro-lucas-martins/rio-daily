@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T11:22:52.868854+00:00",
+ "updated": "2026-12-31T18:23:19.983302+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2026-12-31T11:22:52.867081+00:00",
+ "shootings_at": "2026-12-31T18:23:19.981697+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -33,7 +33,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 65,
+   "score": 67,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -55,7 +55,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 57,
+   "score": 55,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -181,7 +181,7 @@
     "Ipanema",
     "Leblon"
    ],
-   "score": 30,
+   "score": 29,
    "computed": "yellow",
    "trend": "down",
    "why": [
