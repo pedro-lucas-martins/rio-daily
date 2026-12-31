@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-31T18:23:11.132613+00:00",
+ "updated": "2026-12-31T20:38:43.576628+00:00",
  "items": [
+  {
+   "id": "n791e72a91",
+   "title": "New Year's party in Rio de Janeiro will have distribution of drinking water",
+   "summary": "",
+   "original": "Festa de réveillon do Rio de Janeiro terá distribuição de água potável",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNzV0MTV4OEJTSERaSjgzUGh4ZVRFQ0dOcFEtQ0FuVXA3eGVnWXRGdDFQT1hwOGNaci1WR0lsNElrX3BEcGdtU1BDZU9HaVg5eHpjX0pYQzVKYUhFZThtd3pBUVc0SmMzbWd6NjREd3E4WVZaZmFLVGRkV1FqcVVyejg1UkQ1TlNMSEhfRW9DYXQzZEpxQzBGMi01eDBkd1NzSjNiVEpkVEhCb3JvREgwRy1FRGZQblA0R0VMdzRJTnpGemdZOUk5RFRDaG5mREtBM0Jybmx6LS1vQXBvQ2c?oc=5",
+   "when": "2026-12-31T20:25:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n893d57d91",
+   "title": "No passport for the New Year's party? See how long it is possible to take the subway to Copacabana",
+   "summary": "",
+   "original": "Sem passaporte para o Réveillon? Veja até que horas é possível ir de metrô a Copacabana",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUWdkVERvNk9mUzhMM2wzS0tpcVlrRWREYmRwbG1qQmpSREg5QjZlRXRUclVteXRuNUVyX2FIU3RGNWRVQmFLRVVjZzFtTk0ydFNnRkk5U2VOazl3cUg2ZzJDMWlKRHoyZWN4Tl9ZWUJ1aEJlc09mQzJOVEdlQld3NlZjZkI2NWd4Z2NtZDhyMFpMdjZmNkt6MHk5S1JtY3JUT3pPWVlMa1gydE5RY1E5YWQzX0RtMUYwNFpmdzdLQ3MwSEh2alVHV2laTG1mZ1daY3E5cFN0c19Kcmtodk10MWF1YVRybzQ?oc=5",
+   "when": "2026-12-31T20:20:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 4
+  },
+  {
+   "id": "n2f4b3dd17",
+   "title": "Foreign tourists can register online occurrences in English and Spanish in Rio",
+   "summary": "",
+   "original": "Turistas estrangeiros podem registrar ocorrências pela internet em inglês e espanhol no Rio",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnNZYTJJZkhtTGJjNHRqckY3ZWNlUXB1LUZ6cTJ5LTFsQ1MxX19WUkRGWWpaWGlDVVUxbkNCVEd0WVZ0OXF3VDlVc1UyY3B5cE5JX0Z3Smk0VFFTQjB1bHpDaTE0QnlfTE9JR2VMTWVhaHh5dkJyUkw3UHkzSXd2YnBCbUtnRTR5VVM3RjFVU3BSWlVsV3Vyc3BfYTNnYkhPY19MUHFFUTAzNzhYRGNvVDdrZEo4bDJ5VFNKY3FoQVhHVHl3WE5uMHVKZHktRGZiY0t0R0k4ZGo?oc=5",
+   "when": "2026-12-31T20:15:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nc00285db8",
+   "title": "New Year's party 2027: queues are formed in Copacabana under heat of almost 40°C",
+   "summary": "",
+   "original": "Réveillon 2027: filas se formam em Copacabana sob calor de quase 40°C",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTTlNWWNDWmFBSEV6TkNPcDBZeWNYOUVSM29qTTNqVG9KLTJ1cktISmotOWhZRHE2UHV0c3NPOTB6d2M4WE9VOWJpSTBVS0ZlV1pOeDBDQjZELWtkbEdGMVEwYUpEdjFIYzMxclBYVG1Ua3MzaG1WTDhxNU5wV190ZEI0Zzg5VklEODlpQkwtY1QzYWpvZzhIeFhZQm5BNXdiUERFWVNYc0Fld1lpWmZpV0JPQjVqd2g1U2MwM0lZVzBmYXNucVV4N0Z6NHA?oc=5",
+   "when": "2026-12-31T20:11:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "na02461023",
+   "title": "New Year's party 2027: Rio enters Stage 2 and has special traffic scheme",
+   "summary": "",
+   "original": "Réveillon 2027: Rio entra em Estágio 2 e tem esquema especial de trânsito",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZFlWdXpJUVlMWDN1VWhZd1ljUGpOd3doYlV4MVY5a1Y2WVVsQlhFUkJRSXg4ajBnUWx5YzZ4eWx0ZVhXRWR6bktObHV4b3lWLXFLb3JNWUEzQWRLUkNVT1pKTzBWVzg3ejRtVnJLeGJwU040WUNoMkRhX3JrVGRVdTJ0V1AwQXFqenFVOGtfVW42RFdaajlUbC1lOUI4U1JwVmtka2VPXzdIOWdpZkJJUmRtQTQtUkZHZ0ttUmV5a1RRdzkzaVl5UkFkc3VuSTluT1BQWQ?oc=5",
+   "when": "2026-12-31T19:54:46+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 3
+  },
+  {
+   "id": "nf2e2b7c60",
+   "title": "Ticiane Pinheiro cools off at sea with youngest daughter on Ipanema Beach",
+   "summary": "",
+   "original": "Ticiane Pinheiro se refresca no mar com filha caçula na Praia de Ipanema",
+   "source": "Globo",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckE4TUFscjdwQXM2Z3ZSeG85NWpUVTlvMWtvVjBfdkdQMHJjb3p5V25nUHlMU2tJREtKT1JSUXJ1dDhMUmxrTHJuUWlrQ0ZTTFRfdU9ZeEcyMlpZYjhyWmt0WFJaTUhpX0VSaDQxX3hkaklBZ2pnVlR6NmwxR0lPZGRHVnNJZnJyTHV5Y1VHWjdlV2sxS3lvVkZmcDZDdF84Z0F2bnVZUDY3NXdxLTctM3JiWUZ4RWk1OGtta1M3RHBzRVNOdm1UX05WWU5ZTHJsSlFMR0JTUHNudEVXQnRzVkVnSFDSAfMBQVVfeXFMT2JkeWJLSjFmbnJHbEIwbTZhZXJDSGdNODdGam4yZ2VOUGszSkliTGdETDBTV1BfVGZsNzR2Mm4wQjFtRmZkdFhjLV9Ebi1sZjRiQ01Pd29LOUZXazN6UzZhcUJtM2ptLXhrT05wOGI5VVJsc1o4X0ZILTI4SFp0anhPMGVlVURzaVdWUnhqbGsxRDBCdTRIcnh4dEd3bkU2My0wbFJHQWVycGtVNF9tTHRjcUk5dWFaTDBuZVhPd3dBOGlVWWhUcU01dnphc3dic1JaM09TY3BNN2dQaExCUjVnREI5VUtKaTFqcXFLNllQaG9V?oc=5",
+   "when": "2026-12-31T19:15:45+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "ipanema-leblon"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n7080cd172",
+   "title": "Wing-delta hits tree during an attempt to land on the beach of the South Zone of Rio",
+   "summary": "",
+   "original": "Asa-delta atinge árvore durante tentativa de pouso em praia da Zona Sul do Rio",
+   "source": "Caderno de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSElwRTIyYXl1dkxEWHBoZnZZVVBSaGJoVXFOWTJmaVNrUTVXWGtkRjJIY0Rvd21odUg0N2RNTEk0cTg3bDE4Q01OS0swVmx4dF80NTA2WXJOczJPajBxczV5WWYwN3pmMnJKclpvQjYxR2haU0VjTjY3RE5laUU0T0pBSUtZY09NWHlDYnVzQkpfSjhHYmQ4TVBiTGVlV3pIVF9NbWlQNGlZWGxDQWRZeUJvc0xrWlk3R3BlQnBB?oc=5",
+   "when": "2026-12-31T19:04:35+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nad33c134b",
+   "title": "Justice requires Rio Prefecture to distribute drinking water at the New Year's party 2027",
+   "summary": "",
+   "original": "Justiça obriga Prefeitura do Rio a distribuir água potável no Réveillon 2027",
+   "source": "Jurinews",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPczZiRkVLMktUVzVPbGNVaUdWeWN2SHM4OWs4bWNQQ3NCb2l2S1NoXzR0N25NOGs2ZEphcWRtRTZUblg3QWFlblZ2aFBsQkEwSXRtdnZoeTZ2OFYydWt6QUZ2X2I0U0NhNU9UZ3E5YndrTXZsTHZtN1FmeC1QMVVfU2xac01nazRmZW0yT1NWZkQ3bGJjRTNGaGtrekZwSmUxUkpHODI1bS1TdFFHcWFvaWVyWVJBQQ?oc=5",
+   "when": "2026-12-31T18:50:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "nb649da1d4",
    "title": "Igor Rickli and Aline Wirley enjoy the last day of the year with their kids on Rio beach",
@@ -32,19 +158,36 @@
    "also": 0
   },
   {
+   "id": "n3d0b48626",
+   "title": "Education Teams of Operation Prohibition Act Act at Copacabana Beach for the New Year's party 2027",
+   "summary": "",
+   "original": "Equipes da Educação da Operação Lei Seca atuam na Praia de Copacabana para o Réveillon 2027",
+   "source": "TV Prefeito",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenBnRWdGZ3VaYkdUYjA4S3pJN1dqMmdRalp0Z2pCZl8xZmRjTGtMMnVEMGdLeFZadzh6N2gydDhDUXZTS3NvWnNfVldHa1JJczB4QkMtUi1Rb0tkLWtMMEhYVElPTE5tRGxxa29TWG9BNG43ZGFtQm8xbEx3cFZkd1lFaTNoSnZfYjVvY1lFRDN0RFU4RmNHZk5ZcWpqd1FXazRnYWo5QU5pcXBJRlBDYTllTi1MQQ?oc=5",
+   "when": "2026-12-31T17:42:10+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 3
+  },
+  {
    "id": "n10034fc8f",
    "title": "Rio de Janeiro Stifles: International press highlights extreme heat and lack of light before New Year's party",
    "summary": "",
    "original": "'Rio de Janeiro sufoca': imprensa internacional destaca calor extremo e falta de luz antes do Réveillon",
-   "source": "UOL Notícias",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMHFLUmpzMlBCdzZVOFNNb1lpZTdMbzJDQ2RtLTVOM01Vbm1penNFYmNoNzVHZkxRREZxWUFrWDZCQWp5LTlQWk1lVXhTOTBMZEs1QVlVTk1yU3czQ0cyWU5lT2kwVXlzRmFnUEhuS2NsRVBTTzlpYi1kU19WdGl1TUtuRUQzRHFzUDQ3T0NqWUJWb01ibHhxeV9iVFQxWmJ6QnJNZjZQRkR1N2h1YzVqdWF4eFZjejdCeW5hR3o2YlhvX3VfRlE5YjB2SlZvbkpVVW9RaExKTEd3NUQzc1psbnFUUlJON2NVaEtHcE5Xa3FubTFVZXJN?oc=5",
-   "when": "2026-12-31T17:38:18+00:00",
+   "source": "Terra",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLW5CQ0Q2V2ZzRHNBMVpJNG9OZTBZdjVZcElYT2RKWHFwLUdvRVc2X3p4bHcxTVh3dVU3ZF9qZE1rN3J2RGRlRXZScVItVzFOMHhNaHU1SkJacjU0MWNzbldUVS1NMUZsMF9HZUJQYXl1Z05DQ0xrenRxc0I2T0N5bk10VExEZTdHVFFweVI1YWVRQm1mZXNLd3ZhVGhnTVNVbi1qWGZzTTJiOG5ZS3R1TUxsLWR6ekR2OFo0ampkeHRfREVLVjN4aUREUy1qUXNFLVNPU2tpX0VrMmstd21FT3E3ejlQb2IzcmpCQktHZ0VNcnlRcTR1U3dnRGhzcVBCMlVXXzAwZ3g4TUZtbXVsdHNsa3l6dw?oc=5",
+   "when": "2026-12-31T17:40:00+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 2
   },
   {
    "id": "n5a177a132",
@@ -62,21 +205,6 @@
    "also": 1
   },
   {
-   "id": "n52043cdf9",
-   "title": "Rio enters Stage 2 for special New Year's Eve operation 2027; see what changes in the city",
-   "summary": "",
-   "original": "Rio entra em Estágio 2 para operação especial de réveillon 2027; veja o que muda na cidade",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkQxQzdTcWJMZEcwdmNya3djWjF0aUhWT3JIdU5peTVBUnNyWHlqWWppMHhIdjlaUEpmM0NjWFdhakstTERpSm96YXU5Y1liaVMtd3lSQUFhQ2E5eDFjdmR6N2FNU2FOTHlpQzQ2cE9veDBwTXpuU3BIbXpacDk1VmJ0cDBHOFV5WmpQZzFiTUdyRlNSVWRXRmlpdmpqR3RBTl84TmFXbXJXMUp2N1BxUVpwNFN2Y3E0d3E0OHZFREtwejjSAdIBQVVfeXFMUEtfUnpveks4Z3BDY3dnZFMxWExTbWZWVEo0MmFVSndOck1RcXIwVlZXdHU0ZDJZVEx4dzh2elJQd2FVQndyLXZBNWIwYUMtaTFTMmxKeVh4VWE1dDd6cjZCTnRmVFFFZm56ZFU3d3U1YllicGw4VVlGWm5VeGZwNjk1eE5rcmV6X1h3aWxzZkluemwwQU85aWNxYWtrcEhQXy0tSnZUZ3BfWVBMd2JkQS1DcnJSbEJyYmVxZVcxaFV3cmh3MlQ3WWJnQ0tCX1h0YXNn?oc=5",
-   "when": "2026-12-31T17:03:28+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 2
-  },
-  {
    "id": "n1dac16ac7",
    "title": "With Galeão (Rio's international airport) record, Castro Pinto also feels pressure for space",
    "summary": "",
@@ -90,6 +218,21 @@
    "areas": [
     "galeao"
    ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "na4822bf4f",
+   "title": "Rio can reach 40°C at the New Year's party, while 18 thousand properties are out of light; cyclone cancels party in Porto Alegre",
+   "summary": "",
+   "original": "Rio pode chegar a 40°C no réveillon, enquanto 18 mil imóveis estão sem luz; ciclone cancela festa em Porto Alegre",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTm1WbXk5UU5ZaGZWTDJsQWVocS03MV9Ic0U1Z0MwNVMtTk52a2J5MDRwSUlBbFpLWGFZQzM1ZGYyNzg2c29lNXRvX1BwWk1RR1pfMzkzME1UdENNcWZpWldhMWYzQTBaellfcmkwYUpwQldOSW9WWUw4ZTBmNmk2RjBJLVRFZElXVDBUSHV6d3NmZXptaGIwblZXaDJRSkR1YzFfUnJnT0pjZFJVM2k4Z20yNmYwTlYxWjFldF9NdzhDNmRiWHFOTDBoNUhNYXpKZGhLZVY3QzU4emhLNFkwejl5UWl2dFkxU1BoOU1qY1IzTnFCV25vWDJNMUtUTkE?oc=5",
+   "when": "2026-12-31T16:43:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
    "translated": true,
    "also": 0
   },
@@ -140,7 +283,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 6
+   "also": 5
   },
   {
    "id": "naac189bb6",
@@ -157,7 +300,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 10
+   "also": 7
   },
   {
    "id": "n3f48602a1",
@@ -167,85 +310,6 @@
    "source": "Consultor Jurídico",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEJ4RE9FTTBiWFE5Tk5qalkwVDJRLXNwOFVvYVVHckFzbV9Qc2dhYktCVHE4SWR2WmI2Z0RvdXdkTTQtLVN4VEd3OXJmRmNRTWxDNUpxSWhLOE5wYzJBMVNVaE1Ud3BPTDNYVnBfbmhXUEJwUzJ0NXdSZmFMTEwyM1dLanRGVFFtSkxJTUJUYXFhZ0ZkRXRoOGVFTTgycEVQT09jMi1RZHBMUEE?oc=5",
    "when": "2026-12-31T15:32:02+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nfa04d04fb",
-   "title": "Copacabana New Year's party: RJ1 shows preparations for the turn",
-   "summary": "",
-   "original": "Réveillon de Copacabana: RJ1 mostra preparativos para a virada",
-   "source": "Correio do Povo Penedo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVVpTTdHUmFkR1NwaXB0Ymwwb2xsWkxzaHlpdzFuY2tXUHAzajB2OFBWWFdpRERLVFozd2xzM3Y1dWFtMnR5YXBBdGhUbGUtVUtLeEx2aUlnQmhyc3JJT1dlcEsxOUFHdERuUUFFZDFndEFrM1JDbmUtUkJIY2dUb1cwYkhJbjQtUkMtZDF6OTVFN2VTQ0NXdWVUdHhsbXl5ckxTRnExOU1tcURSeFV6QTVBbw?oc=5",
-   "when": "2026-12-31T15:27:04+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 5
-  },
-  {
-   "id": "n642599f46",
-   "title": "New Year's party 2027 in Rio: see how to get to Copacabana by subway, bus and train",
-   "summary": "",
-   "original": "Réveillon 2027 no Rio: veja como chegar a Copacabana de metrô, ônibus e trem",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3BHWmdFX2NqMnByV01HQ2dKazF0VmxCbGZJOU9XWkJuSmhDOGlNS09xQXlic29kNl8xREtBYXlEakhabFNMOXRFNHU0MDVKM3RKRVJ2UzU3Zi1uam0tZXRFTjdDaDZJUzNFU24tNDRFWE5tY2xKVGpKazBCdzlla2hrX016cWNfeXRQUjBXS0NBdk1yR0VNRHM4OVR4Ump1NVZ5LUR3T01RMzhtczM1RmM4VnJFN1FNZ2VJSGNEeDg4NEFtR1E1MTJPZEV5cWFnSXVlUtIB4wFBVV95cUxNYnpyVG0wTWpoN1huTE93TXhxaUpzdXl4dWpycHJMT0xuVy1RTW9oVUd6WlR6YW5aYjZ3dDJWSk9rY05oMkJyVWlCb1RQclJ5RlFna2NKSWlNRDk0T2tCNmNDNGlJai1zYko1T2FtazhFQkNiWlYyMnVTd3VYYzFFR3ZURzVqSmN3d0tNS1k4UkZMZDZBNlZjZHZZNkpRLVZILWZOZzBscUJWN2F0eXlTRDQzU3JudnFwUk5HMTdzUVdyTmF0TmhCeDZCZGZoN2lNTWRKU05fLXRqN3hzOE0tTVc3WQ?oc=5",
-   "when": "2026-12-31T14:39:01+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 8
-  },
-  {
-   "id": "n81323ce61",
-   "title": "Blackouts in Rio: after charging the MP, Light states that mobilized generators for the New Year's party",
-   "summary": "",
-   "original": "Apagões no Rio: após cobrança do MP, Light afirma que mobilizou geradores para o Réveillon",
-   "source": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3hmLTdqdU5NRW9RakhXVVdHN1p4UzZ5QmxyZkpLVkttSEN3UHhEUGYzQTdKem5nUkhWdzd1OUh5UDZRTUpxZW9GYWd4N1RJWGFJOUpibjEwZTZPaXRDY3VLM1NBYnEtdU9ON05STGRkMXVkU0hERnBBV3UtZUhDdjZhM2p5aW9tTGVmSkI0VDBpMm50NzhqSVFkeXFVVGJTQ0gweTJlRFVqdnk1bEdwY3NMMThTWGQ5WWdtbnljQ2ZQT3JVWHN5NnFBTXV0YWZhXzBTMA?oc=5",
-   "when": "2026-12-31T14:38:34+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n564c4319a",
-   "title": "New Year's party in Rio has special operation in transportation, safety and health, with water distribution",
-   "summary": "",
-   "original": "Réveillon no Rio tem operação especial em transporte, segurança e saúde, com distribuição de água",
-   "source": "Valor Econômico",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY0YzbUdJUG9pOC1UTF9kU0QwYUxBTTNJRDM0cmVQRmVzZGJvdUtabmdnWWpHRUlaZlBtdWpMNXFTTG8zQ2JYN0JOMEVTeVFESEhjdkppcXdsLXA5cXk1SnVNTzhqbTB4ajZlaXhKcEdWd0VPVW1pZkZ5TktZSmNQR1JCRjhBYm9nYVhXMHZfRkZtUmhDN2pCMXhKd3NHS3p6OVVZRWxtd1BDdWxScUhYaDNUcDI5a3ZmcGpwbmVNVG1nMGN6ZHZ4aTJnZVc5RlpJSG14UVZ6aGZqUnfSAeoBQVVfeXFMTi1TMktad0F5Q1QxMURTbmNkWGZtSlgybXRiT0tWZm5tcl93eUxZNFo0aTY4NkMwM1hLUDdkSnhOZHNLdEw0NGt1NnZ0eXNvWS1hd0FYSldqTEJVVE1jZ1NWWDViNXdndkItSzVPcl90ME9EbmxSLUcyd2NtVm8ySFhJRkNRazZJZ1FIT3FnaHBsQjZIdFFDQ19xVE9MYlVFMWJDNEFDMlgtbFgyQk9XOU1PbFNSbFI1VXZKYWh6NDBpX1hsZklBSkh4LTRLXzZsM2Z3bFdGVndYUUR6LV9xLUhEVWo5dFczQXlR?oc=5",
-   "when": "2026-12-31T14:37:54+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nb39699c3e",
-   "title": "Light does not guarantee that 100% of RJ consumers will have electricity during the New Year's party",
-   "summary": "",
-   "original": "Light não garante que 100% dos consumidores do RJ terão energia elétrica durante o Réveillon",
-   "source": "CBN",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT1llVzh5THNsUkhYMFZVSUVxb05UYjQwWGh5NUYycC1XWTNpZHFSMDRoNlp2ZF9JY2xfa0FaN0tFaUI5SlBYVlZUUC1VUC1jQ3FpaEJ0TWoyLW95NnJwNUdvRHhWTVJPdzRTNFdMRThKeTNKbTFjYzdyTjQxcVBaNllna2p0TGw3TFlQLUpzR2hIeXJ5Nm1FeVVHYU5pUkZObUg0WDRFYUlEeFIwSXRodDd5YWNUWWtGVmNmU1BPdjRDaXNGdUdGN2tZemh3U3pSaW5PbmZWaWJ6bDlrdFZxQTJHTDB2emNCRThqQWhkbGk2dHJQa3fSAYQCQVVfeXFMT01CbHNvdElUTlRRbXV6UzUyWFMwT05fTmh6dXhhQUU1RXQxT1NYS18tSEc2WWRsc3BpU1JVRTJRbHZ4cWFnYmw1Q1VORy00QXFEem9McmdZbGIxTGRxTGhncWRSdlBEV2tzNzA2WUdsRHd2OG1ERlJqV1k4UWNNUTd5cjg1Y0RiLW5HbFNveFV0OGdHRmQ5RHdTdEVpVm5Cbk1sMzkzNTRQVkMxMW9qcWpKS3I1bE15VHNVMndKMGxIVWI4dEI3dlQ2ZkRHWjlRZUdFVDBnUkdHWXlDZlVhVm1qRXY4SUhqdjJnQ3hPb0EtYUl4cTZnYmN2cENMRGtPdVVidEQ?oc=5",
-   "when": "2026-12-31T14:36:34+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -303,6 +367,21 @@
    "also": 3
   },
   {
+   "id": "n210b31dcc",
+   "title": "Year turn in Rio de Janeiro will be hot and rainless throughout the state",
+   "summary": "",
+   "original": "Virada de ano no Rio de Janeiro será com calor e sem chuva em todo o estado",
+   "source": "OREPORTER.COM",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Od2dPeWk1Y3lhYjVNLWl1Si1FSUdBek8wSy12RFEyMFVyOFByQTdDV0Nwd18xbnBLMUpWclloSVZIMEJKUmhFZTYtMzdBUGw0ZjRIRFFLeXprV19LMmFRWlMydS05WHFKcDNFSDkyTDJ0RVZXczdkMExR?oc=5",
+   "when": "2026-12-31T12:24:31+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "n939d76d38",
    "title": "Tourist reports robbery in Rio 3 hours after arriving in Brazil",
    "summary": "",
@@ -315,7 +394,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 1
+   "also": 3
   },
   {
    "id": "na954c2fa6",
@@ -329,85 +408,6 @@
    "grave": false,
    "crime": false,
    "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n84468f54d",
-   "title": "Trump issues security alert on New Year's Eve in Rio de Janeiro",
-   "summary": "",
-   "original": "Trump emite alerta de segurança sobre Reveillon no Rio de Janeiro",
-   "source": "Pleno.News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVJQZ2o4TGpyNmtidGM3NFNaVlNFQ2Zvc3BuYnV4UU94SnJaMzdQcXpMTk1VQTRjandOTFpkWlBSellTenZlNF9EbUVCTFlqWEpENzM3U2x3OFJ6WlkwVVN1UE1lSHFGdjVVVy0xVGxBWDBiYWNKeV91V0NMQk9jeG5wdV9wcGFFS1ZwUGhNWTNZMGllVmU4endMbU1uMFFZOGpiWXVUUWJKc1Vid194N3U3T2lBQ3IwWkE?oc=5",
-   "when": "2026-12-31T10:26:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 5
-  },
-  {
-   "id": "n733b61a6f",
-   "title": "What to do in Rio on 1 January: Mass with choir and orchestra in Lapa dos Mercadores",
-   "summary": "",
-   "original": "O que fazer no Rio em 1º de janeiro: missa com coral e orquestra na Lapa dos Mercadores",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNl9zQ3h2MmkycTRoVkRGVm1WNlpMWlllNWM1S1JWVUlTTThUaEdsV2RmTDBZVEhoazYtWGZHeVpkdXRKc0pqeVI3b0N3S0ItRnltZDMzTkxTLVl5bl91ZFlfMzFYRnlibVhhNUs4N1d2d3F4a3RlX1ZjdEVhTVFsaXNCMFRyOG5JbTFERGZuNnJfWXFTOE9CSC1PeTQxWjd2MC1Sa1lkbWhaRlVTZmpmLThOVQ?oc=5",
-   "when": "2026-12-31T09:49:56+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n93909305b",
-   "title": "More than half of Rio's subway stations have no bathroom",
-   "summary": "",
-   "original": "Mais da metade das estações do metrô do Rio não tem banheiro",
-   "source": "O Cafezinho",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSGlmZFgxQmFlU2F4RkdURnRLbnN2TjFsY09MYlkxNy1wbnNkSlQ0dEg0S0NBbjVMNTJFMTE2NXUwUkIyX1I3bnJ1OWR4dzUtcXlRbVFzZEE2U0JoYlFPWk0wZ3kybXFqSXpXM2dhMk1kUjI1T3puUkhhU3hkS2V4UC1VeXNNVDIyOEVQdTFEaXJRbmZKdUo0THdWY1BlYU0t0gGmAUFVX3lxTE5ZaVp2cTFadnFfdUttcld4d05mTXE5TUVyUjEzRTJhek5xN0hVX3MyaXdEd2JIY3ZlTjI2Y1JSLVM0Y05GXzg0NlY5RE1aaC1meWpmdlhFdmVFRTltbTJqZjFxTE8wdGgxd1hjSFNnc0xKZVpueHZVa1Uzc0NBb04wcnlPMnR6S0VUSlIzQ3d5cW1CRUxNeVd6d2RJRTNxMmt5WkZ4ZWc?oc=5",
-   "when": "2026-12-31T09:25:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n41b9c199f",
-   "title": "Is it gonna rain at the New Year's party in Rio? See the weather forecast for the turn",
-   "summary": "",
-   "original": "Vai chover no réveillon do Rio? Veja a previsão do tempo para a virada",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmNsV2JmRElYSkJZSy1Ydm9teFZRXzgtS3NVYUVlRWdadTVNc0VjWmxhUl84a1V3d2JRQlk5REtBUklzdERUOXZqLUpxel9VODZCNFVlRThxR1MtczdvY0NTYzJuZnZFRkgxRUdYV0Y2SksxekpLVzFpem5hanJKZFVEVGFnVl9QT0JLWURzNFRuUWstQk92RzZycjZpY3RhR3RRV0pUZmxrQ0djRElKSmlmNmpreGtfbmlSeTVLZlDSAc8BQVVfeXFMT3UwYmxmNmlYdTZuQ3ViN3AyMDRTRDdxdXlBeUdxQWw1NFJnT1hCeWRpaVkxekFYNHp6UDI1Rm9aandFYWFHU0tCRFNSOThMTVcwNnBFNUd1ZzJkelN2N25kMXAyQ2Z0LXo3S1REQ1VhOXVLTEp1ZWZpR1BKQjZwSTFKN0p0Y1ExcVpxYklnMW9tYlRFOWZSNHVCRE9RQlNhYUdmZUpYYk5BRFhfYVh5TzQ3SVZPSXUwOUhkOTdZUEdxVDllTzZ5SHZzVGR0N01z?oc=5",
-   "when": "2026-12-31T09:10:01+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 2
-  },
-  {
-   "id": "nad5ff4d87",
-   "title": "New Year's party in Copacabana: know which streets will be closed and until what time it will be possible to arrive by car",
-   "summary": "",
-   "original": "Réveillon em Copacabana: saiba quais ruas serão fechadas e até que horas será possível chegar de carro",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGhvVkVtNWl0bVJmY0o2Tk5WWnNZRGhWa0syNENYODdxZDRfMHFFRkNSUWN3X2hXbWNJZFEyWjFMcktHUFJnaWhoN0lLYWpRa0R1QXlISGNLRU5EN1k4ZG9VRGt2UlF5NnJlTThFY2ptYXN1dHoyWnNyMEdqcXp4SWpFMGpJZVU5Q1ozZV9YR1ZVLU1LMmdHYVd0OHBSeEt4X2ZiMnNQUWpMWE1TcVEyb29LQXZPVThCVGtEcFhZYkExV0IyWW95MEpyRU9KODFJSFV1ZkU0SEh3eEJBSDNGYXdlRlhBU0JSdEtV0gH6AUFVX3lxTE9tWVRzUDlVbWhscjdTSklUZ2lGdXA2Q05JaWtrU0tnamtDNkh1SmdfN3dlXzRDRlFmQjdyczlFNUllS0l0T1RIa2pyZXZGbXRVd3BWdXh3Y1NVdE5jbGJWSkQ4SWJQR05DOGRmZng2VGNCREg0aS05LUcwRGppV3o0RHlIZTR3bzJCWTJLTUNENEl0N0FBTkZkS2R4c3FfWnlIUFdXcVNKM1J6VU1Hc1lOT01tUnRhemh6RmJjemlWZTBSYnpQclJxUVNSYTZOeEJjRmFQaVdaNndMdUc2UlJ1ZzZEV1dDUWREMVZkNEpwOG50dDd2dVlHWGc?oc=5",
-   "when": "2026-12-31T08:00:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
    "translated": true,
    "also": 0
   },
@@ -492,23 +492,6 @@
    "crime": true,
    "areas": [
     "ipanema-leblon"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n21a124d62",
-   "title": "Man arrested after stealing motorcycle from resident of the Copacabana Condominium",
-   "summary": "",
-   "original": "Homem é preso após furtar motocicleta de morador do Condomínio Copacabana",
-   "source": "RP10",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTAxOTdZel8xOXItMWxFc1oyeDJReVVlVndjX2gtczNWWndpM21YdGVlMXp6TmRrUUJoR0hBZ2tDWGZsdE1ibHh3cGI0ZXBHMUxURGZ0TE9Id2Q1Zk05eGFKMnNEdzZuZlkzUzloMUFGRUpjem5BVzAzazZuMzNOaWlfNFVwY1dZenh5UUlCRDF3Znlxazh5dHlydzRSejA5cDA0TGVGTXBMQQ?oc=5",
-   "when": "2026-12-29T12:51:24+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
    ],
    "translated": true,
    "also": 0
