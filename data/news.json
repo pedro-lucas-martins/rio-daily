@@ -1,6 +1,51 @@
 {
- "updated": "2027-01-01T18:42:43.663724+00:00",
+ "updated": "2027-01-01T20:57:44.818745+00:00",
  "items": [
+  {
+   "id": "nc576c576a",
+   "title": "New Year's Eve party 2027 in Rio brings together 5 million people throughout the city",
+   "summary": "",
+   "original": "Réveillon 2027 no Rio reúne 5 milhões de pessoas em toda a cidade",
+   "source": "Portal do Marcos Santos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUZzaFU2YTNTNW95VFRiWmFrRVB6ZXFfSWVLVS1Hak1yVzFCQjBXUmJRWTdXUnVULU1LQzBhN2NlUF9ydE1KWTB1QXRKNkxPRVN2TWx1Qy10WjQ2U0poY0lXMzVmc2w1OXEzNldyVFN2VmdJNHJhd3pKZFBUNzBob3VTSEM0a2daVF9zSng2SXdHMWI2cW8yWHlYRjBCUQ?oc=5",
+   "when": "2027-01-01T20:50:55+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 19
+  },
+  {
+   "id": "nb60f203d5",
+   "title": "Rio Metro on holiday and weekend: schedules from January 1st to 3rd and three stations closed on Friday",
+   "summary": "",
+   "original": "Metrô do Rio no feriado e no fim de semana: horários de 1º a 3 de janeiro e três estações fechadas nesta sexta",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUoxSkhWcUtBakk4ODFwdC1fWFFDcjdieWV6ek05blZWbVZacVFtNjJ4bEJuTkRqTjlLWUFiUmRYN05uMnUwcl9NcVptV3VYZ2QxV1BkTnU3aHBONDNxc2hvd25RNTVkMGFXUVJJSWQzSEVBcTlsU1VOVGVOakhwbFFXNnR3aFdVdGhpaWJZZ0p4M0Fya2pTLTBCZUtwRWc?oc=5",
+   "when": "2027-01-01T20:49:42+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n35d5293f2",
+   "title": "Rio de Janeiro records 81 rescues at sea during the New Year's party",
+   "summary": "",
+   "original": "Rio de Janeiro registra 81 resgates no mar durante o Réveillon",
+   "source": "Metrópoles",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3Y2MzVhUi1pc0czb293NG8yRGRGWVBfWXFTRmdpcDhSMTdtTXA1dHRibWZBWlIzWUUySGVIeEpfYmVWRy01STA3eVhqenNJc0pSV1lfTjRucnZ1ZldES0xNeU9EeV9odFNQWkcxdGNMS3dia0Q0eUZJWXVLc3RXS0dCNnhmVkQtclJ2b25kYWFOQy0tRnpnN2plb3Y?oc=5",
+   "when": "2027-01-01T19:41:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
   {
    "id": "nefa6e8dc7",
    "title": "Copacabana's mega New Year's party welcomes people from the four corners of the planet",
@@ -14,6 +59,23 @@
    "crime": false,
    "areas": [
     "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nce28f6ca2",
+   "title": "Engov After in Ipanema: brand distributes drink on the beach",
+   "summary": "",
+   "original": "Engov After em Ipanema: marca distribui bebida na praia",
+   "source": "Live Marketing News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHZvaWcwenRuRVJ2elJyYXoxM1NNY2VkV1lVYWx0c0FWUGFLVW81dmxGUTlIRzh5a2doLTZaTWxpOTdEVzlMZ3NQQ0Vtcl9KQTVzZ2ZjRXFaU1lNSURKbmJPcUZhVUNHWmVLQjk2Nm5CZ3pnaDU1czVudmI5QW9BZ3FKQWFicE9RRy1N?oc=5",
+   "when": "2027-01-01T18:25:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "ipanema-leblon"
    ],
    "translated": true,
    "also": 0
@@ -49,6 +111,23 @@
    "also": 0
   },
   {
+   "id": "nce4b47034",
+   "title": "Comlurb collects 1,250 tons of garbage at the New Year's party in Copacabana",
+   "summary": "",
+   "original": "Comlurb recolhe 1.250 toneladas de lixo no réveillon em Copacabana",
+   "source": "Rede MRio",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXJQLWoyUTJ4TXBqVWZVZWg0c2g3bjRLUnZscFhORlpibnl3R29jYzJKalhVLVgwRWR0SkxiSlF1cDBsYU1pM0d5bDMyX2lWaXdDbDVwOUZOSXhVdEt0b3BJZk9FYkNzNjZ3Uk13VTNyLWcteWROR2RiMl9JN3lyMDFWb1JfMXRMQk82Nms3RXFRQVYwM3c?oc=5",
+   "when": "2027-01-01T17:18:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 5
+  },
+  {
    "id": "nbb55952e5",
    "title": "New Year's party in Copacabana has show with 2,027 drones; watch",
    "summary": "",
@@ -63,39 +142,22 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 8
+   "also": 9
   },
   {
-   "id": "n3c6768542",
-   "title": "New Year's party in Rio de Janeiro brings together 5 million people on the edge",
+   "id": "na501f1ac4",
+   "title": "Ivete Sangalo and Babado New animate Rio Summer Festival this Saturday (2)",
    "summary": "",
-   "original": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
-   "source": "Portal AL 7",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTFUcGVZdGVKbEs1Wk5fczJiSTV3TlFlR1hwX0pTMm1ReElrVWVSLUVWbXJTMnFYRUs2cnBUX1BmeHdTb05RcVdGWGJEa2dvNVNXMmxnVDhiaGlVM24wQThuZmtHZDJRYVRkV1pHc0NScUQ0bk5aQnlrTFpqeXdQQ0NOcC1aRFpkWDU1RVZWNUZoZw?oc=5",
-   "when": "2027-01-01T17:01:59+00:00",
+   "original": "Ivete Sangalo e Babado Novo animam Festival de Verão do Rio neste sábado (2)",
+   "source": "Radio Quarteto",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREk1Um85cTl4UWZCWFlhY0Q3bWlkXzhyaHgzNU4ydENtZ1lqd2hUSkR3YXhiNmV1U1l5WEMxa20tQUlrZk1lQ21lbUJVdU5iWkVlN2tsOTM0emdBTERUbVBQeExKdHlLVTdqb2M1NEl4c1VpWTR2VVM0b3RaMUswR0tiZjltZy1vZVhEMHlvdmFrZk9qV2pkRU9kaG9leUItX1lmaEtqR29oUDFsWGxRQzBnaVZZc3VHd2d6ZDJn?oc=5",
+   "when": "2027-01-01T16:53:36+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 19
-  },
-  {
-   "id": "n18cfc56cf",
-   "title": "New Year's party leaves 1.6 thousand tons of garbage in Rio; Copacabana concentrates almost half of the total",
-   "summary": "",
-   "original": "Réveillon deixa 1,6 mil toneladas de lixo no Rio; Copacabana concentra quase metade do total",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSTUtRTEyVmc1NnZEa19RelJiM1UxZkVGdlVXSWJkMzFyS2RoUWFVXzBrZTE2ekswLXhuQjV0Nkk3RWxMcTRmZDlqd0dHNndoRU92OHpFdlRaRGNmY2RmN3puampOdG9IaGExVndZMjBSQnlxcXVOdFFWOUY3YTI1dTdKMXY5VWNJZFM3cm1xUUtiQ1llQnM0ZGZ1TGVVdWU2Tnp2bDI0XzZmZUU5aVg2a1NGWEwxQUg1NHEyVEhn0gHMAUFVX3lxTE9xWDVUV1JHazFqYWxhXzJKcklRZjBYdzlmSjU2OVEwVmdWaE1fUmx3UXhheXkyTlRHQXUtLUFXVHlDdUR2OUg0NG5Vb2k3MWxDcjVSSDIyaFFoR2EyUktUUF9haE5WSXducHB0LWNiVnk2QU14ZG9DTXNleXM5ZFFnWWhuWjc0NVNxbVIya0dPd1ZOMzF6ZGpmZHh2VGVRcUh5bnVCMTljTGJvVjMzRjdVMm1HTW5BaGxNWm55VkFjVHBYMVYzaG9HVkhGag?oc=5",
-   "when": "2027-01-01T16:51:08+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 3
+   "also": 1
   },
   {
    "id": "n47cd195c7",
@@ -147,21 +209,6 @@
    "also": 1
   },
   {
-   "id": "nd328a2415",
-   "title": "Ivete Sangalo is tomorrow (2) at the Rio Summer Festival: Rio Folia goes from 19h to 7h at the Museum of Tomorrow, with Babado Novo and KVSH",
-   "summary": "",
-   "original": "Ivete Sangalo é amanhã (2) no Festival de Verão do Rio: Rio Folia vai das 19h às 7h no Museu do Amanhã, com Babado Novo e KVSH",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmZtSkVLMFFQM2MwbE9qU2JQTEtzOTJ5a1JISWtBVXNtalZWYlRjOTV5UUlocjN6WjFpQmZMQWVHX1pzQk1adVZISnZXdExnMEw5bTgwdEpuUnFLOWFwMXNidnBWaDJpdVo3YzFZbkYybTV0VlVSREVhd2dWUk9YbWRwdEt2TTdyUXAyM1Q3aFlBMGptd3JhSWN1MXoyRlZSLWIwY1l4LW5RU0hhRDJiZDRTMXJqZzg2?oc=5",
-   "when": "2027-01-01T16:16:10+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
    "id": "n68ce6bd76",
    "title": "New Year's party in Rio de Janeiro attracts millions in celebrations at Copacabana Beach",
    "summary": "",
@@ -176,7 +223,7 @@
     "copacabana"
    ],
    "translated": true,
-   "also": 5
+   "also": 3
   },
   {
    "id": "n2fa695581",
@@ -229,7 +276,7 @@
    "summary": "",
    "original": "Taxa de turismo pode ajudar Rio a dobrar número de visitantes na próxima década, diz Visit Rio",
    "source": "CBN",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOV25BVU5icFFmWmhCeld3cEt6akRZd3ZHUUtESDhhbUNpdWxMUUlhdFBsSjR5NlVIb0FrNThxem0wN2RDWHNqc1RLTlpwNHBsOVpjWXN3LVpmdUw5UGdVaVprM3ExQnRLZFJGWUNwTTBiMTBIQTcwVnQxNjNiYUU5NjM5Y3ZkT0l3Rm1qbkt4bXBYa2xVazZhR3lBWl9lSXZuTk5Vd0dUeGlHZW5mT1NEWU5nOWxLaWw5aHZMUmZZYXdnRFp4TE9jZmZOcGg2VXQwSC1Td0NjR0xmNWhfTHYtMnlXbk1qcVZYNTZCNWlUVHVQWE0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOV25BVU5icFFmWmhCeld3cEt6akRZd3ZHUUtESDhhbUNpdWxMUUlhdFBsSjR5NlVIb0FrNThxem0wN2RDWHNqc1RLTlpwNHBsOVpjWXN3LVpmdUw5UGdVaVprM3ExQnRLZFJGWUNwTTBiMTBIQTcwVnQxNjNiYUU5NjM5Y3ZkT0l3Rm1qbkt4bXBYa2xVazZhR3lBWl9lSXZuTk5Vd0dUeGlHZW5mT1NEWU5nOWxLaWw5aHZMUmZZYXdnRFp4TE9jZmZOcGg2VXQwSC1Td0NjR0xmNWhfTHYtMnlXbk1qcVZYNTZCNWlUVHVQWE3SAYICQVVfeXFMTzM1T21KV3ZQNXlJTVpadUp1a1B5TzFrUFhIN3RJMlYtNzZkcjllVThkVGd2NlpOclROdzMybmZJcERpNU9EVi05QnAzdzA1SlRPNW5mMGVzeGFvNUZnOGthUkJTcndiMV9uS1lRdS16dWk3QUJTMXJyNE5WdWt4eFhDb3p1Q3paZzVkMHI0TkEwWXcycy05TTMyQTg4eEhlTjBPNFJTcHd2QldHeU9lU3RIdTdrYUhIaTVmWEh0UU1IVVB1YjJDdW5Xa2JYaXNXd0J2ZG1ZX2RtempwVkZsRlhRd1VHb0RpZ09Ia3BqRlhGQk12M1JIYzVmbG8yc2ZxQkhR?oc=5",
    "when": "2027-01-01T15:02:01+00:00",
    "tone": "caution",
    "grave": false,
@@ -237,53 +284,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "nb60f203d5",
-   "title": "Rio Metro on holiday and weekend: schedules from January 1st to 3rd and three stations closed on Friday",
-   "summary": "",
-   "original": "Metrô do Rio no feriado e no fim de semana: horários de 1º a 3 de janeiro e três estações fechadas nesta sexta",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUoxSkhWcUtBakk4ODFwdC1fWFFDcjdieWV6ek05blZWbVZacVFtNjJ4bEJuTkRqTjlLWUFiUmRYN05uMnUwcl9NcVptV3VYZ2QxV1BkTnU3aHBONDNxc2hvd25RNTVkMGFXUVJJSWQzSEVBcTlsU1VOVGVOakhwbFFXNnR3aFdVdGhpaWJZZ0p4M0Fya2pTLTBCZUtwRWc?oc=5",
-   "when": "2027-01-01T15:00:52+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nefeca5ae2",
-   "title": "Comlurb collects 1,623 tons of garbage at Rio's New Year's party, almost 30% more than in 2026",
-   "summary": "",
-   "original": "Comlurb recolhe 1.623 toneladas de lixo no Réveillon do Rio, quase 30% a mais que em 2026",
-   "source": "Diário do Rio",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORW9tazAyREdpMXdNRndGLWR3QkEzTzUtWHh0MVFHTi1FZERmSzdiRnlHNnJDQnkxZnRwckhYZm51cXBqOXJiWFZValFZa3o2cUVfYnhXdk15ODdKeG5fOGZ3RGNicFV5cFhVR1hYZ3RrSVFVaXdUMW9fNkI2WmdmbVhGQlJHNlgyR1FuU1FxcW9nZVpPaTZvOWo2TG5PcmlDbU1mS2Y1b09GZzR6eWE5akZ6VlIydEtONExwYnZ3WFFYSEFtajJYa3NTS1NnV2ppeDVaYmM1WHM?oc=5",
-   "when": "2027-01-01T14:43:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n453d352bf",
-   "title": "More than two million people fill Copacabana beach to receive 2027",
-   "summary": "",
-   "original": "Mais de dois milhões de pessoas enchem praia de Copacabana para receber 2027",
-   "source": "Now Canal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlE2X3BtZmVyQXU0UjBmajBDSXBOODJrSFE1Q29MS0ctWU1xcnZnOFBnVGtIaGRoQnlpclRvLWpoTUZQdUFSRm5EcHRQa2hqeV8zR2FwUDc1Q2dkd0ozSDhsVGljanlSeWJ5S25fUVl0SXVLcFo5c3NpQVJMNFRONnd3Xy1HUXNNSHBKVEl6dVN1MlZKajVtaS10cTAzTTB2aGhoWnpfQ0hlRmotNkczNms0VlRhUjg?oc=5",
-   "when": "2027-01-01T13:55:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "n9c02100be",
@@ -362,7 +362,7 @@
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 10
+   "also": 11
   },
   {
    "id": "n9a285c410",
@@ -422,7 +422,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 3
+   "also": 4
   },
   {
    "id": "n4287f4902",
