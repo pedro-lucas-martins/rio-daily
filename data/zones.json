@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T02:06:01.159207+00:00",
+ "updated": "2027-01-02T10:40:41.232248+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2027-01-02T02:06:01.156675+00:00",
+ "shootings_at": "2027-01-02T10:40:41.230406+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -33,7 +33,7 @@
     "Itanhangá",
     "Barra Olímpica"
    ],
-   "score": 67,
+   "score": 65,
    "computed": "orange",
    "trend": "up",
    "why": [
@@ -53,7 +53,7 @@
     "Maracanã",
     "Praça da Bandeira"
    ],
-   "score": 61,
+   "score": 60,
    "computed": "orange",
    "trend": "down",
    "why": [
@@ -75,7 +75,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 55,
+   "score": 56,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -98,14 +98,14 @@
     "Gamboa",
     "Santo Cristo"
    ],
-   "score": 41,
+   "score": 46,
    "computed": "yellow",
    "trend": "flat",
    "why": [
     "3,699 street robberies and 9,140 phone or pocket thefts reported in 12 months",
     "8% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "0 crime reports in the news in 14 days"
+    "1 crime report in the news in 14 days"
    ],
    "robbery": 3699,
    "theft": 9140,
@@ -286,14 +286,14 @@
     "São Conrado",
     "Vidigal"
    ],
-   "score": 9,
+   "score": 8,
    "computed": "green",
    "trend": "down",
    "why": [
     "270 street robberies and 900 phone or pocket thefts reported in 12 months",
     "50% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "0 crime reports in the news in 14 days"
    ],
    "robbery": 270,
    "theft": 900,

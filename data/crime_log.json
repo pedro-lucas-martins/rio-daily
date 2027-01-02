@@ -1,11 +1,4 @@
 {
- "982dcd9160": {
-  "when": "2026-12-19T09:40:30+00:00",
-  "areas": [
-   "lagoa-gavea"
-  ],
-  "title": "policia investiga restos mortais encontrados na praia de sao conrado no rio de janeiro"
- },
  "50481a89c3": {
   "when": "2026-12-20T15:48:45+00:00",
   "areas": [
@@ -139,6 +132,13 @@
    "airport-road"
   ],
   "title": "enterro de inspetor da policia penal morto na linha amarela sera nesta segunda"
+ },
+ "86a2b4cc12": {
+  "when": "2026-12-31T14:52:22+00:00",
+  "areas": [
+   "centro-lapa"
+  ],
+  "title": "pm prende dois em assalto a farmacia no centro de nova iguacu"
  },
  "5b9d66b00a": {
   "when": "2027-01-01T13:27:04+00:00",
