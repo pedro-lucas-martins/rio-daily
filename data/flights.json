@@ -3259,5 +3259,77 @@
   "direct": false,
   "found": "2027-01-01T18:43:21.361253+00:00",
   "drop": false
+ },
+ {
+  "origin": "WAW",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4550,
+  "out": [
+   "WAW",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "CDG",
+   "WAW"
+  ],
+  "airlines": [
+   "Air France",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2027-01-02T17:15:27.305070+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-03-26",
+  "return": "2027-04-09",
+  "price": 4585,
+  "out": [
+   "KRK",
+   "AMS",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "CDG",
+   "AMS",
+   "KRK"
+  ],
+  "airlines": [
+   "Air France",
+   "KLM"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2027-01-02T17:15:34.149366+00:00",
+  "drop": false
+ },
+ {
+  "origin": "KRK",
+  "depart": "2027-04-02",
+  "return": "2027-04-23",
+  "price": 4476,
+  "out": [
+   "KRK",
+   "FRA",
+   "GIG"
+  ],
+  "back": [
+   "GIG",
+   "FRA",
+   "KRK"
+  ],
+  "airlines": [
+   "Lufthansa"
+  ],
+  "typical": null,
+  "direct": false,
+  "found": "2027-01-02T17:15:50.117265+00:00",
+  "drop": false
  }
 ]

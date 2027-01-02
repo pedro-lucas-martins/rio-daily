@@ -1,14 +1,63 @@
 {
- "updated": "2027-01-02T10:40:29.525224+00:00",
+ "updated": "2027-01-02T17:15:10.625786+00:00",
  "items": [
   {
-   "id": "nb93b2e9c5",
-   "title": "New Year's party of Rio generates more than 1.6 thousand tons of waste",
+   "id": "nb477cc237",
+   "title": "Leme residents, in Rio de Janeiro, spend New Year's feast without light and trigger Justice",
    "summary": "",
-   "original": "Réveillon do Rio gera mais de 1,6 mil toneladas de resíduos",
-   "source": "Vitória News",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMThxc3kwbVZmR1Z3RTZ3NlBDaHpVRjlpQlNpZUpIam5yeDZDdXhmU0UwTFNOSnZXSVBrY3NrOEI1V3liajE4ZFAxTWxIdWd4cWhsdjhDYTlhcE5SNW5saEI0NEN1WkpZcm9LanRjaDBlbEp4UUJfWktwNXlVLVItTEpuRW9XTVdxRWxEZnJn?oc=5",
-   "when": "2027-01-02T10:02:34+00:00",
+   "original": "Moradores do Leme, no Rio de Janeiro, passam Réveillon sem luz e acionam Justiça",
+   "source": "Folha de S.Paulo",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd1h4SzVoZ2NXRVpqMlBHMFBiYTQwRHBoRUpySG5wOWx2cGZYOUFjSHBwMHhYT3NIMGFUNjhpNk8xSHVIV1M5WUJIeVJKMXVVVHUtV2hQbEJTcFR3cnY1RldPX2RUenozT1Q1MVN6bG11RWpEcFpGWU5taWRuYkNOYS1temgzT2Nfc0x2SjFQNmlJbEtMLXJjY3hTc2loZGVzNEptVnpHWmoxSWdqT2thUFR5QzdfZ3lhOHEzWnd0UXIzNjJ4WkxTZzJDMkE?oc=5",
+   "when": "2027-01-02T17:07:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n2fc5ea8f7",
+   "title": "Actress Letícia Spiller goes and comes by subway from the party in Rio",
+   "summary": "",
+   "original": "Atriz Letícia Spiller vai e volta de metrô da festa no Rio",
+   "source": "Mix Vale",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNREFOTFNUajNHOWZJVkVPa3cwYVUwSFpseXctQUUzUVl0NHBmU1U2MW5zMUxOb0tnN0ZGVVR1Tzk3eUtYRnNKN3ZYRzRtV2JjT05UenpkNmdKVHFaR1BKVU95N1FMTzZuSWlzUEx1blNmNjlqeWU2dS1QdGQ0akVOcERsYktzUWduVGNOYlZzemhUOXlyVkFDN0xfbWhXQQ?oc=5",
+   "when": "2027-01-02T16:59:03+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "ne8033135e",
+   "title": "Return of New Year's party takes almost 65,000 passengers to Galeão (Rio's international airport) this Saturday",
+   "summary": "",
+   "original": "Volta do Réveillon leva quase 65 mil passageiros ao Galeão neste sábado",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQm5fYUJoWFh2QXpEN0IxWTFUNENPZWZGUW9ILW9oRE9TRGlSZ2RnSV9wUkhoOTg3a0VxYmFoYlNnVzJpRUQwVUhDOXY0Q3dCR3I3d1ZxWnNyR0o4RVFOSDQ1R2xEc1huZWx0dlpMc2EtbTFudHBnY1B4SXB4YXdvcDRCMWI1N2ZBX29JT1hjZFBKeEppNTlWWURVMnFIREhiWkR1T1p1MWlrZlo0MEJuaks0QkgyamJNM2wxWmZFNmgtRFZaeDJ3?oc=5",
+   "when": "2027-01-02T16:13:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "na2cb09dc3",
+   "title": "Traffic on ViaLagos has congestion of 11 km on the return of the New Year's party to Rio",
+   "summary": "",
+   "original": "Trânsito na ViaLagos tem engarrafamento de 11 km na volta do Réveillon para o Rio",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY1ZSX2JsRkVvWXc0YmRxNkk1NERPUklEZkxHS2oyNXRHVTFzclBHS1A1YVlBdUZOTTNlME9vSndPMjY3cVdtbGlfb05rOVAyek96Z2NfelE1SUNHMmVSOE04a1A4U2NhakhEeG9sTzBrOXJCMUlSUWlGRW5PR215YTRmQlRqODY2X1lUZ2czZ1BmV1VqcEFjWngwZ1hXeDIyTkcybWtDWHMwbnhkTDhsUDhudHdjRFdUOHhOWC1sMFp3ZEJROUF6XzZLc1BzaU1vWHRPUWFJUW5yX09ldnVLVg?oc=5",
+   "when": "2027-01-02T15:52:46+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
@@ -17,17 +66,290 @@
    "also": 0
   },
   {
-   "id": "nc81f863e0",
-   "title": "It turned the year, and Rio already breathes carnival with events of blocks and samba schools",
+   "id": "n11897b5d1",
+   "title": "Biggest in the world at Guinness, Rio New Year's party beats Sydney and New York together",
    "summary": "",
-   "original": "Virou o ano, e o Rio já respira carnaval com eventos de blocos e escolas de samba",
-   "source": "O GLOBO",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM2kxNkRVWW9DaVVoZWRTMm1zZDRpcVl6VzF2emtnUFdVNnRxQXBlR2UxeTI2NUhNM19OR1ZYUW9zTmhvTk9sSlhiMkh1YnlZQzRxa0JNLVZPbGxzTTlWaUwtWmZMMVl0THFjclZuOWE3Nk9rM0tKUmJueFVfTHRzY1QxX0VSajNXRVk3cXhmMWZDRkZDa1dpMlpIOHhYY3pMem5LTlZPWE5sYzdvTkpQaTlNZGFUSHlJVWd5UHd5RjhndXJ2ZlNTbC1KR01ITEXSAd4BQVVfeXFMT0ozcUdNUVBsMktkR0pMWm5VdTY5bWY2V0puNjIyTno2aGV0dlN5d1Y5bjJ3UXQwb1h5ekU3ZkVYWG5yck9RVlJOeW91S2k0VGVwUFNBVk85UVdjM3Z4elFTSV8xYmdKd1BuQkxOOU5lRVc4dC1mWXRrcGFUV3V3em03WDNDZ2xUanIzVkhYUFZPYU5MekNNc05GX2trbGJ5dDFkRndtcGl6Y1FWWnJjal92WXQ3M3RGVFdBU21zMFpqTG5OajhSX0VxS1R5eVBnQjBoM0daWFJJVWN6bHd3?oc=5",
-   "when": "2027-01-02T07:30:00+00:00",
+   "original": "Maior do mundo no Guinness, Réveillon do Rio bate Sydney e Nova York juntas",
+   "source": "Ururau Notícias",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTNrQm56T2N3T2Y0cnh6Y3ZUM1RvY3J5UFpCalJWb1BpMkF5ZG5jeW9xQW96RjdhcDlGMFFqSV9saWpxeTBLODR6UVlHd2JodDlocDBlS3BoTzdNZy14TFV5eE92RGdJZzlJRXkxdmR3a2E4dUxNMTBVVGFmUmk5U1dKcmdLa2ZncUZ1dTJkMV9PYkVoWFNmcGtR?oc=5",
+   "when": "2027-01-02T15:16:19+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n68dc5e3e2",
+   "title": "Cleaning Copacabana Beach leaves to be desired in the high season",
+   "summary": "",
+   "original": "Limpeza da Praia de Copacabana deixa a desejar em plena alta temporada",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRFhaVU1ESFdhRWk3MnlhcDVzLUdLX1hrZWI4UGhqS2EwSllOTUVUM1h3ejdURms4Rk1STUo2OW9wV2ZId1VQdm90UUhGaFNOQV8wNEFabUotRTA1andScHVwRGt3bExtSWJwb2h3RF9RdmpINnVjMTVjNVNlNTlzdFpvc080NXBjeGM2QWNNOTZKTWV0MFlTaEhvY2tDSlU2ei1kamNLdTJ5cldsS25RamNSdmMwLUFibEJQMjMtVzg4aUk?oc=5",
+   "when": "2027-01-02T14:59:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n5d5abfab5",
+   "title": "Man is arrested and two young people are seized after cell phone theft in Copacabana, Rio",
+   "summary": "",
+   "original": "Homem é preso e dois jovens são apreendidos após furto de celular em Copacabana, no Rio",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjJqdzdtaGd2ZUpxMTlZU21xRERFNlVkWG5fUm5YbklONHdGdXRzQnNIejBjbzQxOHlUTUljSHp6TmtxTHpGVGdLdWhLUWVZWTJfclFfdDlJVDBvcUIwR3kxN3pacFg5c3dsbk0xbjdTMk8xUU1FaVJxZ0lNNVBKM1E4M2k0MEZ1X1lES0g0UGxKYjE1MXRzOHZPdXFjV0s1TE1kc2hQR3Z4b1lCbGJpeEZTb09jbHExQjVHNE1MblVQR1A2RF9vWjVn?oc=5",
+   "when": "2027-01-02T14:56:53+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n756e8629b",
+   "title": "Simone Mendes is thrilled to debut at the Copacabana New Year's party: 'It will be forever'",
+   "summary": "",
+   "original": "Simone Mendes se emociona ao estrear no Réveillon de Copacabana: 'Vai ficar pra sempre'",
+   "source": "SRzd",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWERIcW5UcUlVZFJndUROUHM3V2RDdTRDN1dpLUpLdkxIVFZmdEFWNnFKSFdMY09hUEJkblhXWTZXTXVsNm9ycnAwWlRvQjI4OHVJaG9WdDlVVHMwTnhoMlJZRnFUZFJNWGZveEtQMHVFbnk4bExlUEdFbGwwRmRuYi13MVNOT3MzakRFQlFoZUNubTRwY2w2ZVZLeGQ1eWR6VGVBVDJwc3FtVk1jYWRqX2JYVkxIOFVPcWtDM0NXb2NhRzF4QldiTw?oc=5",
+   "when": "2027-01-02T14:50:31+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nd540c0789",
+   "title": "Have you ever valued Gávea's properties by 20%? Lifting puts promise in doubt",
+   "summary": "",
+   "original": "Metrô já valorizou os imóveis da Gávea em 20%? Levantamento põe promessa em dúvida",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZndDZEZzRWdSY3dhSEhxdUdMVTV2Q1BVNzJOdW95ajRLRVFXTUFrcWh4Z1V5TWMwQWFKYVRmTUQ0Ql9WS1ZycWttMzdyZ0RmbS04YlY3OThNTjZBS1d6MWZYNWNRWHZHVFQ3Rk04eXZ5MWlPQU9zS1oxdnN5aVVfNHNmRDNDRXhNdDhoQXBDUGlHNFZnYVAzRTBWbDZrSFZ4NXIxTktCS29iU3U5TEpyQWlRSk9VQm9jNXBZM2thT2hvQ0NYejVuaEJjeTdqWkRDY19MUS1jc3RISnJ2NkdB?oc=5",
+   "when": "2027-01-02T14:00:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "lagoa-gavea"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n5e11e8331",
+   "title": "New Year's party in Rio has 87 police occurrences and 81 rescues at sea",
+   "summary": "",
+   "original": "Réveillon no Rio tem 87 ocorrências policiais e 81 resgates no mar",
+   "source": "A Tribuna RJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbTRDVDlKeUs0dW95YTNDTlNXVlY1akkzN0hPWXBZLVZaQ3ZINnZlM1JodWIzUDZieXZzOHpMVFFjM3Z0MFMtSE5JajFzNWdhcE5zNTM1ZlhwRUhNbXNGYkNSd0ZrQXd4S0F4MWNwSkZWV0Y0S0xIcjkzVHpldDFZWGd0UVZOS3dGZkNrMkl5cnJfdkwteHh2QTZ1Vzh6U1lNSnY4N1FMSQ?oc=5",
+   "when": "2027-01-02T13:52:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "ne7e464184",
+   "title": "Video shows large amount of garbage spread by Copacabana Beach after New Year's party 2027",
+   "summary": "",
+   "original": "Vídeo mostra grande quantidade de lixo espalhada pela Praia de Copacabana após Réveillon de 2027",
+   "source": "Caderno de Notícias",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORGZtNlpuWGo3dnVzUkFUaDN1Z2JqVWpxcWNKNTFGZ09zX1RHQ2g4Z0ZwZkhJSG5PejROZlo3dlNfU1dUd3FlTTdvcGJEc2lvWlF0YVR3VS1tc2otbnQ1cW5qM1NSaWNWdFgzN0lwWTc1Nkp6WlYxUUdqNGtUQ3lwZ0F6Tmc4T3g2NEtTTFg3MGdBRnpXNk45WUktR1h3NHBmQXR2LUxIM2VQOF9aMk5rdWZiT1J0cGwzSUpxYTBZeFdjVEJERGR2ZWZ4YS0ybG1ESnJyQjh3?oc=5",
+   "when": "2027-01-02T13:48:05+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nae6e006af",
+   "title": "Man dies after being shot in the leg by Seop agent on Arpoador beach in Rio",
+   "summary": "",
+   "original": "Homem morre após ser baleado na perna por agente da Seop na praia do Arpoador, no Rio",
+   "source": "R7",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGxFMXJDc2JSWmtnbC02QnNQd3dENDl5QktBMTNGRXkwT3hWdF9rWklnMG50VUNzdzIzOENlODU1bHI2N2d4VjhMbmlmRE4tOGtYWm96SkxPWDNZYWs5SWRpRlo2Y2ltc05SelUyZnRTOTBLdVN3MHcyWlRHTGFzd3FiSkNOUUlKel9lckd5SHFkNkNnZWxIcWtmM012bTJiNEd0QUhjZ0UweHFQN2RON1RKSVNOYks5Mm5LcDNpc1FlclBpR0Y2NnJMakZVZw?oc=5",
+   "when": "2027-01-02T13:21:06+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n6abfc2ed8",
+   "title": "Internaut viralizes by confusing Harry Potter saga owl with Portela eagle at Rio's New Year's party",
+   "summary": "",
+   "original": "Internauta viraliza ao confundir coruja da saga Harry Potter com águia da Portela no Réveillon do Rio",
+   "source": "Gshow",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdldFNEg3R2JMVG5XcThybU55ajdzSDJ1Z2tXQ2hPS29OMWlRMVNDSVhrWmpzd0VMRGd0blZ2R1lybkVqMjFxVVB4OWNkUElZU09ESzc0Q2xETDY2S1pPNWJNc2lLUm95M2x0TUFkU0pET3psTEhMMU8tNkYxdjQ5N2o1TWdZTS1hYnFqOGhyLWlWdE14QTk4cDRFSFRtUTdVb3ZPeWctVXR1OWlrdVBzOC16Nllid1hOOFJXdDVTVHMwWUlYSkp4SU1VRG05UEtFY2Jub1RpeEp2NGVWVGh2SjJ4eWVnNlFu0gH3AUFVX3lxTE9ZMXM4dmR3YlJKcWEtVHNPcHpMQUc0R1hGNXM0R1NDMDJ3OExYZDdMaVZrckNRdnAtQXFJcml1TURlYTR2MEEwTUNyRFVmdUJnNTd5bEpSNzVDNWVlYllqTlNqQXhndWNaV0l4THNpZThidEkwcGNYX3I4WG5QVjNqRy1RM0dpV0pLd0FXNndOMURjVmF4cG1la3NJTEVPWGRBSGhCVXdyUi1LTlJFVVR3QndhNm00STFuaGltcXNkRzlYVThZUEMyZTFsdi12Z2R1TC1pOEthY1FDQy1CSjlaSC16clFjV25JN0lQZERWU0NOdlpJcTA?oc=5",
+   "when": "2027-01-02T13:20:34+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n066ac51fb",
+   "title": "Rio returns to level 3 heat alert",
+   "summary": "",
+   "original": "Rio volta ao alerta de calor nível 3",
+   "source": "Diário do Rio",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFBCNTVZTGNhMGJsWVhYam90VkxmUTJoWXhHVmN1WHNGVDJheERIcG9MMlhKRFFKNEdESHZfekFaZnpIWUk5Nm1kdi1CR0RyNjZWTHd4dkc4cmY0TlBpM1RvOEpJaWRTb3lWQ3BYOGNmSUI2SXhkMGJ4SnhYTUtaNFBuMXBfOGpmQWt1YXN4cGkzTURI?oc=5",
+   "when": "2027-01-02T13:06:22+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n90697a3c1",
+   "title": "56-year-old man is stabbed to death in Lapa; suspect is arrested for murder and attempted feminicide",
+   "summary": "",
+   "original": "Homem de 56 anos é morto a facadas na Lapa; suspeito é preso por homicídio e tentativa de feminicídio",
+   "source": "Portal RDX",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUR1clk2VUtkN18wV0JUVmtScTlXUzhuaV91UW9tVXVtUkhyaFpiOF95c0FSM0VhUTEtME5LRzZ3bnE2TEtzdWVIU0czUzNvQk5BWXB4NGdsM2lvWnhQMFg2LW5aTkJwOTRSeEVQVDNaekFTaUxvY1dVMGNuVlM3dUNCZ184REM5WXdxVkZDR3owVG9VRFMwZU1CNzNvdDExMkp1d0Y1QW03empMYXVVZ0ZCQmw2NmViVVdIdVNTM1pCc3hYM213ZklKbFZQQQ?oc=5",
+   "when": "2027-01-02T13:05:09+00:00",
+   "tone": "bad",
+   "grave": true,
+   "crime": true,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n5af2e3da1",
+   "title": "What to do in Rio this Sunday (3): Tom Jobim in the Botanical Garden, Rio Carnival Show in Lagoa and last day of Yokai Parade",
+   "summary": "",
+   "original": "O que fazer no Rio neste domingo (3): Tom Jobim no Jardim Botânico, Rio Carnaval Show na Lagoa e último dia do Yokai Parade",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNmZ4dk42QnRRWmI2ekw1NU1UWWoxajU2RWc1cUtaLU1GRktUTE45VVJ6WlNuZ0hsbWdqMndjaTFPRHk5VWRLM3daUG1aN3czdFhnbTVGTWt6aXhmb2JHSTdreFdsaHEtTkdHbkJCSUdXenJ6V3pMSHg2WlNoNlN3RTYwTHM5MDJsR2ZKVkdlQkQzbzRJVmdkdHRWQnMwUjhWTThzX2h4RWNVUUgxeDRlSjBNNk91U281RUFicXd4S2lkN2tTN3htTGJDbGJIUQ?oc=5",
+   "when": "2027-01-02T12:34:25+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "lagoa-gavea"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nadeb55dcd",
+   "title": "City of Rio returns to Heat 3; forecast for the state is rain",
+   "summary": "",
+   "original": "Município do Rio retorna ao Calor 3; previsão para o estado é de chuva",
+   "source": "OREPORTER.COM",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YZmpiRVlZckVmaDRZRHZOdFZ6VmNhQklCbm11WlR4a0lfRTliYm9ieWdsZ095S3dheXdiTkZhY09TdkFycWttLXo0ZG03OW9xNXd2S3dtRXIyZzhjWUM2OEt5YmZmUVFKX085Uldn?oc=5",
+   "when": "2027-01-02T12:12:11+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n80b638f4a",
+   "title": "Mosquera has just landed in Galeão (Rio's international airport) to sign with Vasco",
+   "summary": "",
+   "original": "Mosquera acaba de desembarcar no Galeão para assinar com o Vasco",
+   "source": "SuperVasco",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPME4tVEdqcDlWYnpXYkVmbWt4SGFJc05TeHlaYlgtUWE5RVFDYVZ1aHVCYm5zWTFUNGtQb0ZzQXFzV2tlSVplRHJhb29VZDBYSzhwc0tSNE1wcnNaLWhKR3NnNE9LQ2pPeGY2cVZBUTNuU0FXeUtkdlNYbEhDX2VaTDhaUm9DenVxcjBES1kzeHZTN1dBM3A3YkhJcVB1MG5CWTVJZDBXczlSV2JTM3ZXMFB30gG0AUFVX3lxTE5ZZlV2YkprOUIxa3RDQTdYWlJpSFhqUzZBUjZDS3haSGRpMlg1R2lXYjlKbWZsRjdXT2dnMm5SOWlGMGR2MWNsS05pTXo5alYyYkNDZW9UckJ6Y1JDeWRfbWZyZXluUGVnN3EwQVlhTjlIOG13bGpOUjRhM09zd09kOXhmc2I5eHF1NEFBSVBqdjQ0VXJoSjlXX0dWNTI5M3FJYnBYTXNEN1VYclhyakhCRWhYbg?oc=5",
+   "when": "2027-01-02T11:55:45+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nad61f8fef",
+   "title": "Rio Carnival Expo in Samba City this weekend: Saturday (2) until 20h, Sunday (3) until 18h; shows stays until 26 January",
+   "summary": "",
+   "original": "Rio Carnaval Expo na Cidade do Samba neste fim de semana: sábado (2) até 20h, domingo (3) até 18h; mostra fica até 26 de janeiro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEJLby0tVzkwZGFiZjJicVFvQXNrVFliMkVnUV9NWk1jcGJucUJlQ0FCdWZVWmlLVlhFQjYxWXM2OU0tYXdRQl9kNENBbWxna2VVNm9TREYyc2Z4ZEw0LWNZc3hOLUxHZDA1RDFpTHdlWWstRnVTME9GNThJXzg4cjVkc0thZmVyOUlyRzhjQ0VKcGNocUZYQUtra3E4X2M4SDVaMS1QYld0QmVodXN4U29LTS1FblY3blZJ?oc=5",
+   "when": "2027-01-02T11:29:55+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n017870a33",
+   "title": "No truce after the New Year's party: Rio already enters the Carnival climate 2027 with blocks and rehearsals in Sapucaí in January",
+   "summary": "",
+   "original": "Sem trégua após o Réveillon: Rio já entra no clima do Carnaval 2027 com blocos e ensaios na Sapucaí em janeiro",
+   "source": "tmc.com.br",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNG9qSmNfb3JVdzRTZXl1YmdOcG8xc3BjRjV3Ym90eG1PSEVrdjlGcElycnpDNE0yWDg4UzllS3UyZjFwdXZwa3lod0RaYXFncUVjU2F2WmJHRUNxNTkyZ3RRZ1FEaU9pMlZSRUdydGFJZmhaRTJtSVBualJOV0dxRUN2SFNteklmTHNPSV9fRzZJRzFkVElZZnhrZmJzZW1kcGN5WC03Z1RDYWRKUk9QOVFhemxoX3pDMzQwWGZ0MlBNdU5fSkJzNXJpNnpsR0lIWnc?oc=5",
+   "when": "2027-01-02T11:23:22+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "ne52de5295",
+   "title": "Festival Trisca brings together children, elderly and dance in CCBB Rio",
+   "summary": "",
+   "original": "Festival Trisca reúne crianças, idosos e dança no CCBB Rio",
+   "source": "O Fluminense",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTDNUUnhIT3hRcDUyemlVYnlZVEE2UW0xUnpmVGw2LVUydVdVM1E2RnJiMXJUZUJ1ZXNkajVrTll3NmRhX0dPQklueWFsa2FwYzNEY3pBLTJsN3I1bFQxSTMzQ1hsQUVmdkhMTGxXNzNhZDR2RFVtYy1oWXJhcjhZTkowbXBKMEk?oc=5",
+   "when": "2027-01-02T11:12:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n02b81ff36",
+   "title": "Great BH will have water park with artificial beach inspired by Copacabana, statue of Christ Redeemer and more",
+   "summary": "",
+   "original": "Grande BH terá parque aquático com praia artificial inspirada em Copacabana, estátua do Cristo Redentor e mais",
+   "source": "Rádio Itatiaia",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQUo4TDBsaWVrMjVpaE1sLWVoLWN4N0tDRGRqYm5HLUs3bmFGY3hhelg5SkVDNVlBTERpd3dHd2dtb0JFYlFyZXptZ3pfTUpCamhzbm9VSENkaXhSaTFfMHVqWlJoVkxRTjhjdWgtdmpHMkFueHhEUkVwZ3JmMlRUM0xhM3Z6MXh5YzY1WVJ1OXRTQkdPbWFQSFB3QWFVN0IwMnB3Q3VmRHJ6dnpWbjJoaEpzcjdKYl82TzlucVlRUXk5RU51bTFmZjJjZi01UEhkLVgxY0c1S196REhwdm53?oc=5",
+   "when": "2027-01-02T10:28:01+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
    "translated": true,
    "also": 0
   },
@@ -47,64 +369,19 @@
    "also": 2
   },
   {
-   "id": "n8f71f246a",
-   "title": "Carnival 2027: see the plots and listen to the sambas of the Rio Special Group",
+   "id": "n18a363456",
+   "title": "Weather forecast today for Rio Negro (PR): Sun with lots of clouds; rain strokes in the afternoon and at night",
    "summary": "",
-   "original": "Carnaval 2027: veja os enredos e ouça os sambas do Grupo Especial do Rio",
+   "original": "Previsão do tempo hoje para Rio Negro (PR): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
    "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ1NFbDNFSnZoR0hKLVdrd3BMei1rVFpuWVJkc3F2RkRGTHlMdnJyNnNpejRjeTFWUktaSW9vTENWRDRxQ0N0ODRfbUZWZUVTTTc5V3U5aExZaTZJdUNMZnNfb0J3OS1LT09jTlhpTlFSM2ROaDZrVnlmNXRjZS1aMThhdlk4NjRfUDM2a1I0QTY4cmQwSXNNX2ZfRXZ0cHpTWGduem1XazlnNDA1MGpEVXVUREJkYVFaR0c0WVBQalJDRWxNY05HYkZjdUItVHN0UXprZFpEbXM5d1BqNUtGMmdsd9IB8gFBVV95cUxQSGVQUlBGcTNSQnlJQWZZUjhkZFJ1VnBjWGdtZTQxRGlJVVpJRG5uaUZsZk4xVElyNzI3b0pKb1RBMUZhT09jRHNDdUxXMkpDVUR6ZkZDa1hVOS1PVVprTDRKQkVNdGJxdlFlelJTSDdRX0c1ckRjMmUyOFBGX0QwN1RDRTQzTWJYTTgwSFhSX196UEd1cGhQaDFfM0NXa1FpSDcyczRyb3VjdXI1ekhUcklwbEJ5MnVRYWtRSHFuNFEzekoxWW44LV9mcV95eVFveW4taFN2c0luNUVrZFNNMmNOZ1JjN3p1YXF0MlNKc2VkZw?oc=5",
-   "when": "2027-01-02T07:00:01+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 3
-  },
-  {
-   "id": "n83a02f612",
-   "title": "Volume of garbage at Rio’s New Year’s party grows almost 30% in 2027",
-   "summary": "",
-   "original": "Volume de lixo no Réveillon do Rio cresce quase 30% em 2027",
-   "source": "portalfluminense.com.br",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaXcwSXdWb3QtUzVPcXN2Q2hJVGtvZ3A3T1BuLW84UC1Cb3ctbVk2YTlPT1pWUDl5RFNoZUptelA2UHd6TXNmOTQ2RG9mTVVvWElLWmJVVlV0alIySHI2TVQwaVRmTmJIRjg5d0FkZ2pGT0Vsd2ZhNGpIQ09vejNzaUVWZ3dONTJYVVc3ZG9GY3JSZl83bmM2QUZuMUVYanBWcmRsT0dPTEdBNExBRURKVWM3WEd6N2lETW8zTmNGTUV3SzdCRzhGaWJ3d2pGVWdRQXNYZmFnUE5YUG9z?oc=5",
-   "when": "2027-01-02T05:44:52+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nad61f8fef",
-   "title": "Rio Carnival Expo in Samba City this weekend: Saturday (2) until 20h, Sunday (3) until 18h; shows stays until 26 January",
-   "summary": "",
-   "original": "Rio Carnaval Expo na Cidade do Samba neste fim de semana: sábado (2) até 20h, domingo (3) até 18h; mostra fica até 26 de janeiro",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEJLby0tVzkwZGFiZjJicVFvQXNrVFliMkVnUV9NWk1jcGJucUJlQ0FCdWZVWmlLVlhFQjYxWXM2OU0tYXdRQl9kNENBbWxna2VVNm9TREYyc2Z4ZEw0LWNZc3hOLUxHZDA1RDFpTHdlWWstRnVTME9GNThJXzg4cjVkc0thZmVyOUlyRzhjQ0VKcGNocUZYQUtra3E4X2M4SDVaMS1QYld0QmVodXN4U29LTS1FblY3blZJ?oc=5",
-   "when": "2027-01-02T05:29:55+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "ne29155781",
-   "title": "Weather forecast today for Tanguá (RJ): Sun with many clouds and periods of cloudy sky; night with rain strokes",
-   "summary": "",
-   "original": "Previsão do tempo hoje para Tanguá (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOY250SXBYck82Ykl6STRSdXVRbmhWbjdqelNqTlJQbjRhdXd0VThZdWZVaWtnYV9aLTlXRTR0WlJKb0JqUnpCeU82T1dCR1lCdThuRGxmZkdBSFludE5vM3NQTENVNHZvbjZta3Y1VWdmc1UtNVV1ckdjaFA0OE96enNpX2RVZzJWTjNWeThVc2xpSURqVG42bmJ2QklGSy0zUFlRR3o1NmlzMG5xLThValc4el90TDdYSlI0UFZ3QktGZHpGUWhlRG00alk1SXhyVTA0Mnh4Tm1jaXc4RkhVQW1pUnRtcUlrNkZYUDRTVFljQWEwS090Y2ZsZnZqbzg4TkJza2wtaHk4YUhDQ3RfQS1VaFVYVUJmQkQtMlRsQmjSAa8CQVVfeXFMTzVCbk9lZmgwTXZfVFNtRmpDWmJuWW9IVGNmLUFabjM3R0V0T2lRNGpaRzE0X0JiUHc3bDFDaV9neDVBY0IyeFl1S0UwcFZJaFlDWGY1eVhZY1dEalBySjd0TFV1UFlvS25XdGlRMXd5VjdxdGIzQW5uOHo2VlRhd05YRVpuUmdULVN5bzFnQ1VYR0tKaTNEUlJQOWw5Yi1aWFZWalVHYnN6UG5kbW1KVmpoeVcxY2FvTlFVNk4xWUljUGNNU0tZOUg4SjNKcWpQdjhfUmc0ZG1KTDN0UFZJMTlLQjdESlpSVVBtT0dYQXEwZDZrczFsVWIyUnZPQ1NjR3Jrb08tdnJXbmdVVEpLTHp6WFdBc2I5RWFTZ0kzQWZtc1JFRWhwVHU5YXRtUlBz?oc=5",
-   "when": "2027-01-02T04:55:41+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQThJQTFBdzBzY3V1TS1WVENzUkkxVTVjMWt6a2RaVkdTVk1VLXE0dXhnTV9VUUI1ckE3Y010azNudk43LTBYTzNlUEVHcXhzM0VjdENlZ2N0OHVXT0FxOVhENlBhU3cxTS04c2I3dUF5YmtOSTlTZ3dMM1lrdTVFWG52RVJ5ZmRUb01uMEc2dXloNlRjTTBRYzhkcGFoRGpFQjJyaWg2Qi1zNWg3aG9nM2RWeERRRDRXUzF3LUhBMjZucFY5ZDJpNjhYWC03SWZkanJIVGVjQjZGdVVPcUxWOTFxVzVkU05rMnZBeDd0bHJEZ2s3d2pQRXk4QWtObVR2WUHSAZACQVVfeXFMUDdSWm9DdHFSZXRZN0NFUXlkTnhTVVRxbmZNOFUycGhZRnFyQi1EZmVsZ29wdEFvUjdkN1FEZXRHekpRY3JlYWxlbk1uWW1HTVJTZlYxam1XMlgtZWlBV2lCck9nbFRNeVpSc0dfWkFsQ0s2N3RSU2EySFFYdlNDdE1pSXJYb2RNTFp3azR6NjZ4VW1LYnR5OUFab0ZpS2kzV2thY2EtUHV0QjcwZWExU1ZsR3BTaEVCX0Z1N2ZOZTBwSDA4dXl5Q3NZNTd1SGlUeThudWg2Rk5aTlBFZzRjTXZVWGlJZUQ1RlZLYXJyT3hzTHFkd0ZCUDBocFg4bXFsa21yaU8zNkVLSktlS2JDako?oc=5",
+   "when": "2027-01-02T05:11:34+00:00",
    "tone": "caution",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 16
+   "also": 13
   },
   {
    "id": "n979814004",
@@ -120,23 +397,6 @@
    "areas": [],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "ne6f7c2253",
-   "title": "Simone Mendes premieres at Copacabana New Year's party with show for 2 million people",
-   "summary": "",
-   "original": "Simone Mendes estreia no Réveillon de Copacabana com show para 2 milhões de pessoas",
-   "source": "Portal Leo Dias",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFcyWGswZnlGdktveG1uMThsUUNxQ3UwVDBTY1g2VW5uMHJJNDczenJ5cm5zOEZ4eU02YWdQQ3czeG1mREl5UU83SXpHR1ZMT20tS3AzQ1k0eGV1QURfUnVUakF5Sm1FTFZEakEwODNya2ZyYkVhSTE1aEZfNnpESEZrVXNmT1lhaDNWbC1hVG5JeWZHMDBJSmdqWmo4UmZEU2VIVHhfOFQ2MGtWcFcxOTR5VjR4RjjSAbwBQVVfeXFMUC1nZ2dLOXl1aFpmQ2VBcVlqM3NMc3Q1d19oSDcySkpCT1A2WkhGSUdnSThTaEJnQzZhUVpYRm1XaXRTaVlFMVlOSVZtdDI3ejVZTDZieG8tbUhmMjRyMExrcjJleFVQN2tCRlZCSlk4WE03eUt1UDJ3UVNiWDdiMnhOZ2hMRFdUUDZvV3cxZUlidnpxclc4dWc3bU5uRDN2WFJUUHZOLTBaLW1ncGFDUkszelBHRFduMW1KRGU?oc=5",
-   "when": "2027-01-02T03:01:41+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 12
   },
   {
    "id": "nb60f203d5",
@@ -171,87 +431,6 @@
    "also": 0
   },
   {
-   "id": "n12be77770",
-   "title": "Argentinean newspaper discloses pictures of the New Year's party of Balneário Camboriú as if they were from Copacabana",
-   "summary": "",
-   "original": "Jornal argentino divulga imagens do Réveillon de Balneário Camboriú como se fossem de Copacabana",
-   "source": "Camboriú News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQczJvckpDd0VtU0JVaGQ3Ty1salB0djhOMFVfTmhkQnFjeXNTUTVIVk8tYnk0TkxTRVZJTHZxT25WRHZ2dVoyY3o4UV9HVEFvR05oUHF3cG81MzBicEJHcWVQcEhESFkxNTBjTmIzVDFmcEZhb1E0YVpENXhtYk82SXZvdU9HNGowcFBrYzZUX1B2R1dEcWdxWXdjSDNFQ0xqWnlTaHJQR0VlSHVReXlUZjhhd0M0NVREUDEw?oc=5",
-   "when": "2027-01-02T01:08:52+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n09448112f",
-   "title": "Lack of water and energy continue to affect residents and tourists in Rio",
-   "summary": "",
-   "original": "Falta de água e de energia continuam a afetar moradores e turistas no Rio",
-   "source": "band.com.br",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ1p2YnlycjNjSGhyYl9leUY0ZWo3WkRQdDVlTVFRMVRsR0dtam5pN2hacjJSRU5iMEM0Rm15NElqWGt0SUp3aFY3SHhGQUY5X0VyY2Z4OWFXLXB5OGtsQ0RJeEVPV3RTa1drM2Z0NGloc202d2dFYW95X191YjgtVS1RWHloWk5na1BfbDRxR0RRT2N4Q1labVptQ1FKQ0RRdktsalhFVVpPaVAzSmdzWmd0UQ?oc=5",
-   "when": "2027-01-02T01:07:11+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n103fcec32",
-   "title": "New Year's party in Copacabana brings together 2.6 million people with shows, fireworks and drone show",
-   "summary": "",
-   "original": "Réveillon em Copacabana reúne 2,6 milhões de pessoas com shows, fogos e espetáculo de drones",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVh5WUtDRklJY1lqb0pnVnFLM0xxU3UwaTFMSnB3Y05MU3BUSVlaQXg1Um52bzIzMllkbGlrLUNnOVFUc0ZCaUFYVFpFQjlPUHBXRWJtbklpbW82bXZWQ2FRVXRxbGVNbVc2bVdnaHVnb09Obk13ZW55VWVrZ0RESHRHcGNhRlFhNFQ0TjcwcjlVdkxxQ1Jrd3BndUVaX25FU0h0N3Q2UHVON0VfZFBCeldZY3hFbFJaYUNFdjZMY3FnaW51RzRLOUN5cjkxR1MzYW1hcDN3ZGZaejl0TzdKeDhEVXNGNTjSAfYBQVVfeXFMTVZ2VTFkeWZFdENRNTV2R2tDakl1NDBMRktnc0RYckNMeHA0endMOXFLWWdZTE1aenpmOHJBQjZoU0l5NlN4VThTbkxfZmxIMnZWQjBCd1lDN2NsXzZmX2tmTURiNzhUTUJXNXplNVpHM3BsMFAxYk5hcnlIeENUeVN5cFJjSVhMaWdodTFhVVBHU2I4WGhiSlViTVQ3WDZObVFVRDFlQnVwcHdtVE5RUjlVbkdjNlVRTUlSUlhOazlCRGREREx3bU5PdVVEaThTemhvam5scXhhekFaQndBYjJwbDh1UE5qTlhkbVlxWU5uVUFUbi1B?oc=5",
-   "when": "2027-01-02T01:07:07+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 12
-  },
-  {
-   "id": "n94e5fe62f",
-   "title": "In Rio de Janeiro, 2.6 million people watched the burning of fires on Copacabana Beach",
-   "summary": "",
-   "original": "No Rio de Janeiro, 2,6 milhões pessoas assistiram à queima de fogos na praia de Copacabana",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb09LOHVhcFBjT0pDdE9kbTlvcHlEZG1OTlRCQTRFdDlNaGgyblEwMzJFUWRaRjRWa3llUHA3cWJFblBPbk9xOUpFUGF3MUlBQ1g4Z2pHbHNqY3E5TVIteGVTXzM0aThQTVFIT3FReVZ4VlVIVFZoWUdRLXdmUDlJZWtfb0JrQ1BhUmdmQUN2NERkYjZGM2Z6RHFYcjR4VTVickhiVzZnUFV6MG1obFBrdkhCOFpFcFVnb2U2Vm8tZjdnWXdSbHJDN0tSX0JXdE5ONHJsQ2tUNC11dVhDOHFz?oc=5",
-   "when": "2027-01-02T00:40:44+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 2
-  },
-  {
-   "id": "n860134d40",
-   "title": "Rio Summer Festival premieres with Alok show at the Museum of Tomorrow",
-   "summary": "",
-   "original": "Festival de Verão do Rio estreia com show de Alok no Museu do Amanhã",
-   "source": "ZM Notícias",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXh1N056TVFVWlZWeEpNcWFtaHlmLXhwYjRMVW5QNDl3a1VmdnpWOWt0R1VWdTljYkJIMko0U0VxaXBHNi1Sc1UwTGxZMUxfdVRvaFFKc2xRY2ljREQ1YUNSRFpNTW4tdkwzczlfdllfeHUteEV1LVZQZkZFaEJVcGlzdF8xXzF5NDRBNjItbDMwNDVUVFNEQTJNNTJsUENj?oc=5",
-   "when": "2027-01-01T23:53:46+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
    "id": "n6e92952e3",
    "title": "Video: tourists are robbed by armed criminal near the Maracanã",
    "summary": "",
@@ -265,162 +444,6 @@
    "areas": [
     "maracana"
    ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n5d085756e",
-   "title": "Fiocruz warns of heat risks and lack of energy in Rio",
-   "summary": "",
-   "original": "Fiocruz alerta para riscos do calor e da falta de energia no Rio",
-   "source": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ1pOUXBmTVhpaXppSmhISFdEWWFaQlJFZXN3b1Q5VFdqSFpjUTB1OGJNWmdNME5sUFpNN0JwTmppR0c4dDBXUW8tbVRJbFRrQVI5YVB6ZmdULTVoZndpN0oydFBOOXFWQmhNb1FENjdndGx0ZU4wdTZKeHNDc0VTaWdoWnktbUY5d3BqYVBROXNYYXdEaENOak5SVUZsRlF6RC0zcUxKT1FTUmppNm85VHZDRDNkU09jcTlORmExUjIxYzJkTER4S0ZaSzdhUWZMUFpnd2d3?oc=5",
-   "when": "2027-01-01T22:57:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n1275b1892",
-   "title": "Ultralight falls on the Tapajós Rio near Juá Beach in Santarém",
-   "summary": "",
-   "original": "Ultraleve cai no Rio Tapajós próximo à Praia do Juá em Santarém",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMWJtRFlpNVp3UW02NGVpNUNRWTVEUVRvZkM2YjY4WDhYaUZ2T2dnbmlzVXctRFBhRGJyeEQxWTEtSEtOVEdRN3hZdTA4by14SzBHc1phQTVIM1cxUTV4R2Nkbl9BdldzblVUSHg2dW5FVHVoS2lzaG1PaUdZbVhzS1ZURUJVRE9iazMzX0dnWl9WVkY4SFVjYl94ZC10V3JwM25QQzRhc3VGd2RBbV9ldXNaTEtsSDJKSjdBb25zWkxidWhLV05j?oc=5",
-   "when": "2027-01-01T22:01:03+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n43a9ffac5",
-   "title": "New Year's party in RJ had 81 rescues on beaches",
-   "summary": "",
-   "original": "Réveillon no RJ teve 81 resgates em praias",
-   "source": "Diário do Centro do Mundo",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR29IZVNqejFzekpGMGMxX2J6YVN0bGhiZUt1LVowUGVqYjZMb0RGZDdjOFFRcTZ0OXkzdGZkWHMxODFwQU9wOVNqTnhfcU83TTNJSHJkR3Y4Nl94VDMxWWF6SUN5allsMS05Z1BsV1lqWjhMT1I1MVAwUEt6YUVfdXcyZW1lWGpxblpOVnpJaEx4c1RfZTM3Q3dR?oc=5",
-   "when": "2027-01-01T21:57:33+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nfdcdf640b",
-   "title": "Man arrested by guards after cell phone theft in Copacabana",
-   "summary": "",
-   "original": "Homem é preso por guardas depois de furto de celular em Copacabana",
-   "source": "O Dia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEVOVmFfeWxWSlRHb2VDc0Z2VnpSOUl0aHJuOHJ6OW5MLWFDNl8zSExQSF9kcHlRNWsyMkh4aWVPd1Ria0lHRXRFVEtvR1FJdzFMSERxX2dMc3hmdjZxcEpuTUZfb3MzdTl1RG9yU2lnRFJtYTl1bGNVaEU5Skl0RTR5cU1UaU1XRUVFN0w3XzM3TWx6VWdYeWM2UFNSZzYydVpCbU1fWGQ1VHVyWlBJRWVoZnoxbWRZM1YteHhsWlF4aFnSAcgBQVVfeXFMTXFXLTdaU3ZRMzdTU183dEN4YmY4TndpREVKajRSWmV1Q0U0UF9YRE1OZndyN19BZlItRUt1eDNfY0pHNWhETThEUmpTTjMtY3ZldG5ldzlydlBRWldxa0FWOWZFQ1hCV25yYmtOZDNTckpBZHVFVmxXUnpSMWVyVW43SHVuMURMVl9ha1pNejR4bVZmV3MxekJ4M3hoU1RnbmJCcFdMNk95TmtiNGpaTl96QmgyRVFlZUtrTjNraV9CQWVWcDZENmU?oc=5",
-   "when": "2027-01-01T21:22:37+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n2520cb544",
-   "title": "Hijacking cables leaves areas of Copacabana and Helm without electric power",
-   "summary": "",
-   "original": "Furto de cabos deixa áreas de Copacabana e Leme sem energia elétrica",
-   "source": "Diário da Guanabara",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDBjWXB3VGRMZkYxZEtEaHhYd1dEWGpZNUMwUmt0YVhPUXBDMVA3dlBsdXNrVmJ3ekx0T0V6b0otZW81S281dUE4NTAwbEJYQWI5bTNvdlhiN0FuVlU4UVFlT3dDOFhvaGFES1JiMG9OZEhRc1IwZDVrZUhHSjdWTlVGdVpOQTJuQjE5RkUyeTNnVjZULW1SX2VLbHE?oc=5",
-   "when": "2027-01-01T20:53:53+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n7906abe7e",
-   "title": "The strength of meetings and musical diversity mark the Rio New Year's Eve celebration 2027",
-   "summary": "",
-   "original": "A força dos encontros e a diversidade musical marcam o Rio Réveillon 2027",
-   "source": "Billboard Brasil",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TNFVkRzRiYTZYYTNoRTRfQ0xaSkZ6Y1FZWHRsQ0xQOEl2b1ppTm5QZ3M4dmJ4UFJobVU0alY3YkhnNGRGT1NHNUowMHFzT0ZSYjdMNW1NYTRWS2FiZV93OUIyRDBvMTkwdDhLRkkzZGpCN3RydmhHTmZyYw?oc=5",
-   "when": "2027-01-01T20:46:39+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n74d8d17e7",
-   "title": "Civil Defense issues severe warning of heavy rains in Rio de Janeiro; see cities",
-   "summary": "",
-   "original": "Defesa Civil emite alerta severo de chuvas intensas no Rio de Janeiro; veja as cidades",
-   "source": "Jovem Pan",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEN6LXNfOG9VUWh6X2wxby1GeTg5YUdLVmgzVVAzaUFMMnltTmdjcHdZcHRULVhvZDJ5MEViVExSbEM5allhcVV4OWU1em56U3NMM0YyX0FCWWxrQllrTkNHY2xuLV9WWWQtQ2xNV0FJUnZwT0hJcE1ZUGpBekdKOHBpNlFkbTVTaDd0X3g2djBiel9IRFpsRA?oc=5",
-   "when": "2027-01-01T16:47:08+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n5f6bdf547",
-   "title": "Eduardo Paes and Minister Márcio France discuss the future of Galeão (Rio's international airport) and Santos Dumont",
-   "summary": "",
-   "original": "Eduardo Paes e ministro Márcio França discutem futuro do Galeão e do Santos Dumont",
-   "source": "Diário da Guanabara",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVlEY2dvaFlFMVJESkVwaVRmNGpaSE9XemRETjF6aXB3ZVB5R2VOa2RwN2VTdnAtbGV3T3NxMl9wa2tydmhGNTJzS0kwWUEwaGFDbmVVNXR3LVBhdkNjZnQ0NEE4cmppcEJNSkp5eWdsblg3SGR3UFE3TGVIQkhMNTUtdUhZY0FvVTRJTncwMHltd0MxZk9GU1pqdUxZcDZOOG9qX2NCMzNrRVV2Rzhj?oc=5",
-   "when": "2027-01-01T16:39:40+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nd055dea5e",
-   "title": "Tourist fee can help Rio double number of visitors in the next decade, says Visit Rio",
-   "summary": "",
-   "original": "Taxa de turismo pode ajudar Rio a dobrar número de visitantes na próxima década, diz Visit Rio",
-   "source": "CBN",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOV25BVU5icFFmWmhCeld3cEt6akRZd3ZHUUtESDhhbUNpdWxMUUlhdFBsSjR5NlVIb0FrNThxem0wN2RDWHNqc1RLTlpwNHBsOVpjWXN3LVpmdUw5UGdVaVprM3ExQnRLZFJGWUNwTTBiMTBIQTcwVnQxNjNiYUU5NjM5Y3ZkT0l3Rm1qbkt4bXBYa2xVazZhR3lBWl9lSXZuTk5Vd0dUeGlHZW5mT1NEWU5nOWxLaWw5aHZMUmZZYXdnRFp4TE9jZmZOcGg2VXQwSC1Td0NjR0xmNWhfTHYtMnlXbk1qcVZYNTZCNWlUVHVQWE3SAYICQVVfeXFMTzM1T21KV3ZQNXlJTVpadUp1a1B5TzFrUFhIN3RJMlYtNzZkcjllVThkVGd2NlpOclROdzMybmZJcERpNU9EVi05QnAzdzA1SlRPNW5mMGVzeGFvNUZnOGthUkJTcndiMV9uS1lRdS16dWk3QUJTMXJyNE5WdWt4eFhDb3p1Q3paZzVkMHI0TkEwWXcycy05TTMyQTg4eEhlTjBPNFJTcHd2QldHeU9lU3RIdTdrYUhIaTVmWEh0UU1IVVB1YjJDdW5Xa2JYaXNXd0J2ZG1ZX2RtempwVkZsRlhRd1VHb0RpZ09Ia3BqRlhGQk12M1JIYzVmbG8yc2ZxQkhR?oc=5",
-   "when": "2027-01-01T15:02:01+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n9c02100be",
-   "title": "Vincent Cassel enjoys beach in Rio de Janeiro on the first day of 2027",
-   "summary": "",
-   "original": "Vincent Cassel curte praia no Rio de Janeiro no primeiro dia de 2027",
-   "source": "Gshow",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHRza3dBenhZTGlqYWh5UUxOTHY5T2tPRW01RjF6NWx0dnFNeDZmSEpzZ19sQnNmSkhJSDRFdnZIWC11bXRERG5nSFRYTmd1Q0NES1N2QUN3OTRwZkJjcWp0bUU5OWpNV1hiOGJ3b0FJZVVhNHQ0Q25ZUUlkOVM5MzUwZTdBbG5iRjd2b0hPcVcwcVRNYU93Y1VZanZIRFg2bzhCdmstRXNoNWp0WjE4NlZ1OWZfc3NBOEFfTElrRWdlWnAz0gHTAUFVX3lxTE0xbl8zRExwOW1PWTI2YWQ4ZjhfLWQySE9IeHQtcjZRSTZUMHVjVjZNMXJZQkw3dUxhVDlzRFdhd0tsMnM5dHNXU2ROUFQ1TjFYVXd6UWFMU1I0SlRiUnJaalNFbFlTQWhBWHhidGNOeTNfcHFJZy1uQm1mNl9FTEJkUDdsSHBMVEpYeTEyc0lKUFA4SVI3OVB1Q0RUdHhLNnR1MG5QWVpMb2lPWjZpWmtldms5NkI5ZHV1TFdod2E5djA4NUZHZ2ticnlyNE9YNWJtQmc?oc=5",
-   "when": "2027-01-01T13:39:56+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
    "translated": true,
    "also": 0
   },
@@ -504,59 +527,8 @@
    ],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "n35b7bacaa",
-   "title": "‘Three hours in Brazil and I’ve been robbed’, tourist vent in Copacabana",
-   "summary": "",
-   "original": "‘Três horas no Brasil e já fui assaltada’, desabafa turista em Copacabana",
-   "source": "Diário do Poder",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ3lpVDJ2aWc0SlFuY2JsVm1MMlNHeFZIY25iVV9WVGctV0xSNVdiYnp2aEd6UzBWQkxVaFBsMExxNTB0a0dBVURQX3BvckJmcDZEVUtwQnpYS1F5NUtqdWlCZUJXUUtycWdRMmhCYWphZTEtdXU3d0RKR0s3RFk1Q1BQN0N6d2ozZXY3dFR5bW5FNWNWNXZyOF9sRmt0ZTF2WjJBa1lURGVBU3FvYUxONnBTUl8taGtqdHQxNnBNb1h0bGM5VXfSAcsBQVVfeXFMUEw3ZlZuNldGd3cwZnFvWHlLRUJtMU1VODQyN1BKaFJsRkNrbGZmZWN4ejMzSmliUTZ4dG9JYlpEa1FUMHo3S091MlZtMEsyTVYyZWswU1NBS1NnMndmc05LYmRBRDNxZmQzb0lxZmdFbDd4UjRiaE5NVDZxcV9UcVU2YkpzOGp6VUIwaVRJMTh3OElsZzlzNFRyZk5UMjQ2VWF2SnNWZEJGdkhsNFhBa2JLbnZyeVZWeHZpamRmQUpYTjNVUW5laFdTLTA?oc=5",
-   "when": "2026-12-30T14:02:00+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nfb78375a6",
-   "title": "Motorcycle thieves rob two women on the sidewalk in Copacabana",
-   "summary": "",
-   "original": "Ladrões de moto assaltam duas mulheres na calçada em Copacabana",
-   "source": "Povo na Rua",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEJfbExoZVBtNmx1S1VSOHhqVHMtUjNhLVZaNlRkUVdfVWVoRF9JMjhSRkNIT0labXJIeWhFZTNwUGdTemtiTEtvcjhYRFZkbjhxV2FIS1dnRmY5NW85cmVPaTdvMGZFUDlMcW8xSGhfeWFQSklHWVQ5ZGVicG96Tk9JaUU?oc=5",
-   "when": "2026-12-30T12:22:28+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "nb25a00851",
-   "title": "Departure for the New Year's party has an accident on the Rio-Niterói Bridge and congestion since Galeão (Rio's international airport)",
-   "summary": "",
-   "original": "Saída para o Réveillon tem acidente na Ponte Rio-Niterói e congestionamento desde o Galeão",
-   "source": "Cidade de Niterói",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYXYzY3pETjhSbmhhalVjanI2dkJEckFhVmctMGJ4MDBpSFlRQ1RsSmlXbExSQlZMUlhfY1RnY0hSR2JZUncwNVpUVDJuUEZMR3BMck0tM3pQZlJRQWc0R2poWC1uRm1pU2VHZGE2WEVBMG1jS2NoZHNhVUJ4dllUdDNqem1EQTZaWEprTnhNajV2SXJjTElQbWxqR2VyckNrNzVqUXo3OTNxN1UzQlk3S2NtTWstc21HdTdOdHZFVUVFeWx6UTJR?oc=5",
-   "when": "2026-12-30T10:54:04+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "galeao"
-   ],
-   "translated": true,
-   "also": 0
   }
  ],
- "untranslatable": 2,
+ "untranslatable": 1,
  "errors": []
 }
