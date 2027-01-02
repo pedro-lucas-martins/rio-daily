@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T20:57:52.035288+00:00",
+ "updated": "2027-01-02T02:06:01.159207+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
- "shootings_at": "2027-01-01T18:42:54.431988+00:00",
+ "shootings_at": "2027-01-02T02:06:01.156675+00:00",
  "areas": [
   {
    "id": "copacabana",
@@ -18,7 +18,7 @@
     "539 street robberies and 4,302 phone or pocket thefts reported in 12 months",
     "16% more (weighted) in the last 3 months than a year earlier",
     "6 shootings recorded in 30 days",
-    "17 crime reports in the news in 14 days"
+    "18 crime reports in the news in 14 days"
    ],
    "robbery": 539,
    "theft": 4302,
@@ -53,14 +53,14 @@
     "Maracanã",
     "Praça da Bandeira"
    ],
-   "score": 56,
+   "score": 61,
    "computed": "orange",
    "trend": "down",
    "why": [
     "1,395 street robberies and 2,766 phone or pocket thefts reported in 12 months",
     "23% fewer (weighted) in the last 3 months than a year earlier",
     "1 shooting recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 1395,
    "theft": 2766,
@@ -126,7 +126,7 @@
    "why": [
     "675 street robberies and 898 phone or pocket thefts reported in 12 months",
     "21% fewer (weighted) in the last 3 months than a year earlier",
-    "5 shootings recorded in 30 days",
+    "4 shootings recorded in 30 days",
     "0 crime reports in the news in 14 days"
    ],
    "robbery": 675,
@@ -244,14 +244,14 @@
     "Urca",
     "Humaitá"
    ],
-   "score": 18,
+   "score": 23,
    "computed": "green",
    "trend": "down",
    "why": [
     "518 street robberies and 1,463 phone or pocket thefts reported in 12 months",
     "27% fewer (weighted) in the last 3 months than a year earlier",
     "0 shootings recorded in 30 days",
-    "1 crime report in the news in 14 days"
+    "2 crime reports in the news in 14 days"
    ],
    "robbery": 518,
    "theft": 1463,

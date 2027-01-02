@@ -1,20 +1,259 @@
 {
- "updated": "2027-01-01T20:57:44.818745+00:00",
+ "updated": "2027-01-02T02:05:50.103037+00:00",
  "items": [
   {
-   "id": "nc576c576a",
-   "title": "New Year's Eve party 2027 in Rio brings together 5 million people throughout the city",
+   "id": "n09448112f",
+   "title": "Lack of water and energy continue to affect residents and tourists in Rio",
    "summary": "",
-   "original": "Réveillon 2027 no Rio reúne 5 milhões de pessoas em toda a cidade",
-   "source": "Portal do Marcos Santos",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUZzaFU2YTNTNW95VFRiWmFrRVB6ZXFfSWVLVS1Hak1yVzFCQjBXUmJRWTdXUnVULU1LQzBhN2NlUF9ydE1KWTB1QXRKNkxPRVN2TWx1Qy10WjQ2U0poY0lXMzVmc2w1OXEzNldyVFN2VmdJNHJhd3pKZFBUNzBob3VTSEM0a2daVF9zSng2SXdHMWI2cW8yWHlYRjBCUQ?oc=5",
-   "when": "2027-01-01T20:50:55+00:00",
+   "original": "Falta de água e de energia continuam a afetar moradores e turistas no Rio",
+   "source": "band.com.br",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ1p2YnlycjNjSGhyYl9leUY0ZWo3WkRQdDVlTVFRMVRsR0dtam5pN2hacjJSRU5iMEM0Rm15NElqWGt0SUp3aFY3SHhGQUY5X0VyY2Z4OWFXLXB5OGtsQ0RJeEVPV3RTa1drM2Z0NGloc202d2dFYW95X191YjgtVS1RWHloWk5na1BfbDRxR0RRT2N4Q1labVptQ1FKQ0RRdktsalhFVVpPaVAzSmdzWmd0UQ?oc=5",
+   "when": "2027-01-02T01:07:11+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n103fcec32",
+   "title": "New Year's party in Copacabana brings together 2.6 million people with shows, fireworks and drone show",
+   "summary": "",
+   "original": "Réveillon em Copacabana reúne 2,6 milhões de pessoas com shows, fogos e espetáculo de drones",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVh5WUtDRklJY1lqb0pnVnFLM0xxU3UwaTFMSnB3Y05MU3BUSVlaQXg1Um52bzIzMllkbGlrLUNnOVFUc0ZCaUFYVFpFQjlPUHBXRWJtbklpbW82bXZWQ2FRVXRxbGVNbVc2bVdnaHVnb09Obk13ZW55VWVrZ0RESHRHcGNhRlFhNFQ0TjcwcjlVdkxxQ1Jrd3BndUVaX25FU0h0N3Q2UHVON0VfZFBCeldZY3hFbFJaYUNFdjZMY3FnaW51RzRLOUN5cjkxR1MzYW1hcDN3ZGZaejl0TzdKeDhEVXNGNTjSAfYBQVVfeXFMTVZ2VTFkeWZFdENRNTV2R2tDakl1NDBMRktnc0RYckNMeHA0endMOXFLWWdZTE1aenpmOHJBQjZoU0l5NlN4VThTbkxfZmxIMnZWQjBCd1lDN2NsXzZmX2tmTURiNzhUTUJXNXplNVpHM3BsMFAxYk5hcnlIeENUeVN5cFJjSVhMaWdodTFhVVBHU2I4WGhiSlViTVQ3WDZObVFVRDFlQnVwcHdtVE5RUjlVbkdjNlVRTUlSUlhOazlCRGREREx3bU5PdVVEaThTemhvam5scXhhekFaQndBYjJwbDh1UE5qTlhkbVlxWU5uVUFUbi1B?oc=5",
+   "when": "2027-01-02T01:07:07+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 22
+  },
+  {
+   "id": "n94e5fe62f",
+   "title": "In Rio de Janeiro, 2.6 million people watched the burning of fires on Copacabana Beach",
+   "summary": "",
+   "original": "No Rio de Janeiro, 2,6 milhões pessoas assistiram à queima de fogos na praia de Copacabana",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb09LOHVhcFBjT0pDdE9kbTlvcHlEZG1OTlRCQTRFdDlNaGgyblEwMzJFUWRaRjRWa3llUHA3cWJFblBPbk9xOUpFUGF3MUlBQ1g4Z2pHbHNqY3E5TVIteGVTXzM0aThQTVFIT3FReVZ4VlVIVFZoWUdRLXdmUDlJZWtfb0JrQ1BhUmdmQUN2NERkYjZGM2Z6RHFYcjR4VTVickhiVzZnUFV6MG1obFBrdkhCOFpFcFVnb2U2Vm8tZjdnWXdSbHJDN0tSX0JXdE5ONHJsQ2tUNC11dVhDOHFz0gHuAUFVX3lxTE9rMkdqWHBTVEV4ZFE2VkMzMTNkVGp2TUNNVU5FRldiemdpNWhqdDFQSUxoTmdDSGtaNU1GdjVWOEp1dkI3N2l0djRIWmxIMThuQkVFcVRJelVqTlpkVHJqQ0pjaEM3ZUlrZDlGOUFGcFFMQkpuUWZSSFMyVWd4SExJQjQ0Z3dhSzBSSzNtS0ZzTWlNUXlISFNZbm4wSURmRnBOanFOMmMweEM5UmVwQlJTSE9hQ3ZjeUdWN1BScGxJdDBGSjlXYThnUzg0OTdaenBNcnNXZjhYSUE1NEwyVnZ4MV9PZ05DN05FZDhkNmc?oc=5",
+   "when": "2027-01-02T00:40:44+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 2
+  },
+  {
+   "id": "n3bce67667",
+   "title": "Temperature begins to fall in Rio this weekend, with rain forecast",
+   "summary": "",
+   "original": "Temperatura começa a cair no Rio neste fim de semana, com previsão de chuva",
+   "source": "Tribuna do Sertão",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa3hYbHlwMjhPTlhYdEVYZjhhTmV5TThKd1Z2NEZacTF4VUNLN3ZJMTFHWGNneGFnYXQxeFZRa3M1Z0VETDQyZnNKTWpyMXJQWFNsRTlvYVRLdDFGWEExWE9ZTjFOaEpIS3Jtc0FCNzlMX04zYl9GenJuX3lCTkNlcEZ4WjhsWU1QR3VZU3dSVndtY0pfMWxocmhHa3Zzb1EyNmFXeGoxdzVFdXR1alpQdWVMZUtZNThvaHFZMGV1SnJpQS00VldvQ09lQzRjOUVuM09tamRn?oc=5",
+   "when": "2027-01-02T00:28:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n860134d40",
+   "title": "Rio Summer Festival premieres with Alok show at the Museum of Tomorrow",
+   "summary": "",
+   "original": "Festival de Verão do Rio estreia com show de Alok no Museu do Amanhã",
+   "source": "ZM Notícias",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXh1N056TVFVWlZWeEpNcWFtaHlmLXhwYjRMVW5QNDl3a1VmdnpWOWt0R1VWdTljYkJIMko0U0VxaXBHNi1Sc1UwTGxZMUxfdVRvaFFKc2xRY2ljREQ1YUNSRFpNTW4tdkwzczlfdllfeHUteEV1LVZQZkZFaEJVcGlzdF8xXzF5NDRBNjItbDMwNDVUVFNEQTJNNTJsUENj?oc=5",
+   "when": "2027-01-01T23:53:46+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 19
+   "also": 1
+  },
+  {
+   "id": "nad61f8fef",
+   "title": "Rio Carnival Expo in Samba City this weekend: Saturday (2) until 20h, Sunday (3) until 18h; shows stays until 26 January",
+   "summary": "",
+   "original": "Rio Carnaval Expo na Cidade do Samba neste fim de semana: sábado (2) até 20h, domingo (3) até 18h; mostra fica até 26 de janeiro",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEJLby0tVzkwZGFiZjJicVFvQXNrVFliMkVnUV9NWk1jcGJucUJlQ0FCdWZVWmlLVlhFQjYxWXM2OU0tYXdRQl9kNENBbWxna2VVNm9TREYyc2Z4ZEw0LWNZc3hOLUxHZDA1RDFpTHdlWWstRnVTME9GNThJXzg4cjVkc0thZmVyOUlyRzhjQ0VKcGNocUZYQUtra3E4X2M4SDVaMS1QYld0QmVodXN4U29LTS1FblY3blZJ?oc=5",
+   "when": "2027-01-01T23:44:22+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n467bbe56b",
+   "title": "Tree Rio has Rio Carnival Show with homage to Viradouro on Sunday (3), last day of free concerts in Lagoa",
+   "summary": "",
+   "original": "Árvore do Rio tem Rio Carnaval Show com homenagem à Viradouro no domingo (3), último dia de shows grátis na Lagoa",
+   "source": "ABIH-RJ",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ2tLcGVWWjVuT0VHYUswRTgyUTFSQ2ItM2U0YTlEQVpMTzhfczdOenllQnowZDlHXzA0QVdXXzlmUm5qdUlDanc0ZWdXWGRocW9FR3BKRkFLOVl1cUZ4T0V1U0JXT3o5SF9WNWdEakNVdjlFMHFHckI4a3phSlJETXRrN0RKS0c2Vmg1a3Z4Ym41amVsdy1nVmxremU1VnRLN09ueG1rY1hxajhfVFljWDcxWVFBVzZJZkhrLQ?oc=5",
+   "when": "2027-01-01T23:27:33+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "lagoa-gavea"
+   ],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n6e92952e3",
+   "title": "Video: tourists are robbed by armed criminal near the Maracanã",
+   "summary": "",
+   "original": "Vídeo: turistas são assaltadas por criminoso armado perto do Maracanã",
+   "source": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQjdyQTNDOTlGZW42VVJoaDN5UElxdllGZmpLcXM1YmlZWXlVODUwcXRGSlFZWEdHb3lRLTF2TzBYV19YcDhqZ1d5VVVqVTBhcDlzaXZWMXhZNFV4UUZTR09JOTNBaDdna09zUGl2X19kTUNTdmNRRmJTS2dQS1JrZzc4b1d1a2dwdXBuNkJITkxVdXpUZU1kOEhrdmFWQ21yaFlET01MbVYzWVZsS2J1OGVsYXRqaEpXWC1QYklqMV9vcGwyX2fSAcsBQVVfeXFMT3pfMHZZTTJQTmNKaHBZTzMxYXFSRXQ3RjRncmplUlh3RTgwYlQ0bm9CVy1ndG9ibTZxOERwX2tOTzhzdGpqcHNXeTJTT1htVW84RmZKZ044UXVmQ2dJbUk2Yk5EeENOOHl6c28yNUlUQkNyaVhPdmVJeUcyZGlNRnNKcFlRNE16RDR6Mkd6Sjc0OFozenBzRFM4d3RoN3BhSXFSczBFekcxNkVmdlp6UTJNX3g0enhvLUt3OHZyRzRUM1ZBQklocF9DSTQ?oc=5",
+   "when": "2027-01-01T23:08:48+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "maracana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nefedb4457",
+   "title": "Storm causes destruction in cities of the State of Rio and Espírito Santo",
+   "summary": "",
+   "original": "Temporal provoca destruição em cidades do Estado do Rio e do Espírito Santo",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMDFDeUpRMUc3SWEtQmRRZjJzZkdLeGhlZ05NWENGMm9OdnN5YnJYSFdjVUhVNGJaOGV2MlkzVGZGRXlFdDFzLVpWQXpacXQtM05qdEp4SlZDYl9kYjZkVEV1aDkxaVM0UTBNaHBhOFZLODYxZkp2WUNHaFJWQXFzcTlnd21qTDR3SGt4bXk3Z0Niam5ZU1ZXT0xNOTJpbXZxeGFyTTZ3?oc=5",
+   "when": "2027-01-01T22:57:22+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n5d085756e",
+   "title": "Fiocruz warns of heat risks and lack of energy in Rio",
+   "summary": "",
+   "original": "Fiocruz alerta para riscos do calor e da falta de energia no Rio",
+   "source": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ1pOUXBmTVhpaXppSmhISFdEWWFaQlJFZXN3b1Q5VFdqSFpjUTB1OGJNWmdNME5sUFpNN0JwTmppR0c4dDBXUW8tbVRJbFRrQVI5YVB6ZmdULTVoZndpN0oydFBOOXFWQmhNb1FENjdndGx0ZU4wdTZKeHNDc0VTaWdoWnktbUY5d3BqYVBROXNYYXdEaENOak5SVUZsRlF6RC0zcUxKT1FTUmppNm85VHZDRDNkU09jcTlORmExUjIxYzJkTER4S0ZaSzdhUWZMUFpnd2d3?oc=5",
+   "when": "2027-01-01T22:57:00+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n138eab835",
+   "title": "New Year's Eve party 2027: About 7,000 people attended a party at the Rio Branco Centro, says city hall",
+   "summary": "",
+   "original": "Réveillon 2027: Cerca de 7 mil pessoas participaram de festa no Centro de Rio Branco, diz prefeitura",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOclZBVnlvdU8tenI0UzZkekF1aV9PT0p3dXQ5Wjl6bF8wdkJoSEwtS0tVOTZjY1lGQThWSm8zRlhwbVNvRTJTRndyWERfTkxrdDJSdmdaV19lSzdnaXlLN0ZtakFrTXJKWTZyRXEtYTBWeU1LdXhkOEVocXJSQlphU1A4NzRKWExHSEdjWm8tSHRMcmdlZldjTWFiYkpYWU5aV3NTeUQ4X2RuckxlaHh4RjZEQW9nT2tUc0NXcmNxOGhzY2ROOERWYVhtUXUzNmtCNTRtOFczWDFtM1IwUEhkQjhuSXBPemc?oc=5",
+   "when": "2027-01-01T22:51:34+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "centro-lapa"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n8cd3c90d1",
+   "title": "Events at the New Year's party: police records fall 37% at the turn of the year in Rio",
+   "summary": "",
+   "original": "Ocorrências no Réveillon: registros policiais caem 37% na virada do ano no Rio",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nQnV1UmFxRHZhUFNtdFVIcFNfVnV2YnBNdFhKTU5waWMteVVEQW1LeEVZVGFfcGR4bVluUGV6STg1cno3a2RtZ2ZUYlhyTnN0XzI4cmlZSUVrcTZ0MUd1Rnd1TWtBWHRrV1NvTHlsLWRabE9mTzMw?oc=5",
+   "when": "2027-01-01T22:43:22+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "n1275b1892",
+   "title": "Ultralight falls on the Tapajós Rio near Juá Beach in Santarém",
+   "summary": "",
+   "original": "Ultraleve cai no Rio Tapajós próximo à Praia do Juá em Santarém",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMWJtRFlpNVp3UW02NGVpNUNRWTVEUVRvZkM2YjY4WDhYaUZ2T2dnbmlzVXctRFBhRGJyeEQxWTEtSEtOVEdRN3hZdTA4by14SzBHc1phQTVIM1cxUTV4R2Nkbl9BdldzblVUSHg2dW5FVHVoS2lzaG1PaUdZbVhzS1ZURUJVRE9iazMzX0dnWl9WVkY4SFVjYl94ZC10V3JwM25QQzRhc3VGd2RBbV9ldXNaTEtsSDJKSjdBb25zWkxidWhLV05j0gHWAUFVX3lxTE1QS2cwYjF4b21zQ1RPU2VSMk1hcnNnVUkwdFZKU1laWkxYdjM0NWgtV3U2bUIycmxOWVBXZERMd0tsQW5maGo2dFo1R3hMcTVzVEE4OUc2WXRqd08yTXpsSDdpcVcyM0FqamVIS0ZmRXB4OVNDVjZ1WHAyWWtYdmlyWFlpYkxEZEJzQkZXajlvOEJjbjUwNlAyUmowaTBuZmJiakh1MjZPOWRScGo4d3E4RDVBS0ZUV2hxdTI2WklDTS1sQ1BWV3UtZUpsbDQ3V3BMS2tSX2c?oc=5",
+   "when": "2027-01-01T22:01:03+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n43a9ffac5",
+   "title": "New Year's party in RJ had 81 rescues on beaches",
+   "summary": "",
+   "original": "Réveillon no RJ teve 81 resgates em praias",
+   "source": "Diário do Centro do Mundo",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR29IZVNqejFzekpGMGMxX2J6YVN0bGhiZUt1LVowUGVqYjZMb0RGZDdjOFFRcTZ0OXkzdGZkWHMxODFwQU9wOVNqTnhfcU83TTNJSHJkR3Y4Nl94VDMxWWF6SUN5allsMS05Z1BsV1lqWjhMT1I1MVAwUEt6YUVfdXcyZW1lWGpxblpOVnpJaEx4c1RfZTM3Q3dR?oc=5",
+   "when": "2027-01-01T21:57:33+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
+   "id": "nfdcdf640b",
+   "title": "Man arrested by guards after cell phone theft in Copacabana",
+   "summary": "",
+   "original": "Homem é preso por guardas depois de furto de celular em Copacabana",
+   "source": "O Dia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbEVOVmFfeWxWSlRHb2VDc0Z2VnpSOUl0aHJuOHJ6OW5MLWFDNl8zSExQSF9kcHlRNWsyMkh4aWVPd1Ria0lHRXRFVEtvR1FJdzFMSERxX2dMc3hmdjZxcEpuTUZfb3MzdTl1RG9yU2lnRFJtYTl1bGNVaEU5Skl0RTR5cU1UaU1XRUVFN0w3XzM3TWx6VWdYeWM2UFNSZzYydVpCbU1fWGQ1VHVyWlBJRWVoZnoxbWRZM1YteHhsWlF4aFnSAcgBQVVfeXFMTXFXLTdaU3ZRMzdTU183dEN4YmY4TndpREVKajRSWmV1Q0U0UF9YRE1OZndyN19BZlItRUt1eDNfY0pHNWhETThEUmpTTjMtY3ZldG5ldzlydlBRWldxa0FWOWZFQ1hCV25yYmtOZDNTckpBZHVFVmxXUnpSMWVyVW43SHVuMURMVl9ha1pNejR4bVZmV3MxekJ4M3hoU1RnbmJCcFdMNk95TmtiNGpaTl96QmgyRVFlZUtrTjNraV9CQWVWcDZENmU?oc=5",
+   "when": "2027-01-01T21:22:37+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n2520cb544",
+   "title": "Hijacking cables leaves areas of Copacabana and Helm without electric power",
+   "summary": "",
+   "original": "Furto de cabos deixa áreas de Copacabana e Leme sem energia elétrica",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDBjWXB3VGRMZkYxZEtEaHhYd1dEWGpZNUMwUmt0YVhPUXBDMVA3dlBsdXNrVmJ3ekx0T0V6b0otZW81S281dUE4NTAwbEJYQWI5bTNvdlhiN0FuVlU4UVFlT3dDOFhvaGFES1JiMG9OZEhRc1IwZDVrZUhHSjdWTlVGdVpOQTJuQjE5RkUyeTNnVjZULW1SX2VLbHE?oc=5",
+   "when": "2027-01-01T20:53:53+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
   },
   {
    "id": "nb60f203d5",
@@ -32,6 +271,53 @@
    "also": 0
   },
   {
+   "id": "n7163a81a0",
+   "title": "Healthcare stations in Copacabana serve almost 700 people at the New Year's party",
+   "summary": "",
+   "original": "Postos de saúde em Copacabana atendem quase 700 pessoas no Réveillon",
+   "source": "MRNews",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNEtuOUxKUV9uaFhGeUY1X3JnQS14bmtBTDVkQ1VESHd2OElQNjYyZlBRaXdUNzhXMXh2MXd2VGNZLWl1VVJkd3d5M25LMFljdzI2TDZBVEJFdnBxRGVIRTVEb2pLbVJBTFNwLVp5TmVnaGNfbXV6bTRJMEplUzFkekhZeUdQeWZQdmpNaFNuWnh4WERSbjQwZXM1eFZzb0loYzQ5ZHJDeUJ2VzhuVDJVbm13?oc=5",
+   "when": "2027-01-01T20:09:14+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "copacabana"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "nad8acf51b",
+   "title": "Weekend in Rio: heat continues, extreme UV and isolated blows at the end of the day",
+   "summary": "",
+   "original": "Fim de semana no Rio: calor continua, UV extremo e pancadas isoladas no fim do dia",
+   "source": "Sopa Cultural",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tQjVtUkNQN2s5WUFOa0VxUHFPRkhYMXZOdTJRM1BPVVhfMEJnX3owX3cwZXU2OXBxTElaOHQ5MC1TZlJEOG9TZzlrcy1VOV9oV3JmLXA4X3JobFh4VU5USjZUZTg2aThKWTlfQ3NZVEtSMnh6?oc=5",
+   "when": "2027-01-01T20:05:38+00:00",
+   "tone": "caution",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 0
+  },
+  {
+   "id": "n360d9eb7f",
+   "title": "Rio party of New Year 2027 gathers 5 million people and record mark",
+   "summary": "",
+   "original": "Rio Réveillon 2027 reúne 5 milhões de pessoas e marca recorde | Diário do Grande ABC - Notícias e informações",
+   "source": "Diário do Grande ABC",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWl4cEhjcTRIaE5yeXp0RVBidTB3TzI4SHZrWlZvNWZEcm9VQVpLUVEyYTd1Y0hId3M1bk9fcl9mU25IZC1kME1uVGF0cUE0eXZRRm9nU19acVVVV3JZN3dnTGVzbmdXTlZnRkp4UEhIUHZ0SDkxMVBQUFNwcEhJRVRDZEFVTEctMlQ4aHBQRFdVZnpheFBiZElGUnhzN2tLVkNrMw?oc=5",
+   "when": "2027-01-01T20:04:00+00:00",
+   "tone": "good",
+   "grave": false,
+   "crime": false,
+   "areas": [],
+   "translated": true,
+   "also": 1
+  },
+  {
    "id": "n35d5293f2",
    "title": "Rio de Janeiro records 81 rescues at sea during the New Year's party",
    "summary": "",
@@ -47,123 +333,25 @@
    "also": 0
   },
   {
-   "id": "nefa6e8dc7",
-   "title": "Copacabana's mega New Year's party welcomes people from the four corners of the planet",
+   "id": "naaf46995c",
+   "title": "New Year's party in Rio de Janeiro attracts 5 million people on the edge of the city",
    "summary": "",
-   "original": "O mega Réveillon de Copacabana receba gente dos quatro cantos do planeta",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQekZ0N2RIR3Fzd1ZZTHlrWGhQT1lIQkRVbmE3X1FyeFpjTU5DMUsxclN4TEhBTlM4dVYyX2x5M1RSOGNQQ25rTWpna1J2d1kxdmM0d2ZudGlOT3hwNS1CR29EdnprRm9naXhaQTY4N1I5eWxBNFFqS0FrUjNyTFNfTWpJcjV0TWgtZnl0cG5GTk5oTkUzcTFvRmFXSzNkVXRXNnc1cTdSaU5CZk15bldMVHdSZG5zRWUteGRhUjhYY3FZR2lYcEhhS1c2b056Q2pwN2fSAeABQVVfeXFMTzdFTHd2RUlrSnBhaVBJeUJmOEU2OEVaTjVRUWdpYXMxanNreHpvaHZRallaZVdFcFhNZUpmTUpYdlctMkdUVmk2Nm5VRDZ2Zks1N0hDUDBwWURkMTJUZlRhVHJOZ1YtRTdRZy1QZ040NS11MXIyY0ZBMHdEWXBTZ2U1ZVJremNLWDZMY0g2U1RCQ3dkcjR0WVlJVWFSdkJSV18xb2xFOGpEN0J4RHZ3cUdOV19zUmEzeDRLd25fa203OG16ZjBRTmM3ZkpaRUtzUHFoOW02WnFtYWx3c3NOY3I?oc=5",
-   "when": "2027-01-01T18:28:29+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nce28f6ca2",
-   "title": "Engov After in Ipanema: brand distributes drink on the beach",
-   "summary": "",
-   "original": "Engov After em Ipanema: marca distribui bebida na praia",
-   "source": "Live Marketing News",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHZvaWcwenRuRVJ2elJyYXoxM1NNY2VkV1lVYWx0c0FWUGFLVW81dmxGUTlIRzh5a2doLTZaTWxpOTdEVzlMZ3NQQ0Vtcl9KQTVzZ2ZjRXFaU1lNSURKbmJPcUZhVUNHWmVLQjk2Nm5CZ3pnaDU1czVudmI5QW9BZ3FKQWFicE9RRy1N?oc=5",
-   "when": "2027-01-01T18:25:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "ipanema-leblon"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n0a02883b2",
-   "title": "New Year's party in RJ ends with 87 police occurrences and 81 rescues at sea",
-   "summary": "",
-   "original": "Réveillon no RJ termina com 87 ocorrências policiais e 81 resgates no mar",
-   "source": "UOL Notícias",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVUyaEtQakgweHUtc3BLN1k4bG83U3plc1lWeTQtdnZZTGhNY0poNTNEU0VQSzF2cW9qdXAtbGRRMjk3VUFQaWt1Nl85T2ZUdEJlanpNVlY3bWhxQmlaRHotNmJFSWtJRFRweEFWMndleFFKdEpfMVJmOTZITGtKN054S1dzN25Ka19XRnJTbTVvOXBMNDlkZ29iSUlCaE5iakRGTnotZ1lLQlJ1X1RfOXgyNHVDWFM0T1R1cUNfV3RjS1prYVFEYjVFRF9RS3RnMWVTT2VOZw?oc=5",
-   "when": "2027-01-01T18:18:44+00:00",
+   "original": "Réveillon no Rio de Janeiro atrai 5 milhões de pessoas na orla da cidade",
+   "source": "Metrô News Jornal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2diWkN6bWdBd0l4SnZ5Y3R4YVZvMlliSmtwWThUdjIxd0pEbW5TcVhHX1Rxcl94QnFQbEtWRDVmQlJHNG01Nks0a29FeHBSbUhtTXE2SUN5cVdtMllqLTJySkJwTDNLYXVUekJzTDJSamZ3a1hsMFpfWXlzbVc5Y1hyUy1EZWlCVV9sYVJPbGlDYVJUcnl0RGVGZmVLalU?oc=5",
+   "when": "2027-01-01T19:03:00+00:00",
    "tone": "good",
    "grave": false,
    "crime": false,
    "areas": [],
    "translated": true,
-   "also": 0
+   "also": 3
   },
   {
-   "id": "n31c0f4940",
-   "title": "Fiocruz alerts to high power failure in Rio de Janeiro during heat",
+   "id": "n74d8d17e7",
+   "title": "Civil Defense issues severe warning of heavy rains in Rio de Janeiro; see cities",
    "summary": "",
-   "original": "Fiocruz alerta para alta nas falhas de energia no Rio de Janeiro durante calor",
-   "source": "conexaoes.com.br",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT19OSkl3akVweVNSeEEwdktycTVrU2FILVlYc1ZPX0l5UFhaX3pqMzFWc3BXZlNhVkp0VEs1X1haZWZWVlhfUWctQUFRcC1uNFRVWlhmVXJ2djA5VVpITGg1bU5naUszMGZ2M2JfLVVCd2RZRnBRd0wtWmQ3Snd5RDRvV2U1b3pCTmxodlBfOWJQaDFVSWdMQzhPLVFJSUtZeDd6bkUzUFhFZnlNYkI2eWh0b0Vrdw?oc=5",
-   "when": "2027-01-01T17:28:00+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "nce4b47034",
-   "title": "Comlurb collects 1,250 tons of garbage at the New Year's party in Copacabana",
-   "summary": "",
-   "original": "Comlurb recolhe 1.250 toneladas de lixo no réveillon em Copacabana",
-   "source": "Rede MRio",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXJQLWoyUTJ4TXBqVWZVZWg0c2g3bjRLUnZscFhORlpibnl3R29jYzJKalhVLVgwRWR0SkxiSlF1cDBsYU1pM0d5bDMyX2lWaXdDbDVwOUZOSXhVdEt0b3BJZk9FYkNzNjZ3Uk13VTNyLWcteWROR2RiMl9JN3lyMDFWb1JfMXRMQk82Nms3RXFRQVYwM3c?oc=5",
-   "when": "2027-01-01T17:18:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 5
-  },
-  {
-   "id": "nbb55952e5",
-   "title": "New Year's party in Copacabana has show with 2,027 drones; watch",
-   "summary": "",
-   "original": "Réveillon em Copacabana tem show com 2.027 drones; assista",
-   "source": "Poder360",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaTBSWFFzN3c4RC1wVFE2R2xYWUtrSVJ0OWtLWE5Eb3BQN2QtV0ZZb29INHpjektCZWFtWkg1UF9XVjZac0dGMUhreHRtaE9aVS1kQTFLUUlDRUdHUVFzekNnYWFmd29wY0hVanA0Uk9pSWFMLTJYZEVheFVIaHVEZHhiV3ZGandJNDlTSnV5dE5JWWdOWHJjNFBNak9UZw?oc=5",
-   "when": "2027-01-01T17:12:06+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 9
-  },
-  {
-   "id": "na501f1ac4",
-   "title": "Ivete Sangalo and Babado New animate Rio Summer Festival this Saturday (2)",
-   "summary": "",
-   "original": "Ivete Sangalo e Babado Novo animam Festival de Verão do Rio neste sábado (2)",
-   "source": "Radio Quarteto",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREk1Um85cTl4UWZCWFlhY0Q3bWlkXzhyaHgzNU4ydENtZ1lqd2hUSkR3YXhiNmV1U1l5WEMxa20tQUlrZk1lQ21lbUJVdU5iWkVlN2tsOTM0emdBTERUbVBQeExKdHlLVTdqb2M1NEl4c1VpWTR2VVM0b3RaMUswR0tiZjltZy1vZVhEMHlvdmFrZk9qV2pkRU9kaG9leUItX1lmaEtqR29oUDFsWGxRQzBnaVZZc3VHd2d6ZDJn?oc=5",
-   "when": "2027-01-01T16:53:36+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n47cd195c7",
-   "title": "Civil Defense issues severe warning of intense rains in Mosque (RJ)",
-   "summary": "",
-   "original": "Defesa Civil emite alerta severo de chuvas intensas em Mesquita (RJ)",
+   "original": "Defesa Civil emite alerta severo de chuvas intensas no Rio de Janeiro; veja as cidades",
    "source": "Jovem Pan",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEN6LXNfOG9VUWh6X2wxby1GeTg5YUdLVmgzVVAzaUFMMnltTmdjcHdZcHRULVhvZDJ5MEViVExSbEM5allhcVV4OWU1em56U3NMM0YyX0FCWWxrQllrTkNHY2xuLV9WWWQtQ2xNV0FJUnZwT0hJcE1ZUGpBekdKOHBpNlFkbTVTaDd0X3g2djBiel9IRFpsRA?oc=5",
    "when": "2027-01-01T16:47:08+00:00",
@@ -190,85 +378,6 @@
    ],
    "translated": true,
    "also": 0
-  },
-  {
-   "id": "nf182e01a9",
-   "title": "Copacabana New Year's party will have 35 generators to keep stages running",
-   "summary": "",
-   "original": "Réveillon de Copacabana terá 35 geradores para manter palcos em funcionamento",
-   "source": "Tribuna do Sertão",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONGdLNEE3NEJuZzBpbXNyejFXQXItalhTTE9MMmJDWUotdmpSdy1kQ29VZ2hjcEV6VGV5ZnJaYjJyZnUxeFFVUExRLVl2OWlUNGNXUlRPb1RvTTRTMncybVkwb0lmbGpZOUtieWJJNHJxajFNVlh5R1RqaE0yclp2em5vQlgydWlzMUFSRW04Q2NoZ0dJWWh3OEJzYUN2MHVBUkZvSzJXWExNS3UyVUkzY2xYWWR2Ui11RWhtMTYzV3NiYTdmYzFpZUZheFp6cDR1MGZMbW1GWm96dw?oc=5",
-   "when": "2027-01-01T16:21:05+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n68ce6bd76",
-   "title": "New Year's party in Rio de Janeiro attracts millions in celebrations at Copacabana Beach",
-   "summary": "",
-   "original": "Réveillon no Rio de Janeiro atrai milhões em celebrações na Praia de Copacabana",
-   "source": "Metrô News Jornal",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGFVM2hJWHFuUGxuYmlhZ1lPV2FPX2xMb09OWEpKVm9fa2hrWFZWSk1VaDB3MTFiUUlLcFMxWWtTdjh4MWMwU3hTVFBBWE5MdFU5MzVWQUJCYnBNeUdXV3ZiZEpvMldTOFNUZDh1cDJpdDh2cExaWEdKdXpXZTVCOVFaNjV1MXdmZzM2NHB5NHRpcERIVHlkNkVOMUdYb1hXYVhTeVRTVi0?oc=5",
-   "when": "2027-01-01T16:04:00+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 3
-  },
-  {
-   "id": "n2fa695581",
-   "title": "‘Oscar do Turismo’: Rio de Janeiro is elected best South American beach destination",
-   "summary": "",
-   "original": "‘Oscar do Turismo’: Rio de Janeiro é eleito melhor destino sul-americano de praia",
-   "source": "AJN1",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQanpfMXhZcnFBelhIaWt5ejVPVVVDR3g0empPWTBvcy1rSUx3Vk82R2tYQUJjYlByXzZqbXdyQldsb25SQ0lzcU1aMXlhVFBNb2pWR3hKLU5fVGd6NWd4YmEyQkgzSEJkMEtKamxGZDNQd2h6MjctR0w5VVphNnE4M0Q4ZkJPV1NRdHpDNkZiZ0dJc1ZZNVoyRndPYk44NEF2?oc=5",
-   "when": "2027-01-01T15:18:36+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n3a4fb37f7",
-   "title": "It's already carnival! Get to know the plots of the 12 schools of the Rio de Janeiro Special Group",
-   "summary": "",
-   "original": "Já é carnaval! Conheça os enredos das 12 escolas do Grupo Especial do Rio de Janeiro",
-   "source": "Gshow",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOckZPQUk4VElwal9WSlVBNXBocWpVa3JQWXFyYnhTdnpySDFHek85TU5RRG4yQzZVVlFPMTFFMFZKRzV3a0RVZGNoREZPWmVYNjNZZk9ublhBNnNvaTN6NmhVbTU0czF1V3pCQ0hYOXoxbWUwWWs3SU1yckQ2RFQwdGxEWXhBRXhGbktIQV9zeXJsTHlSVi1uUDFiNC1GYmJqa2RZSWNFbFlzalI3ZE5sb1ZWZzZLQnBNZTEtbDdyczhnanlYWGlnNmZ1WlpxaWdZ0gHfAUFVX3lxTFBLVXFVUVZFeDhqcjJjSnN1cjZqa0UwRGlDNFhvNGhiM3ZOUWhGaDNzV1FsV21WVl9ldnR2TzgwUUFCd2MwQm1DV2pESkFRempEaFJHOHlmMkFnZ2VVQzlISVgwSnBJSFloZXg2cUowMmlPX2FKc0JVdnZHQnp4aFNXOHJKSUZzLTdQNFhxVEVCTDE2a21YU0h2NjctdEFaRVFsdXY0ZmtCWDIxY05lUmJubC1ELXlWZmUzQzl0UnptbkRDM3p1dTIzUk81YXlaUmp3STNJeGFKdWF0M2w1R0k?oc=5",
-   "when": "2027-01-01T15:14:40+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n9acc83391",
-   "title": "Wing delta loses altitude, reaches tree and falls on beach in Rio de Janeiro; occupants leave unharmed",
-   "summary": "",
-   "original": "Asa delta perde altitude, atinge árvore e cai em praia no Rio de Janeiro; ocupantes saem ilesos",
-   "source": "R7",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSEFmWjczaWpXZm1ZeWgtUTNYRm80YVJyWWFaMDhtaGhyWTlfY2VnOVhTLXh1aU5PUm45VUdGeVI4QVNjUG5Pc1BWcGZ4UDZBOFpzWHJtLWk0MDBJcWoxWC1Nc2REeXJWcmE2M21BTGJIMVRFRG5tWmxLdUJuX25VMWwzeEtfa0NLQThMU2l3LXdrYzNsRW9LejY1MHd4Z2hPVWw2YW5TX0hGRXdGc3dENE1aZ2pYNEpCeF9WdVluT1ByRVB3VzNES00zWTZlMlJWNFdGUThDVXh2LTQ?oc=5",
-   "when": "2027-01-01T15:10:44+00:00",
-   "tone": "good",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
   },
   {
    "id": "nd055dea5e",
@@ -301,6 +410,23 @@
    "also": 0
   },
   {
+   "id": "n5b9d66b00",
+   "title": "Motorcycle theft in Urca: man arrested red-handed trying to take the motorcycle of a Military Police",
+   "summary": "",
+   "original": "Furto de motocicletas na Urca: homem é preso em flagrante ao tentar levar a moto de um PM",
+   "source": "Diário da Guanabara",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vYXdlVzFhQnRYUTQ1Y0YydmQ5cWNUb0JnbFBaN2FqeWY0eDBKNXJaV0NDeU5mS2pWZjc2YkRFM3FCUlFCRVAzN2VkdmlaUXFBR2VfdFZKZFA4MHpvYWpDd0FLc2d3VktZNXZKdGphTEVpM3ZnZ3c?oc=5",
+   "when": "2027-01-01T13:27:04+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": true,
+   "areas": [
+    "botafogo-urca"
+   ],
+   "translated": true,
+   "also": 0
+  },
+  {
    "id": "nea3efbc81",
    "title": "Rio: forecast of 34°C and rain on January 1",
    "summary": "",
@@ -314,85 +440,6 @@
    "areas": [],
    "translated": true,
    "also": 3
-  },
-  {
-   "id": "n2520cb544",
-   "title": "Hijacking cables leaves areas of Copacabana and Helm without electric power",
-   "summary": "",
-   "original": "Furto de cabos deixa áreas de Copacabana e Leme sem energia elétrica",
-   "source": "Diário da Guanabara",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDBjWXB3VGRMZkYxZEtEaHhYd1dEWGpZNUMwUmt0YVhPUXBDMVA3dlBsdXNrVmJ3ekx0T0V6b0otZW81S281dUE4NTAwbEJYQWI5bTNvdlhiN0FuVlU4UVFlT3dDOFhvaGFES1JiMG9OZEhRc1IwZDVrZUhHSjdWTlVGdVpOQTJuQjE5RkUyeTNnVjZULW1SX2VLbHE?oc=5",
-   "when": "2027-01-01T09:49:02+00:00",
-   "tone": "bad",
-   "grave": false,
-   "crime": true,
-   "areas": [
-    "copacabana"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "na05570c4d",
-   "title": "São Pedro da Aldeia today (1o): Gospel night for free at Praia do Centro from 19h, with Samuel Eleotério at 22h",
-   "summary": "",
-   "original": "São Pedro da Aldeia hoje (1º): noite gospel de graça na Praia do Centro a partir das 19h, com Samuel Eleotério às 22h",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONHIweVJ0MFZleUNhdWZVUURnWVJybGdsMXAwTUUxNVNOb0RPNEdsMGVzbGhiNXJURnV2bURoUUZvcDJGVmVGNExRZmljRm5jOWFPdzE5ZWhzUGNfSnBTeS1PYWMwTjZuLS1zbEdEVzRWczMyZlc5UWlUYjBzZS1vczJ3VmN1a1JfaDRaX09zWkJDXzZKSGEyWDBKcTFHU1pjWGlTcGljRGhIdUpiU2pNbFE3RElfT3kxYmJKMkQyM21adw?oc=5",
-   "when": "2027-01-01T07:29:22+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [
-    "centro-lapa"
-   ],
-   "translated": true,
-   "also": 0
-  },
-  {
-   "id": "n86d39226b",
-   "title": "Weather forecast today for Rio Fortuna (SC): Sun with rising clouds and showers in the late morning and afternoon; at night, storm",
-   "summary": "",
-   "original": "Previsão do tempo hoje para Rio Fortuna (SC): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
-   "source": "G1",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVGxjSDdpalp2clBUV3NZNnF3LUFBU1pNQmJYR1RqWlg2WkZ6MzJiSzZaUmw1SUJrRDZOMHJuQnJ3djJXM3N0MXUyLXFDTUR0UzZReHFHRUtKOEMtbDZNd1JjUkp2aW1WajhxQ0lSc3ZmR0hIMGdEQ1phcU9uYjdzRVRPVVZINXNwSldNNFN5dDh4Y2RtWUwzZS1sMWliM1NZck01YU1ORjE2NG5TNVgxT291eTdDUFVKZUJ6bWo4eVNBM0lmclpfbGxUSEVMbFk2QVpqVnlUZjRPWTBtQzJWRVRVOTBDc2RrbXVqR2NJZXM3T3gyX0hLaDNPeGJDNTBqSExHVE41R0daYVg3X3RKdG5BRGN4b0dtUHVUbWcwS1loZHVpbkZLR0owVXFERTJUVnl3SVQ4a2_SAccCQVVfeXFMTWVXM245aHQ3eWpNbzVVVzk1WkFBQU1EQ0hnVGQ0WkU0NmplXzdpZ2I4ZzMyYkUtd0NWaGJ2VzlObWZmYmRYaUxta3lBZUhjQW9EYk5McVFDbFMwSFk5anUxUlB4ektra3Q0TlRSazFUeWdxQXVyNFhoMXBoc3hTMVctX25rR3AybnpJTVdiZk5jSjVkY1BEVzZPWkNLOGc4aU5qU2FnNTBRbmVUYS1aQmxLRG5DRlVydHlSRUlaSXZUT3BLVFNTcnNwWkpMdi1DUzAzc29MdGNLSnJXbDdFUVJZd2lwbEdVTE5wa3AtMFFGdFF5Yzh0NkRwSEdSRmJuVW8tbWIxdWVVVlhMelZIR1R4U0lQc2NCeDh1QVpoSWtsR3JsVUdDNlhjTzNjNm1YRVZHQUNXOHA2enBydS1YVXBKSXVhT1hF?oc=5",
-   "when": "2027-01-01T05:16:37+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 11
-  },
-  {
-   "id": "n9a285c410",
-   "title": "Foreign tourist can register online in English and Spanish in Rio; see step by step",
-   "summary": "",
-   "original": "Turista estrangeiro pode registrar ocorrência pela internet em inglês e espanhol no Rio; veja o passo a passo",
-   "source": "ABIH-RJ",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmpGS2hDeXoyR1VoU1hSU3JCbUlHbTJ6dGhJU3Vkd3hQazFGelI4bTRQb3Rnb2MwR3FJcHVjNTg2WW0zZFBlb01YUXB2WFhXaXplVmJKMmpTZXQ3MmZKNE5ldXJEeFFJR21IbmZEN1dibUNsQ0pPdnowUmhha3dHRXlaV1VlMnltNEFUdjYtandyQ2E0QzdhTDhyOWlpQQ?oc=5",
-   "when": "2026-12-31T20:55:15+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 1
-  },
-  {
-   "id": "n768dd002b",
-   "title": "Rio de Janeiro extends police assistance to foreign tourists",
-   "summary": "",
-   "original": "Rio de Janeiro amplia atendimento policial a turistas estrangeiros",
-   "source": "Brasilturis",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXljbnBxbFJCdF8wemtseHdPOVE0a3FsWjBXSGIwb2ZiVEpraXZIYklCeUZUaWZMeGdTTUJzZ0Z4M1M1dHRLZFVIQnh0QktFZjJSMExlbUd3a0M4NXBWczdCN3VsYXdYeld2Mjh2RVh6djRDU194WXRWVndUZHpCTXhYODJxX3gyLThrNkE3eWJNZ2hsTWwtNVU1aUNUYVA1Z0NKdHNoX3Q?oc=5",
-   "when": "2026-12-31T20:30:58+00:00",
-   "tone": "caution",
-   "grave": false,
-   "crime": false,
-   "areas": [],
-   "translated": true,
-   "also": 0
   },
   {
    "id": "n5a177a132",
@@ -422,7 +469,7 @@
    "crime": true,
    "areas": [],
    "translated": true,
-   "also": 4
+   "also": 3
   },
   {
    "id": "n4287f4902",
@@ -474,8 +521,25 @@
    ],
    "translated": true,
    "also": 1
+  },
+  {
+   "id": "nb25a00851",
+   "title": "Departure for the New Year's party has an accident on the Rio-Niterói Bridge and congestion since Galeão (Rio's international airport)",
+   "summary": "",
+   "original": "Saída para o Réveillon tem acidente na Ponte Rio-Niterói e congestionamento desde o Galeão",
+   "source": "Cidade de Niterói",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYXYzY3pETjhSbmhhalVjanI2dkJEckFhVmctMGJ4MDBpSFlRQ1RsSmlXbExSQlZMUlhfY1RnY0hSR2JZUncwNVpUVDJuUEZMR3BMck0tM3pQZlJRQWc0R2poWC1uRm1pU2VHZGE2WEVBMG1jS2NoZHNhVUJ4dllUdDNqem1EQTZaWEprTnhNajV2SXJjTElQbWxqR2VyckNrNzVqUXo3OTNxN1UzQlk3S2NtTWstc21HdTdOdHZFVUVFeWx6UTJR?oc=5",
+   "when": "2026-12-30T10:54:04+00:00",
+   "tone": "bad",
+   "grave": false,
+   "crime": false,
+   "areas": [
+    "galeao"
+   ],
+   "translated": true,
+   "also": 0
   }
  ],
- "untranslatable": 0,
+ "untranslatable": 1,
  "errors": []
 }

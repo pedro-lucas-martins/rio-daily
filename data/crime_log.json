@@ -140,11 +140,32 @@
   ],
   "title": "enterro de inspetor da policia penal morto na linha amarela sera nesta segunda"
  },
+ "5b9d66b00a": {
+  "when": "2027-01-01T13:27:04+00:00",
+  "areas": [
+   "botafogo-urca"
+  ],
+  "title": "furto de motocicletas na urca homem e preso em flagrante ao tentar levar a moto de um pm"
+ },
  "2520cb5446": {
-  "when": "2027-01-01T09:49:02+00:00",
+  "when": "2027-01-01T20:53:53+00:00",
   "areas": [
    "copacabana"
   ],
   "title": "furto de cabos deixa areas de copacabana e leme sem energia eletrica"
+ },
+ "fdcdf640b7": {
+  "when": "2027-01-01T21:22:37+00:00",
+  "areas": [
+   "copacabana"
+  ],
+  "title": "homem e preso por guardas depois de furto de celular em copacabana"
+ },
+ "6e92952e32": {
+  "when": "2027-01-01T23:08:48+00:00",
+  "areas": [
+   "maracana"
+  ],
+  "title": "video turistas sao assaltadas por criminoso armado perto do maracana"
  }
 }
