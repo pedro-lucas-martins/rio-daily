@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:15:19.671060+00:00",
+ "updated": "2027-01-02T19:00:45.249067+00:00",
  "official_until": "2026-11",
  "has_shootings": true,
  "shootings_at": "2027-01-02T17:15:19.669383+00:00",
@@ -75,7 +75,7 @@
     "Manguinhos",
     "Ramos"
    ],
-   "score": 55,
+   "score": 54,
    "computed": "red",
    "trend": "down",
    "why": [
@@ -109,7 +109,7 @@
    ],
    "robbery": 3699,
    "theft": 9140,
-   "previous": "yellow"
+   "previous": "orange"
   },
   {
    "id": "ipanema-leblon",
